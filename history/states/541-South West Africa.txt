@@ -1,0 +1,38 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=541
+	name="STATE_541"
+	manpower = 191266
+	state_category = pastoral
+
+	history={
+		owner = GER
+		buildings = {
+			infrastructure = 2
+			
+
+		
+	}
+		victory_points = {
+			4879 1 
+		}
+		
+		add_core_of = NMB
+
+	
+		1936.1.1 = { owner = SAF controller = SAF add_core_of = SAF }
+		}
+
+	provinces={
+		2207 4879 7770 
+	}
+	
+	buildings_max_level_factor=1.000
+	
+	local_supplies=0.000
+}

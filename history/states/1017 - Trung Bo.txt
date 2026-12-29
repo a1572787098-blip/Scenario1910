@@ -1,0 +1,38 @@
+# Alpha 1
+state = {
+	id = 1017
+	name = "STATE_1017"
+	manpower = 2318058
+	
+	state_category = town
+	
+	resources = {
+		
+	}
+
+
+	history = {
+
+		owner = FRA
+		add_core_of = VIN
+
+		buildings = {
+			infrastructure = 2
+
+			
+
+		
+	}
+
+		victory_points = {
+			4379 3 
+		}
+
+	}
+
+	provinces = {
+		1302 4379 4397 7280 9988 10016 11909 11936 12297 
+	} 
+
+	local_supplies = 0.0 
+}

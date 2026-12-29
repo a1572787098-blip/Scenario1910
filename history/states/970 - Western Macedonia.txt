@@ -1,0 +1,30 @@
+# Alpha 1
+state = {
+ id = 970
+ name = "STATE_970"
+ manpower = 183631
+ state_category = pastoral
+ resources = {
+		
+	}
+ history = {
+  owner = TUR
+  add_core_of = MAC
+  victory_points = { 833 2 }
+victory_points = { 867 1 }
+  buildings = {
+			infrastructure = 1
+   
+			
+  
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 833 867 11856 }
+ local_supplies = 0.0
+}

@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+ id = 189
+ name = "STATE_189"
+ manpower = 583950
+ state_category = town
+ resources = {
+		
+	}
+ history = {
+  owner = SOV
+  add_core_of = LIT
+add_core_of = SOV
+  victory_points = { 9483 3 }
+victory_points = { 6314 1 }
+  buildings = {
+			infrastructure = 1
+    
+			
+  
+			6314 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = LIT
+   controller = LIT
+   remove_core_of = SOV
+  }
+
+ }
+ provinces = { 3337 3354 6314 9483 9499 9731 }
+ local_supplies = 0.0
+}

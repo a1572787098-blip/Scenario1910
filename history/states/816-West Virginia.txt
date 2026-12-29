@@ -1,0 +1,30 @@
+# Alpha 1
+state={
+	id=816
+	name="STATE_816"
+	state_category = town
+	history={
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			
+			
+			
+		
+	}
+		victory_points = {
+			7588 3
+		}
+	}
+	provinces={
+		801 3941 3975 4627 6850 6958 6971 7466 7588 7646 9923 10441 11888 
+	}
+	manpower = 1591390
+
+	resources = { steel = 19 coal = 89 }
+
+	buildings_max_level_factor=1.000
+	state_category = town
+}

@@ -1,0 +1,29 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 326
+	name = "STATE_326"
+	manpower = 401142
+	state_category = city
+	history = {
+		owner = ENG
+		add_core_of = CHI
+		add_claim_by = ENG
+		victory_points = { 10062 6 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+			
+		
+	}
+	}
+	provinces = { 10062 }
+	local_supplies = 1
+}

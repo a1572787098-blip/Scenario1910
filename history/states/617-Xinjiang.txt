@@ -1,0 +1,28 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 617
+	name = "STATE_617"
+	manpower = 881732
+	state_category = large_town
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		victory_points = { 4709 5 }
+		victory_points = { 10545 4 }
+		victory_points = { 4682 4 }
+		victory_points = { 12601 4 }
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+	}
+	provinces = { 1703 4682 4709 4770 7702 7792 7850 10545 10614 12526 12601 12656 }
+	local_supplies = 1
+}

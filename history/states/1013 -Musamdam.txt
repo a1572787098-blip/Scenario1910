@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+	id = 1013
+	name = "STATE_1013"
+	manpower = 28111
+	resources = {
+		
+	}
+	
+	state_category = pastoral
+
+
+	history = {
+		
+		owner = OMA
+		add_core_of = OMA
+
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+			13369 = { naval_base = 1 }
+	}
+
+	}
+
+	provinces = {
+		13369
+	}
+
+	local_supplies = 4.0 
+}

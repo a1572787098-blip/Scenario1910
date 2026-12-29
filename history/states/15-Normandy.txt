@@ -1,0 +1,59 @@
+# Alpha 1
+
+state={
+	id=15
+	name="STATE_15"
+	manpower = 2393891
+	resources={
+		
+	}
+	
+	state_category = city
+
+	history={
+		owner = FRA
+		victory_points = {
+			9434 10
+		}
+		victory_points = {
+			6449 3
+		}
+		victory_points = {
+			11563 5
+		}
+		victory_points = {
+			485 3
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 2
+			
+			
+			
+			6449 = {
+
+				
+				coastal_bunker = 1
+			 naval_base = 2
+	}
+			9434 = {
+
+				
+				coastal_bunker = 1
+			 naval_base = 3
+	}
+			
+		
+			485 = { naval_base = 1 }
+	}
+		add_core_of = FRA
+	}
+
+	provinces={
+		485 539 553 3534 3549 3579 6449 6569 6599 9434 9550 9578 11521 11535 11563 
+	}
+
+	local_supplies=0.0 
+}

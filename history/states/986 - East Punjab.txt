@@ -1,0 +1,39 @@
+# Alpha 1
+
+state={
+	id=986
+	name="STATE_986" 
+	manpower = 14213771 
+	
+	state_category = town
+	
+	resources={
+		
+	}
+
+	history={
+		owner = ENG
+		add_core_of = RAJ
+		add_core_of = KHL 
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+
+		victory_points = {
+			10729 3
+		}
+
+		victory_points = {
+			2076 1
+		}
+		1936.1.1 = { owner = RAJ controller = RAJ }
+	}
+
+	provinces={
+		1129 2002 2076 3989 7106 10729 12708 12868 
+	}
+
+	local_supplies=0.0 
+}

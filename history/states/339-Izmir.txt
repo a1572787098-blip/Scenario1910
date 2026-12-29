@@ -1,0 +1,40 @@
+# Alpha 1
+
+state={
+	id=339
+	name="STATE_339"
+	manpower = 731623
+	resources = { chromium = 12 }
+	
+	state_category = large_town
+
+	history={
+		owner = TUR
+		
+		victory_points = {
+			4112 15
+		}
+		victory_points = {
+			928 5
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			
+			
+		
+			4112 = { naval_base = 3 }
+	}
+		add_core_of = TUR
+	}
+
+	provinces={
+		928 3927 4112 6992 7130 9921 9929 10038 11848 11898 
+	}
+
+	local_supplies=8.0 
+}

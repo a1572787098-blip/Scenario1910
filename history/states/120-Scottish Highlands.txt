@@ -1,0 +1,50 @@
+# Alpha 1
+state = {
+	id = 120
+	name = "STATE_120"
+	manpower = 267202
+	
+	state_category = rural
+
+	resources={
+		
+	}
+
+	history= {
+		add_core_of = SCO
+		owner = ENG
+		victory_points = {
+			6062 1 
+		}
+		victory_points = {
+			284 1 
+		}
+		victory_points = {
+			9075 1 
+		}
+		victory_points = { 11064 1 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			
+			
+			
+			
+			11064 = {
+
+				
+				naval_supply_hub = 1	
+			 naval_base = 5
+	}
+		
+	}
+		add_core_of = ENG
+	}
+
+	provinces = { 
+		131 284 3159 3178 3373 6046 6062 6104 6205 9075 9090 11064 11161 11266 13269 13270
+	}
+
+	local_supplies=0.0 
+}

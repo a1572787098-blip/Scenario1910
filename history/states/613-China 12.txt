@@ -1,0 +1,32 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 613
+	name = "STATE_613"
+	manpower = 4689617
+	state_category = large_city
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		victory_points = { 7014 9 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			
+			
+		
+			7014 = { naval_base = 3 }
+	}
+	}
+	provinces = { 7014 10034 12052 12076 }
+	local_supplies = 2
+}

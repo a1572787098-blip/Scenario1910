@@ -1,0 +1,43 @@
+# Alpha 1
+state={
+	id=431
+	name="STATE_431"
+	resources = { steel = 6 coal = 13 }
+
+	history = {
+
+		owner = ENG
+		add_core_of = RAJ 
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			 
+			
+			
+			
+			
+		
+			4245 = { naval_base = 4 }
+	}
+
+		victory_points = {
+			4245 5 
+		}
+
+		victory_points = {
+			12338 1 
+		}
+		1936.1.1 = { owner = RAJ controller = RAJ }
+	}
+
+	provinces={
+		1159 1609 1656 4062 4204 4245 4644 7220 7475 7537 7565 7593 10077 12050 12338 
+	}
+	manpower = 15710476
+	buildings_max_level_factor=1.000
+	state_category=city
+
+	local_supplies=0.0 
+}

@@ -1,0 +1,45 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 85
+ name = "STATE_85"
+ manpower = 392424
+ state_category = city
+ 
+ history = {
+  owner = GER
+  add_core_of = POL
+add_core_of = DNZ
+add_core_of = KSH
+add_core_of = GER
+  victory_points = { 362 10 }
+  buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 3
+   
+			
+			
+			
+			
+  
+			362 = { naval_base = 4 }
+	}
+  1936.1.1 = {
+   owner = POL
+   controller = POL
+   remove_core_of = GER
+   add_claim_by = PRE
+		set_demilitarized_zone = yes
+  }
+		1938.3.12 = {
+			add_claim_by = GER
+		}
+ }
+ provinces = { 362 }
+ local_supplies = 0.0
+}

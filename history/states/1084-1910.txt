@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+ id = 1084
+ name = "STATE_1084"
+ manpower = 165508
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = AUS
+  add_core_of = AUS
+  victory_points = { 9821 1 }
+  buildings = {
+			infrastructure = 2
+   
+
+  
+			9821 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   remove_core_of = AUS
+   add_core_of = MNT
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 9821 }
+ local_supplies = 1
+}

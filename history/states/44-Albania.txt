@@ -1,0 +1,43 @@
+# Alpha 1
+state = {
+ id = 44
+ name = "STATE_44"
+ manpower = 262353
+ state_category = town
+ resources = {
+		
+	}
+ history = {
+  owner = TUR
+  add_core_of = ALB
+  victory_points = { 9914 5 }
+victory_points = { 11767 2 }
+victory_points = { 13255 2 }
+victory_points = { 6900 2 }
+  buildings = {
+			infrastructure = 1
+    
+			
+			
+			
+			
+			
+  
+			11767 = { naval_base = 3 }
+			13255 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = ALB
+   controller = ALB
+   add_claim_by = ITA
+  }
+		1939.4.12 = {
+			owner = ITA
+			controller = ITA
+			remove_claim_by = ITA
+
+		}
+ }
+ provinces = { 3448 3884 6900 9875 9914 11767 13255 }
+ local_supplies = 5.000
+}

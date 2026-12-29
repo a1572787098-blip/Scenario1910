@@ -1,0 +1,11 @@
+capital = 336
+
+if = {
+    limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 }
+    set_cosmetic_tag = MAL_Y10
+    set_politics = { ruling_party = neutrality elections_allowed = no }
+    set_popularities = { neutrality = 100 }
+    set_party_name = { ideology = neutrality name = y10_local long_name = y10_local }
+    recruit_character = MAL_sc1910_leader
+    promote_character = MAL_sc1910_leader
+}

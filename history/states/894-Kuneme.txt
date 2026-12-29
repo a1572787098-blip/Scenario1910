@@ -1,0 +1,33 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=894
+	name="STATE_894"
+	manpower = 53328
+	state_category = wasteland
+
+	history={
+		owner = GER
+		buildings = {
+			infrastructure = 1
+			
+
+		
+	}
+		
+		
+		add_core_of = NMB
+
+	
+		1936.1.1 = { owner = SAF controller = SAF add_core_of = SAF }
+		}
+	provinces={
+		10957 10978 12921 
+	}
+	
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

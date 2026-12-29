@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 45
+ name = "STATE_45"
+ manpower = 808235
+ state_category = town
+ 
+ history = {
+  owner = AUS
+  add_core_of = SER
+add_core_of = AUS
+  victory_points = { 619 3 }
+  buildings = {
+			infrastructure = 2
+   
+  
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   remove_core_of = AUS
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 619 3617 3623 9608 9621 }
+ local_supplies = 0.0
+}

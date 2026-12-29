@@ -1,0 +1,48 @@
+# Alpha 1
+
+state={
+	id=290
+	name="STATE_290"
+	manpower = 651270
+	
+	
+	state_category = rural
+	
+	resources={
+		
+	}
+
+	history={
+		owner = MOR
+		add_core_of = MOR
+		add_core_of = RIF
+		victory_points = {
+			9945 3
+		}
+		victory_points = {
+			12100 2
+		}
+		victory_points = {
+			12087 1
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+			
+			
+		
+			12100 = { naval_base = 2 }
+			9945 = { naval_base = 2 }
+	}
+		1910.1.1 = { SPR = { set_province_controller = 9945 set_province_controller = 12100 } }
+		1936.1.1 = { owner = SPR controller = SPR SPR = { set_province_controller = 9945 set_province_controller = 12100 } }
+	}
+
+	provinces = {
+		4199 7215 9945 10113 12087 12100 
+	}
+
+	local_supplies = 0.0 
+}

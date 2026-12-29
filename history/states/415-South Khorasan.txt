@@ -1,0 +1,34 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=415
+	name="STATE_415" 
+	manpower = 879355
+	
+	state_category = rural
+
+	history={
+		owner = AFG
+		buildings = {
+			infrastructure = 2
+			
+			
+			  
+		
+	}
+		victory_points = {
+			4893 1 
+		}
+		add_core_of = AFG
+	}
+
+	provinces={
+		1995 4893 8053 12788 12871 10476
+	}
+
+	local_supplies=0.0 
+}

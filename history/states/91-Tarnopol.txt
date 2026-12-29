@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+	resources = { oil = 14 }
+
+ id = 91
+ name = "STATE_91"
+ manpower = 3040377
+ state_category = city
+ 
+ history = {
+  owner = AUS
+  add_core_of = POL
+add_core_of = UKR
+add_core_of = AUS
+  victory_points = { 11479 3 }
+  buildings = {
+			infrastructure = 2
+   
+			
+			
+  
+	}
+  1936.1.1 = {
+   owner = POL
+   controller = POL
+   remove_core_of = AUS
+  }
+
+ }
+ provinces = { 438 491 536 3483 3562 9454 9468 9558 11427 11479 }
+ local_supplies = 0.0
+}

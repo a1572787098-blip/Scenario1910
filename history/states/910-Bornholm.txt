@@ -1,0 +1,30 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 910
+	name="STATE_910"
+	state_category = small_island
+	manpower = 43768
+
+	history = {
+		owner = DEN
+		add_core_of = DEN
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+		
+			6361 = { naval_base = 1 }
+	}
+	}
+
+	provinces={
+		6361 
+	}
+	
+	local_supplies = 0.000
+}

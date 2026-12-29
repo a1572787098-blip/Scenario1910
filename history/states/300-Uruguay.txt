@@ -1,0 +1,49 @@
+# Alpha 1
+
+state = {
+	id = 300
+	name = "STATE_300"
+	manpower = 528129 
+	
+	state_category = large_city
+	
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = URG
+		add_core_of = URG
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			 
+			
+			
+			
+			
+			10362 = {
+
+				
+				bunker = 1
+				coastal_bunker = 1
+			 naval_base = 4
+	}
+		
+	}
+		
+		victory_points = {
+			10362 10
+		}
+
+	}
+
+	provinces = {
+		4457 10362 12336 12496 
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,36 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 876 
+	name = "STATE_876" 
+
+	history = {
+		owner = SOV
+
+		
+		
+		
+
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+
+		add_core_of = SOV
+		add_core_of = YAK
+
+	}
+
+	provinces = {
+		1722 2853 3184 6085 13060 
+	}
+	manpower = 10932
+	buildings_max_level_factor = 1
+	state_category = "wasteland"
+
+	local_supplies = 0.0 
+}

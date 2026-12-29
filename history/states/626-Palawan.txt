@@ -1,0 +1,36 @@
+# Alpha 1
+state=
+{
+	resources = {
+		
+	}
+
+	id=626
+	name="STATE_626"
+	manpower = 139664
+	
+	state_category = pastoral
+	
+	history=
+	{
+		owner = USA
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+			4429 = { naval_base = 1 }
+	}
+		add_core_of = PHI
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 1
+			}
+		}
+	}
+	provinces={
+		4429 7419 10145 
+	}
+
+	local_supplies=0.0 
+}

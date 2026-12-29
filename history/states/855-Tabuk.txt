@@ -1,0 +1,24 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=855
+	name="STATE_855"
+	history = {
+	buildings = {
+			infrastructure = 1
+	}
+
+		owner = TUR
+		add_core_of = SAU
+	}
+	provinces={
+		1033 2027 2095 5027 7970 8092 12101 12455 
+	}
+	manpower = 265556
+	state_category = pastoral
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

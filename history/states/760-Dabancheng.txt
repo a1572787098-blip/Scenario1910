@@ -1,0 +1,25 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 760
+	name = "STATE_760"
+	manpower = 575460
+	state_category = rural
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		victory_points = { 4704 2 }
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+	}
+	provinces = { 1838 4704 4843 7732 10839 12524 12598 12671 }
+	local_supplies = 1
+}

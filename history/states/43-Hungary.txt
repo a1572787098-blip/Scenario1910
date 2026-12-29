@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+ id = 43
+ name = "STATE_43"
+ manpower = 2960124
+ state_category = large_city
+ resources = { steel = 9 coal = 8 }
+ history = {
+  owner = AUS
+  add_core_of = HUN
+add_core_of = AUS
+  victory_points = { 9660 20 }
+  buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 2
+   
+			
+			
+			
+  
+	}
+  1936.1.1 = {
+   owner = HUN
+   controller = HUN
+   remove_core_of = AUS
+  }
+
+ }
+ provinces = { 684 716 3713 3731 6716 6751 9660 9690 11520 }
+ local_supplies = 0.0
+}

@@ -1,0 +1,47 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 1076
+	name = "STATE_1076"
+
+	state_category=metropolis
+	local_supplies=1
+	manpower = 1131724
+
+
+	history = {
+
+		owner = SIA
+		add_core_of = SIA
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			 
+			
+			 
+			
+
+		
+			7408 = { naval_base = 2 }
+	}
+
+		victory_points = {
+			7408 20 
+		}
+
+	}
+
+	provinces = {
+		 7408 10250 1427
+	}
+
+
+}

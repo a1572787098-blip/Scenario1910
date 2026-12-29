@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 1073
+	name = "STATE_1073"
+
+	manpower = 222701 
+	state_category = enclave
+
+	impassable = yes 
+	force_link_ownership_to = 523 
+
+	history = {
+
+		add_core_of = PNG
+		owner = AST
+
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+	}
+
+	provinces = {
+		2129 4317 4635 5135 7409 10954 11004 11018 12107 12428 12931 
+	}
+
+	local_supplies = 0.0 
+}

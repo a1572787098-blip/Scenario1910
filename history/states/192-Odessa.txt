@@ -1,0 +1,49 @@
+# Alpha 1
+
+state = {
+	resources = {
+		
+	}
+
+	id = 192
+	name = "STATE_192"
+	manpower = 1066301 
+	
+	state_category = city
+
+	history = {
+		owner = SOV
+		victory_points = {
+			11670 10 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			 
+			
+			
+			11670 ={
+
+				
+				coastal_bunker = 1
+			 naval_base = 2
+	}
+		
+	}
+		add_core_of = SOV
+		add_core_of = UKR
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = {
+		  3575 3738 9698 9714 11670 11703 
+	}
+
+	local_supplies = 6.0 
+}

@@ -1,0 +1,47 @@
+# Alpha 1
+state = {
+	id = 669
+	name = "STATE_669"
+	manpower = 207671
+
+	state_category = rural
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = HOL
+		add_core_of = PNG
+		add_core_of = WPG
+		set_resistance = 0
+		set_compliance = 5
+
+		victory_points = {
+			12371 2 
+		}
+
+		victory_points = {
+			4468 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+		
+			
+
+			
+
+		
+			12371 = { naval_base = 1 }
+	}
+
+	}
+
+	provinces = {
+		1546 4468 4509 4524 4552 7269 7487 7512 7529 7542 7570 7585 10369 10396 10436 10990 12315 12371 12386 
+	}
+
+	local_supplies = 1.0 
+}

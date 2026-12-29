@@ -1,0 +1,31 @@
+# Alpha 1
+state = {
+	id = 1010
+	name = "STATE_1010"
+	state_category = rural
+	manpower = 255006
+
+	resources = {
+		
+	}
+
+	history = {
+	buildings = {
+			infrastructure = 1
+	}
+
+		owner = TUR
+		add_core_of = IRQ
+		victory_points = {
+			12413 1 
+		}
+		1936.1.1 = { owner = IRQ controller = IRQ }
+	}
+
+	provinces = {
+		1631 4951 12413 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

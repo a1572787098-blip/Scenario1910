@@ -1,0 +1,36 @@
+# Alpha 1
+state = {
+	id = 947
+	name = "STATE_947"
+	resources = {
+		
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = PRU
+		add_core_of = PRU
+
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+	}
+
+		victory_points = {
+			13086 2
+		}
+
+	}
+
+	provinces = {
+		13086 13287
+	}
+	manpower = 108658
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

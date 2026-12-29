@@ -1,0 +1,11 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "CAN 第1正规步兵部队" location = 4345 division_template = "1910 正规步兵" start_experience_factor = 0.26 start_equipment_factor = 0.81 }
+ division = { name = "CAN 第1骑兵部队" location = 3778 division_template = "1910 骑兵" start_experience_factor = 0.28 start_equipment_factor = 0.77 }
+ division = { name = "CAN 第1地方守备部队" location = 1408 division_template = "1910 地方守备" start_experience_factor = 0.18 start_equipment_factor = 0.67 }
+ division = { name = "CAN 第2地方守备部队" location = 4872 division_template = "1910 地方守备" start_experience_factor = 0.18 start_equipment_factor = 0.67 }
+ division = { name = "CAN 第3地方守备部队" location = 7361 division_template = "1910 地方守备" start_experience_factor = 0.18 start_equipment_factor = 0.67 }
+ division = { name = "CAN 第4地方守备部队" location = 1424 division_template = "1910 地方守备" start_experience_factor = 0.18 start_equipment_factor = 0.67 }
+}

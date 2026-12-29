@@ -1,0 +1,46 @@
+# Alpha 1
+
+state = {
+	id = 161
+	name = "STATE_161"
+	manpower = 2505604
+	
+	state_category = large_city
+	
+	resources = {
+		
+	}
+
+	history = {
+		owner = ITA
+		victory_points = { 
+			6606 5
+		}
+		victory_points = { 
+			6793 3
+		}
+		victory_points = { 
+			9752 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			 
+			
+			
+			
+		
+			782 = { naval_base = 2 }
+	}
+		add_core_of = ITA
+		add_core_of = PAP
+	}
+
+	provinces = {
+		782 3773 3976 6606 6790 6793 6985 9752 9924 
+	}
+
+	local_supplies = 0.0 
+}

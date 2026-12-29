@@ -1,0 +1,40 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=801
+	name="STATE_801"
+	manpower = 921578
+
+	state_category=rural
+
+	history={
+		owner = BUL
+		victory_points = { 
+			9612 3
+		}
+		victory_points = { 
+			3796 3
+		}
+		buildings = {
+			infrastructure = 2
+			
+			
+
+		
+	}
+		add_core_of = BUL
+
+	}
+
+	provinces={
+		3796 3819 3952 6842 9610 9612 
+	}
+
+
+
+
+	local_supplies=0.0 
+}

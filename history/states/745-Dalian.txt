@@ -1,0 +1,28 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 745
+	name = "STATE_745"
+	manpower = 283139
+	state_category = city
+	history = {
+		owner = JAP
+		add_core_of = CHI
+		add_claim_by = JAP
+		victory_points = { 1150 6 }
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+		
+	}
+	}
+	provinces = { 1150 }
+	local_supplies = 1
+}

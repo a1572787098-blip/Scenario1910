@@ -1,0 +1,47 @@
+# Alpha 1
+
+state = {
+	id = 117
+	name = "STATE_117" 
+	manpower = 3930531 
+	
+	state_category = city
+	resources = {
+		
+	}
+
+	history = {
+		owner = ITA
+		victory_points = {
+			819 20 
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			
+			
+			
+			
+			
+			
+		
+			819 = { naval_base = 4 }
+	}
+		add_core_of = ITA
+		add_core_of = TTS
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 2
+				industrial_complex = 3
+			}
+		}
+	}
+
+	provinces = {
+		819 851 955 3958 3968 6972 9826 11803 9856
+	}
+
+	local_supplies = 13.0 
+}

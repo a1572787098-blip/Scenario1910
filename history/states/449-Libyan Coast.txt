@@ -1,0 +1,30 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=449
+	name="STATE_449" 
+	manpower = 22411
+	
+	state_category = wasteland
+
+	history={
+		owner = TUR
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+		add_core_of = LBA
+		1936.1.1 = { owner = ITA controller = ITA }
+	}
+
+	provinces={
+		1041 1198 4047 4057 10046 10117 12088 
+	}
+
+	local_supplies=0.0 
+}

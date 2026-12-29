@@ -1,0 +1,28 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=659
+	name="STATE_659"
+	provinces={
+		2029 4976 12821 12894 13079 
+	}
+	manpower = 767939
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+
+	history = {
+		owner = ENG
+		add_core_of = YEM
+		add_core_of = FSA
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+	}
+	}
+}

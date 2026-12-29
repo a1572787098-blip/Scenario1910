@@ -1,0 +1,54 @@
+# Alpha 1
+state = {
+	id = 1021
+	name = "STATE_1021"
+	manpower = 495377
+	
+	state_category = large_town
+	
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = ENG
+		add_core_of = MAL
+		add_core_of = SNG
+
+		victory_points = {
+			12299 10 
+		}
+
+		buildings = {
+			infrastructure = 2
+
+			
+			
+			
+
+			12299 = {
+
+				
+				coastal_bunker = 3
+				naval_supply_hub = 1
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			 naval_base = 5
+	}
+
+		
+	}
+		
+	}
+
+	provinces = {
+		12299
+	}
+
+	local_supplies = 0.0 
+}

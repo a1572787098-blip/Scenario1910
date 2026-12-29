@@ -1,0 +1,40 @@
+# Alpha 1
+state={
+	id=1058
+	name="STATE_1058" 
+	manpower = 2045317
+	
+	state_category = large_city
+	
+	resources={
+		
+	}
+
+	history={
+		owner = HOL
+		add_core_of = INS
+		victory_points = {
+			7381 25
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			
+			
+			
+			
+			
+			
+		
+			7381 = { naval_base = 2 }
+	}
+	}
+
+	provinces={
+		7381 12249 4406
+	}
+
+	local_supplies=5.0 
+}

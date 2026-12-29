@@ -1,0 +1,74 @@
+# Alpha 1
+state = {
+	resources = { steel = 7 }
+
+	id = 529
+	name = "STATE_529" 
+	manpower = 2887462 
+	state_category = large_city
+
+	history = { 
+
+		owner = JAP
+		add_core_of = JAP
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 3
+
+			 
+			
+			
+			
+			
+
+			1092 = {
+
+				
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+				
+				naval_facility = 1
+			 naval_base = 7
+	}
+
+			
+			9968 = { dam = 1 }
+
+		
+	}
+		
+		victory_points = {
+			1092 20 
+		}
+
+		victory_points = {
+			7212 10 
+		}
+
+		victory_points = {
+			11985 2 
+		}
+
+		1939.1.1 = {
+			buildings = {
+				dockyard = 3
+				arms_factory = 3
+				industrial_complex = 2
+			}
+		}
+
+	}
+
+	provinces = {
+		1092 4197 7212 9968 10052 11946 11985 
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,27 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 729
+	name = "STATE_729"
+	manpower = 156867
+	state_category = city
+	history = {
+		owner = POR
+		add_core_of = CHI
+		add_claim_by = POR
+		victory_points = { 4189 3 }
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+	}
+	}
+	provinces = { 4189 }
+	local_supplies = 1
+}

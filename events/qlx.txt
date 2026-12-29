@@ -1,0 +1,457 @@
+add_namespace = qlx
+country_event = { 
+    id = qlx.1
+    title = qlx.1.t
+    desc = qlx.1.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.1.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.5
+    title = qlx.5.t
+    desc = qlx.5.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.5.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.8
+    title = qlx.8.t
+    desc = qlx.8.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.8.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.13
+    title = qlx.13.t
+    desc = qlx.13.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.13.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.20
+    title = qlx.20.t
+    desc = qlx.20.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.20.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.21
+    title = qlx.21.t
+    desc = qlx.21.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.21.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.50
+    title = qlx.50.t
+    desc = qlx.50.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.50.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.51
+    title = qlx.51.t
+    desc = qlx.51.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.51.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.52
+    title = qlx.52.t
+    desc = qlx.52.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.52.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.53
+    title = qlx.53.t
+    desc = qlx.53.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.53.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.54
+    title = qlx.54.t
+    desc = qlx.54.d
+    is_triggered_only = yes
+    
+    option = { name = qlx.54.a ai_chance = { factor = 1 }  } 
+ } 
+news_event = { 
+    id = qlx.48
+    title = qlx.48.t
+    desc = qlx.48.d
+    is_triggered_only = yes
+    major = yes picture = GFX_news_event_generic_sign_treaty 
+    option = { name = qlx.48.a ai_chance = { factor = 1 }  } 
+ } 
+country_event = { 
+    id = qlx.7
+    title = qlx.7.t
+    desc = qlx.7.d
+    is_triggered_only = yes
+    trigger = { has_country_flag = q19_active has_country_flag = qlx_reform  } 
+    option = { name = qlx.7.a ai_chance = { factor = 65 } set_country_flag = qlx_xu_pm qlx_xu = { remove_advisor_role = { slot = political_advisor } } } 
+    option = { name = qlx.7.b ai_chance = { factor = 35 } set_country_flag = qlx_zhang_pm qlx_zhang = { remove_advisor_role = { slot = political_advisor } } } 
+ } 
+country_event = { 
+    id = qlx.9
+    title = qlx.9.t
+    desc = qlx.9.d
+    is_triggered_only = yes
+    trigger = { has_country_flag = q19_active has_country_flag = qlx_reform  } 
+    option = { name = qlx.9.a trigger = { has_character = q19_yuan NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  } NOT = { has_country_flag = q19_vassal  } NOT = { country_exists = QBY } NOT = { has_country_flag = qlx_yuan_out  }  } ai_chance = { factor = 40 } set_country_flag = qlx_yuan_ok if = { limit = { has_completed_focus = qlx_f08  } if = { limit = { has_country_flag = qlx_zhang_pm  } promote_character = qlx_zhang } else = { promote_character = qlx_xu }  } else = { promote_character = q19_regent }  } 
+    option = { name = qlx.9.b ai_chance = { factor = 60 }  } 
+ } 
+country_event = { 
+    id = qlx.100
+    title = qlx.100.t
+    desc = qlx.100.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land0_wait  }  } 
+    option = { name = qlx.100.a ai_chance = { factor = 10 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land0_wait country_exists = ENG NOT = { has_war_with = ENG } ENG = { is_subject = no } OR = { 326 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = ENG }  } OR = { 326 = { is_owned_and_controlled_by = ENG } 326 = { is_owned_and_controlled_by = CHI }  } OR = { 1098 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = qlx_land0_done if = { limit = { 326 = { is_owned_and_controlled_by = ENG }  } transfer_state = 326 } if = { limit = { 1098 = { is_owned_and_controlled_by = ENG }  } transfer_state = 1098 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land0_wait }  } 
+    option = { name = qlx.100.b ai_chance = { factor = 90 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land0_wait country_exists = ENG NOT = { has_war_with = ENG } ENG = { is_subject = no } OR = { 326 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = ENG }  } OR = { 326 = { is_owned_and_controlled_by = ENG } 326 = { is_owned_and_controlled_by = CHI }  } OR = { 1098 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = { flag = qlx_land0_cool days = 30 } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land0_wait }  } 
+ } 
+country_event = { 
+    id = qlx.101
+    title = qlx.101.t
+    desc = qlx.101.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land1_wait  }  } 
+    option = { name = qlx.101.a ai_chance = { factor = 10 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land1_wait country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 728 = { is_owned_and_controlled_by = FRA }  } OR = { 728 = { is_owned_and_controlled_by = FRA } 728 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = qlx_land1_done if = { limit = { 728 = { is_owned_and_controlled_by = FRA }  } transfer_state = 728 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land1_wait }  } 
+    option = { name = qlx.101.b ai_chance = { factor = 90 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land1_wait country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 728 = { is_owned_and_controlled_by = FRA }  } OR = { 728 = { is_owned_and_controlled_by = FRA } 728 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = { flag = qlx_land1_cool days = 30 } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land1_wait }  } 
+ } 
+country_event = { 
+    id = qlx.102
+    title = qlx.102.t
+    desc = qlx.102.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land2_wait  }  } 
+    option = { name = qlx.102.a ai_chance = { factor = 5 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land2_wait country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 286 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = FRA }  } OR = { 286 = { is_owned_and_controlled_by = FRA } 286 = { is_owned_and_controlled_by = CHI }  } OR = { 671 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = CHI }  } OR = { 1017 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = CHI }  } OR = { 1066 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 728 = { is_owned_and_controlled_by = CHI }  } set_country_flag = qlx_land2_done if = { limit = { 286 = { is_owned_and_controlled_by = FRA }  } transfer_state = 286 } if = { limit = { 671 = { is_owned_and_controlled_by = FRA }  } transfer_state = 671 } if = { limit = { 1017 = { is_owned_and_controlled_by = FRA }  } transfer_state = 1017 } if = { limit = { 1066 = { is_owned_and_controlled_by = FRA }  } transfer_state = 1066 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land2_wait }  } 
+    option = { name = qlx.102.b ai_chance = { factor = 95 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land2_wait country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 286 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = FRA }  } OR = { 286 = { is_owned_and_controlled_by = FRA } 286 = { is_owned_and_controlled_by = CHI }  } OR = { 671 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = CHI }  } OR = { 1017 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = CHI }  } OR = { 1066 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 728 = { is_owned_and_controlled_by = CHI }  } set_country_flag = { flag = qlx_land2_cool days = 30 } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land2_wait }  } 
+ } 
+country_event = { 
+    id = qlx.103
+    title = qlx.103.t
+    desc = qlx.103.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land3_wait  }  } 
+    option = { name = qlx.103.a ai_chance = { factor = 15 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land3_wait country_exists = POR NOT = { has_war_with = POR } POR = { is_subject = no } OR = { 729 = { is_owned_and_controlled_by = POR }  } OR = { 729 = { is_owned_and_controlled_by = POR } 729 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = qlx_land3_done if = { limit = { 729 = { is_owned_and_controlled_by = POR }  } transfer_state = 729 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land3_wait }  } 
+    option = { name = qlx.103.b ai_chance = { factor = 85 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land3_wait country_exists = POR NOT = { has_war_with = POR } POR = { is_subject = no } OR = { 729 = { is_owned_and_controlled_by = POR }  } OR = { 729 = { is_owned_and_controlled_by = POR } 729 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  }  } set_country_flag = { flag = qlx_land3_cool days = 30 } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land3_wait }  } 
+ } 
+country_event = { 
+    id = qlx.104
+    title = qlx.104.t
+    desc = qlx.104.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land4_wait  }  } 
+    option = { name = qlx.104.a ai_chance = { factor = 10 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land4_wait country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 524 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = JAP }  } OR = { 524 = { is_owned_and_controlled_by = JAP } 524 = { is_owned_and_controlled_by = CHI }  } OR = { 745 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f39  }  } set_country_flag = qlx_land4_done if = { limit = { 524 = { is_owned_and_controlled_by = JAP }  } transfer_state = 524 } if = { limit = { 745 = { is_owned_and_controlled_by = JAP }  } transfer_state = 745 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land4_wait }  } 
+    option = { name = qlx.104.b ai_chance = { factor = 90 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land4_wait country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 524 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = JAP }  } OR = { 524 = { is_owned_and_controlled_by = JAP } 524 = { is_owned_and_controlled_by = CHI }  } OR = { 745 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f39  }  } set_country_flag = { flag = qlx_land4_cool days = 30 } if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_wargoal_against = JAP }  } create_wargoal = { type = annex_everything target = JAP }  } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land4_wait }  } 
+ } 
+country_event = { 
+    id = qlx.105
+    title = qlx.105.t
+    desc = qlx.105.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land5_wait  }  } 
+    option = { name = qlx.105.a ai_chance = { factor = 5 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land5_wait country_exists = KOR NOT = { has_war_with = KOR } KOR = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = KOR }  } OR = { 525 = { is_owned_and_controlled_by = KOR } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  }  } set_country_flag = qlx_land5_done if = { limit = { 525 = { is_owned_and_controlled_by = KOR }  } transfer_state = 525 } if = { limit = { 527 = { is_owned_and_controlled_by = KOR }  } transfer_state = 527 } if = { limit = { 1028 = { is_owned_and_controlled_by = KOR }  } transfer_state = 1028 } if = { limit = { 1029 = { is_owned_and_controlled_by = KOR }  } transfer_state = 1029 } if = { limit = { 1030 = { is_owned_and_controlled_by = KOR }  } transfer_state = 1030 } if = { limit = { 1031 = { is_owned_and_controlled_by = KOR }  } transfer_state = 1031 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land5_wait }  } 
+    option = { name = qlx.105.b ai_chance = { factor = 95 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land5_wait country_exists = KOR NOT = { has_war_with = KOR } KOR = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = KOR }  } OR = { 525 = { is_owned_and_controlled_by = KOR } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  }  } set_country_flag = { flag = qlx_land5_cool days = 30 } if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = KOR NOT = { has_war_with = KOR } NOT = { has_wargoal_against = KOR }  } create_wargoal = { type = annex_everything target = KOR }  } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land5_wait }  } 
+ } 
+country_event = { 
+    id = qlx.106
+    title = qlx.106.t
+    desc = qlx.106.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land6_wait  }  } 
+    option = { name = qlx.106.a ai_chance = { factor = 5 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land6_wait country_exists = SOV NOT = { has_war_with = SOV } SOV = { is_subject = no } OR = { 408 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = SOV }  } OR = { 408 = { is_owned_and_controlled_by = SOV } 408 = { is_owned_and_controlled_by = CHI }  } OR = { 409 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = CHI }  } OR = { 561 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = CHI }  } OR = { 657 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f38  }  } set_country_flag = qlx_land6_done if = { limit = { 408 = { is_owned_and_controlled_by = SOV }  } transfer_state = 408 } if = { limit = { 409 = { is_owned_and_controlled_by = SOV }  } transfer_state = 409 } if = { limit = { 561 = { is_owned_and_controlled_by = SOV }  } transfer_state = 561 } if = { limit = { 657 = { is_owned_and_controlled_by = SOV }  } transfer_state = 657 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land6_wait }  } 
+    option = { name = qlx.106.b ai_chance = { factor = 95 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land6_wait country_exists = SOV NOT = { has_war_with = SOV } SOV = { is_subject = no } OR = { 408 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = SOV }  } OR = { 408 = { is_owned_and_controlled_by = SOV } 408 = { is_owned_and_controlled_by = CHI }  } OR = { 409 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = CHI }  } OR = { 561 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = CHI }  } OR = { 657 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f38  }  } set_country_flag = { flag = qlx_land6_cool days = 30 } if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_wargoal_against = SOV }  } create_wargoal = { type = annex_everything target = SOV }  } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land6_wait }  } 
+ } 
+country_event = { 
+    id = qlx.107
+    title = qlx.107.t
+    desc = qlx.107.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_land7_wait  }  } 
+    option = { name = qlx.107.a ai_chance = { factor = 5 modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = 10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = 12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = 13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = 10 has_opinion = { target = CHI value > 0 } } modifier = { add = 10 has_opinion = { target = CHI value > 49 } } modifier = { add = 5 is_in_faction_with = CHI } modifier = { add = 5 has_war = yes } modifier = { add = 10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land7_wait country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = JAP }  } OR = { 525 = { is_owned_and_controlled_by = JAP } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  }  } set_country_flag = qlx_land7_done if = { limit = { 525 = { is_owned_and_controlled_by = JAP }  } transfer_state = 525 } if = { limit = { 527 = { is_owned_and_controlled_by = JAP }  } transfer_state = 527 } if = { limit = { 1028 = { is_owned_and_controlled_by = JAP }  } transfer_state = 1028 } if = { limit = { 1029 = { is_owned_and_controlled_by = JAP }  } transfer_state = 1029 } if = { limit = { 1030 = { is_owned_and_controlled_by = JAP }  } transfer_state = 1030 } if = { limit = { 1031 = { is_owned_and_controlled_by = JAP }  } transfer_state = 1031 } country_event = { id = qlx.50 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land7_wait }  } 
+    option = { name = qlx.107.b ai_chance = { factor = 95 modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } } modifier = { add = -10 check_variable = { CHI.num_of_factories > num_of_factories } NOT = { num_of_factories > 49 }  CHI = { num_of_factories > 74 } } modifier = { add = -12 strength_ratio = { tag = CHI ratio < 1 } } modifier = { add = -13 strength_ratio = { tag = CHI ratio < 0.5 } } modifier = { add = -10 has_opinion = { target = CHI value > 0 } } modifier = { add = -10 has_opinion = { target = CHI value > 49 } } modifier = { add = -5 is_in_faction_with = CHI } modifier = { add = -5 has_war = yes } modifier = { add = -10 CHI = { has_idea = qlx_tangs_post } }  } CHI = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_country_flag = qlx_land7_wait country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = JAP }  } OR = { 525 = { is_owned_and_controlled_by = JAP } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = CHI }  } OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  }  } set_country_flag = { flag = qlx_land7_cool days = 30 } if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_wargoal_against = JAP }  } create_wargoal = { type = annex_everything target = JAP }  } country_event = { id = qlx.51 }  } else = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.52 }  }  } clr_country_flag = qlx_land7_wait }  } 
+ } 
+country_event = { 
+    id = qlx.200
+    title = qlx.200.t
+    desc = qlx.200.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_ENG0_pending  }  } 
+    option = { name = qlx.200.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_ENG0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_ENG0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.200.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_ENG0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.201
+    title = qlx.201.t
+    desc = qlx.201.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_ENG1_pending  }  } 
+    option = { name = qlx.201.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_ENG1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_ENG1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.201.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_ENG1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.202
+    title = qlx.202.t
+    desc = qlx.202.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_ENG2_pending  }  } 
+    option = { name = qlx.202.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG2_pending  }  } CHI = { clr_country_flag = qlx_aid_ENG2_pending add_tech_bonus = { name = qlx_aid_ENG2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_ENG2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.202.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_ENG2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.203
+    title = qlx.203.t
+    desc = qlx.203.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_ENG3_pending  }  } 
+    option = { name = qlx.203.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } has_country_flag = qlx_aid_ENG3_pending  }  } CHI = { clr_country_flag = qlx_aid_ENG3_pending add_tech_bonus = { name = qlx_aid_ENG3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_ENG3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.203.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_ENG3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.204
+    title = qlx.204.t
+    desc = qlx.204.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_ENG4_pending  }  } 
+    option = { name = qlx.204.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_ENG4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_ENG4_pending  }  } CHI = { clr_country_flag = qlx_aid_ENG4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_ENG4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.204.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_ENG4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.205
+    title = qlx.205.t
+    desc = qlx.205.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_USA0_pending  }  } 
+    option = { name = qlx.205.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_USA0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_USA0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.205.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_USA0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.206
+    title = qlx.206.t
+    desc = qlx.206.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_USA1_pending  }  } 
+    option = { name = qlx.206.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_USA1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_USA1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.206.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_USA1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.207
+    title = qlx.207.t
+    desc = qlx.207.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_USA2_pending  }  } 
+    option = { name = qlx.207.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA2_pending  }  } CHI = { clr_country_flag = qlx_aid_USA2_pending add_tech_bonus = { name = qlx_aid_USA2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_USA2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.207.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_USA2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.208
+    title = qlx.208.t
+    desc = qlx.208.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_USA3_pending  }  } 
+    option = { name = qlx.208.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } has_country_flag = qlx_aid_USA3_pending  }  } CHI = { clr_country_flag = qlx_aid_USA3_pending add_tech_bonus = { name = qlx_aid_USA3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_USA3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.208.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_USA3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.209
+    title = qlx.209.t
+    desc = qlx.209.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_USA4_pending  }  } 
+    option = { name = qlx.209.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_USA4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = USA NOT = { has_war_with = USA } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_USA4_pending  }  } CHI = { clr_country_flag = qlx_aid_USA4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_USA4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.209.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_USA4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.210
+    title = qlx.210.t
+    desc = qlx.210.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_FRA0_pending  }  } 
+    option = { name = qlx.210.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_FRA0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_FRA0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.210.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_FRA0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.211
+    title = qlx.211.t
+    desc = qlx.211.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_FRA1_pending  }  } 
+    option = { name = qlx.211.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_FRA1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_FRA1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.211.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_FRA1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.212
+    title = qlx.212.t
+    desc = qlx.212.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_FRA2_pending  }  } 
+    option = { name = qlx.212.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA2_pending  }  } CHI = { clr_country_flag = qlx_aid_FRA2_pending add_tech_bonus = { name = qlx_aid_FRA2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_FRA2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.212.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_FRA2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.213
+    title = qlx.213.t
+    desc = qlx.213.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_FRA3_pending  }  } 
+    option = { name = qlx.213.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } has_country_flag = qlx_aid_FRA3_pending  }  } CHI = { clr_country_flag = qlx_aid_FRA3_pending add_tech_bonus = { name = qlx_aid_FRA3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_FRA3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.213.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_FRA3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.214
+    title = qlx.214.t
+    desc = qlx.214.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_FRA4_pending  }  } 
+    option = { name = qlx.214.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_FRA4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_FRA4_pending  }  } CHI = { clr_country_flag = qlx_aid_FRA4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_FRA4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.214.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_FRA4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.215
+    title = qlx.215.t
+    desc = qlx.215.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_GER0_pending  }  } 
+    option = { name = qlx.215.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_GER0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_GER0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.215.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_GER0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.216
+    title = qlx.216.t
+    desc = qlx.216.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_GER1_pending  }  } 
+    option = { name = qlx.216.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_GER1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_GER1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.216.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_GER1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.217
+    title = qlx.217.t
+    desc = qlx.217.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_GER2_pending  }  } 
+    option = { name = qlx.217.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER2_pending  }  } CHI = { clr_country_flag = qlx_aid_GER2_pending add_tech_bonus = { name = qlx_aid_GER2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_GER2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.217.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_GER2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.218
+    title = qlx.218.t
+    desc = qlx.218.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_GER3_pending  }  } 
+    option = { name = qlx.218.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } has_country_flag = qlx_aid_GER3_pending  }  } CHI = { clr_country_flag = qlx_aid_GER3_pending add_tech_bonus = { name = qlx_aid_GER3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_GER3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.218.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_GER3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.219
+    title = qlx.219.t
+    desc = qlx.219.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_GER4_pending  }  } 
+    option = { name = qlx.219.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_GER4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = GER NOT = { has_war_with = GER } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_GER4_pending  }  } CHI = { clr_country_flag = qlx_aid_GER4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_GER4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.219.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_GER4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.220
+    title = qlx.220.t
+    desc = qlx.220.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_JAP0_pending  }  } 
+    option = { name = qlx.220.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_JAP0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_JAP0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.220.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_JAP0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.221
+    title = qlx.221.t
+    desc = qlx.221.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_JAP1_pending  }  } 
+    option = { name = qlx.221.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_JAP1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_JAP1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.221.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_JAP1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.222
+    title = qlx.222.t
+    desc = qlx.222.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_JAP2_pending  }  } 
+    option = { name = qlx.222.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP2_pending  }  } CHI = { clr_country_flag = qlx_aid_JAP2_pending add_tech_bonus = { name = qlx_aid_JAP2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_JAP2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.222.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_JAP2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.223
+    title = qlx.223.t
+    desc = qlx.223.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_JAP3_pending  }  } 
+    option = { name = qlx.223.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } has_country_flag = qlx_aid_JAP3_pending  }  } CHI = { clr_country_flag = qlx_aid_JAP3_pending add_tech_bonus = { name = qlx_aid_JAP3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_JAP3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.223.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_JAP3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.224
+    title = qlx.224.t
+    desc = qlx.224.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_JAP4_pending  }  } 
+    option = { name = qlx.224.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_JAP4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_JAP4_pending  }  } CHI = { clr_country_flag = qlx_aid_JAP4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_JAP4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.224.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_JAP4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.225
+    title = qlx.225.t
+    desc = qlx.225.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_SOV0_pending  }  } 
+    option = { name = qlx.225.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV0_pending  } has_equipment = { infantry_equipment > 1999 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV0_pending  } has_equipment = { infantry_equipment > 1999 }  } send_equipment = { equipment = infantry_equipment amount = 2000 target = CHI } CHI = { clr_country_flag = qlx_aid_SOV0_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_SOV0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.225.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_SOV0_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.226
+    title = qlx.226.t
+    desc = qlx.226.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_SOV1_pending  }  } 
+    option = { name = qlx.226.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV1_pending  } has_equipment = { artillery_equipment > 99 }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV1_pending  } has_equipment = { artillery_equipment > 99 }  } send_equipment = { equipment = artillery_equipment amount = 100 target = CHI } CHI = { clr_country_flag = qlx_aid_SOV1_pending country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_SOV1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.226.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_SOV1_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.227
+    title = qlx.227.t
+    desc = qlx.227.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_SOV2_pending  }  } 
+    option = { name = qlx.227.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV2_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV2_pending  }  } CHI = { clr_country_flag = qlx_aid_SOV2_pending add_tech_bonus = { name = qlx_aid_SOV2 bonus = 0.25 uses = 1 category = industry } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_SOV2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.227.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_SOV2_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.228
+    title = qlx.228.t
+    desc = qlx.228.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_SOV3_pending  }  } 
+    option = { name = qlx.228.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV3_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } has_country_flag = qlx_aid_SOV3_pending  }  } CHI = { clr_country_flag = qlx_aid_SOV3_pending add_tech_bonus = { name = qlx_aid_SOV3 bonus = 0.25 uses = 1 category = infantry_weapons } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_SOV3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.228.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_SOV3_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 
+country_event = { 
+    id = qlx.229
+    title = qlx.229.t
+    desc = qlx.229.d
+    is_triggered_only = yes
+    trigger = { CHI = { has_country_flag = qlx_aid_SOV4_pending  }  } 
+    option = { name = qlx.229.a trigger = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_SOV4_pending  }  } ai_chance = { factor = 50 modifier = { add = 30 has_opinion = { target = CHI value > 49 } } } if = { limit = { CHI = { has_country_flag = q19_active has_country_flag = qlx_reform country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_idea = qlx_iaid } has_country_flag = qlx_aid_SOV4_pending  }  } CHI = { clr_country_flag = qlx_aid_SOV4_pending add_timed_idea = { idea = qlx_iaid days = 180 } country_event = { id = qlx.53 }  }  } else = { CHI = { clr_country_flag = qlx_aid_SOV4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  }  } 
+    option = { name = qlx.229.b ai_chance = { factor = 50 } CHI = { clr_country_flag = qlx_aid_SOV4_pending if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform  } country_event = { id = qlx.54 }  }  }  } 
+ } 

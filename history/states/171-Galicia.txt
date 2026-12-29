@@ -1,0 +1,43 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=171
+	name="STATE_171"
+	manpower = 1876219
+	
+	state_category = city
+
+	history={
+		owner = SPR
+		add_core_of = GLC
+		victory_points = {
+			758 5
+		}
+		victory_points = {
+			6734 3
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			 
+			
+			
+			
+			
+		
+			758 = { naval_base = 4 }
+	}
+		add_core_of = SPR
+	}
+
+	provinces={
+		729 758 3761 6734 6764 6955 9686 9689 11675 11677 11692 11710 11840 
+	}
+
+	local_supplies=0.0 
+}

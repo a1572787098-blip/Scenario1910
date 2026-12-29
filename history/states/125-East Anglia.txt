@@ -1,0 +1,50 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 125
+	name = "STATE_125"
+	manpower = 1427500
+	
+	state_category = city
+
+	history = {
+
+		owner = ENG
+		add_core_of = ENG
+
+		victory_points = { 
+			271 2 
+		}
+
+		victory_points = { 
+			322 3 
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			dockyard = 1
+			 
+			
+			
+			
+			
+			
+
+			
+
+		
+			271 = { naval_base = 2 }
+	}
+		
+	}
+
+	provinces = {
+		221 271 296 322 3287 11221 11253 
+	}
+
+	local_supplies = 0.0 
+}

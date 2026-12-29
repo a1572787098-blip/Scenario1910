@@ -1,0 +1,35 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=1
+	name="STATE_1" 
+	manpower = 342786
+	
+	state_category = town
+
+	history={
+		owner = FRA
+		victory_points = { 3838 1 }
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+			
+		
+			3838 = { naval_base = 2 }
+	}
+		add_core_of = COR
+		add_core_of = FRA
+	}
+
+	provinces={
+		3838 9851 11804 
+	}
+
+	local_supplies=0.0 
+}

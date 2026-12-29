@@ -1,0 +1,39 @@
+# Alpha 1
+
+state = {
+	id = 945
+	name = "STATE_945"
+	manpower = 347730
+	
+	state_category = town
+	
+	resources = {
+		
+	}
+
+	history = { 
+
+		owner = URG
+		add_core_of = URG
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+			
+		
+	}
+
+		victory_points = {
+			1641 1
+		}
+
+	}
+
+	provinces = {
+		1641 1654 10347 12481
+	}
+
+	local_supplies = 0.0 
+}

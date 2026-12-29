@@ -1,0 +1,39 @@
+# Alpha 1
+state = {
+	id = 558
+	name = "STATE_558"
+	manpower = 16515188
+	state_category = rural
+
+	resources = { rubber = 2 }
+
+	history = {
+
+		owner = ENG
+		add_core_of = NGA
+
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+
+			
+
+		
+			2050 = { naval_base = 2 }
+	}
+
+		victory_points = {
+			2050 5 
+		}
+
+	}
+
+	provinces = {
+		2050 4952 12731 12817 12900 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

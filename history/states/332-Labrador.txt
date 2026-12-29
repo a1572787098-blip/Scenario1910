@@ -1,0 +1,33 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=332
+	name="STATE_332"
+	
+	state_category = wasteland
+
+	history={
+		owner = NFL
+		add_core_of = NFL
+		buildings = {
+			infrastructure = 1
+			
+
+			
+		
+			12503 = { naval_base = 1 }
+	}
+		1936.1.1 = { owner = ENG controller = ENG add_core_of = CAN remove_core_of = NFL }
+	}
+
+	provinces={
+		1426 1785 4720 4787 12503 13165 13180 
+	}
+	manpower = 19946
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

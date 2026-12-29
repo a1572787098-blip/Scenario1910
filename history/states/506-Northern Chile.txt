@@ -1,0 +1,43 @@
+# Alpha 1
+state = {
+	id = 506
+	name = "STATE_506" 
+	manpower = 307199
+	
+	state_category = town
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = CHL
+		add_core_of = CHL
+		add_claim_by = BOL
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			
+			
+			
+			
+			
+		
+			12994 = { naval_base = 1 }
+	}
+		
+		victory_points = {
+			12994 10
+		}
+
+	}
+
+	provinces = {
+		5146 5171 12994 13301 13302 13304
+	}
+
+	local_supplies = 0.0 
+}

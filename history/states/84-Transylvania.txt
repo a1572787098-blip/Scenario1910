@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+ id = 84
+ name = "STATE_84"
+ manpower = 1652625
+ state_category = town
+ resources = {
+		
+	}
+ history = {
+  owner = AUS
+  add_core_of = ROM
+add_core_of = TRA
+add_core_of = AUS
+  victory_points = { 690 5 }
+  buildings = {
+			infrastructure = 2
+   
+			
+			
+			
+  
+	}
+  1936.1.1 = {
+   owner = ROM
+   controller = ROM
+   remove_core_of = AUS
+  }
+
+ }
+ provinces = { 676 690 693 3665 3676 3694 6679 6709 9619 11622 11639 }
+ local_supplies = 0.0
+}

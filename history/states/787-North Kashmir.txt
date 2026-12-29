@@ -1,0 +1,36 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=787
+	name="STATE_787" 
+	manpower = 1457576
+	
+	state_category = rural
+
+	history={
+		victory_points = {
+			1910 1
+		}
+		owner = ENG
+		add_core_of = RAJ
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+		add_core_of = PAK
+		add_claim_by = RAJ
+		add_core_of = KAS
+		add_core_of = KHL
+		1936.1.1 = { owner = RAJ controller = RAJ remove_core_of = RAJ }
+	}
+
+	provinces={
+		1910 2041 2084 10821 
+	}
+
+	local_supplies=0.0 
+}

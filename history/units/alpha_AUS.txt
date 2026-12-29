@@ -1,0 +1,98 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 0 y = 3 } cavalry = { x = 1 y = 0 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "AUS 第1正规步兵部队" location = 6889 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第2正规步兵部队" location = 11542 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第3正规步兵部队" location = 11666 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第4正规步兵部队" location = 9660 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第5正规步兵部队" location = 3569 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第6正规步兵部队" location = 6626 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第7正规步兵部队" location = 9427 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第8正规步兵部队" location = 11401 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第9正规步兵部队" location = 9648 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第10正规步兵部队" location = 688 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第11正规步兵部队" location = 6711 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第12正规步兵部队" location = 9692 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第13正规步兵部队" location = 11899 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第14正规步兵部队" location = 11659 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第15正规步兵部队" location = 6720 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第16正规步兵部队" location = 690 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第17正规步兵部队" location = 673 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第18正规步兵部队" location = 3943 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第19正规步兵部队" location = 11479 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第20正规步兵部队" location = 9606 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第21正规步兵部队" location = 11581 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第22正规步兵部队" location = 3583 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第23正规步兵部队" location = 11564 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第24正规步兵部队" location = 11610 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第25正规步兵部队" location = 577 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第26正规步兵部队" location = 11691 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第27正规步兵部队" location = 3581 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第28正规步兵部队" location = 11411 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第29正规步兵部队" location = 619 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第30正规步兵部队" location = 3614 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第31正规步兵部队" location = 6700 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第32正规步兵部队" location = 9894 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.92 }
+ division = { name = "AUS 第1骑兵部队" location = 3924 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第2骑兵部队" location = 9569 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第3骑兵部队" location = 9627 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第4骑兵部队" location = 732 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第5骑兵部队" location = 9821 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第6骑兵部队" location = 716 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第7骑兵部队" location = 6562 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.90 }
+ division = { name = "AUS 第1地方守备部队" location = 6626 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第2地方守备部队" location = 442 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第3地方守备部队" location = 3585 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第4地方守备部队" location = 3673 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第5地方守备部队" location = 6573 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第6地方守备部队" location = 665 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ division = { name = "AUS 第7地方守备部队" location = 9665 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.75 }
+ fleet = { name = "AUS 第1舰队" naval_base = 11564 task_force = { name = "AUS 第1分舰队" location = 11564
+   ship = { name = "Habsburg" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "Babenberg" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "Erzherzog Friedrich" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 装甲巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 装甲巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 潜艇 03" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = AUS } } }
+ } }
+ fleet = { name = "AUS 第2舰队" naval_base = 6626 task_force = { name = "AUS 第2分舰队" location = 6626
+   ship = { name = "Árpád" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "Erzherzog Karl" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "Erzherzog Ferdinand Max" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 装甲巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 驱逐舰 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 鱼雷艇 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = AUS } } }
+   ship = { name = "AUS 潜艇 02" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = AUS } } }
+ } }
+}
+air_wings = {
+ 4 = { wf_blimp1 = { owner = "AUS" amount = 1 } }
+}

@@ -1,0 +1,36 @@
+# Alpha 1
+state = {
+	id = 954
+	name = "STATE_954"
+	manpower = 58760
+	
+	state_category = rural
+	
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = ARG
+		add_core_of = ARG
+		add_core_of = WLA
+
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+
+		victory_points = {
+			5173 1 
+		}
+		
+	}
+
+	provinces = {
+		2169 5173 12946 12952 13305
+	}
+
+	local_supplies = 0.0 
+}

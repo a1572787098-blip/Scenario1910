@@ -1,0 +1,44 @@
+# Alpha 1
+state = {
+	id = 1060
+	name = "STATE_1060"
+	manpower = 793060
+	
+	
+	state_category = town
+	
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = MAL
+		add_core_of = MAL
+
+		victory_points = {
+			13376 2 
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+
+			
+			
+
+			
+
+		
+			13376 = { naval_base = 1 }
+	}
+		1910.1.1 = { ENG = { set_province_controller = 7427 } }
+		1936.1.1 = { MAL = { set_province_controller = 7427 } }
+	}
+
+	provinces = {
+		4424 10313 13376 7427 
+	}
+
+	local_supplies = 0.0 
+}

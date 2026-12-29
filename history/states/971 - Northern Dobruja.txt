@@ -1,0 +1,44 @@
+# Alpha 1
+state = {
+	id = 971
+	name = "STATE_971" 
+	manpower = 401782 
+	resources = {
+		
+	}
+
+	state_category = city
+
+	history = {
+
+		owner = ROM
+		add_core_of = ROM
+		add_claim_by = BUL
+
+		victory_points = { 
+			657 3 
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			
+			
+			
+		
+			657 = { naval_base = 5 }
+			687 = { naval_base = 1 }
+	}
+		
+	}
+
+	provinces = {
+		657 9635 3076 687
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,29 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=969
+	name="STATE_969"
+	provinces={
+		5214 13340 13361
+	}
+	history={
+	buildings = {
+			infrastructure = 1
+	}
+
+		owner = BRA
+		add_core_of = BRA
+
+		victory_points = {
+			5214 1 
+		}
+		
+	}
+	manpower = 5907
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category = pastoral
+}

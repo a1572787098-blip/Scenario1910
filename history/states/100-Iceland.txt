@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 100
+ name = "STATE_100"
+ manpower = 64765
+ state_category = rural
+ 
+ history = {
+  owner = DEN
+  add_core_of = ICE
+  victory_points = { 12674 1 }
+  buildings = {
+			infrastructure = 2
+   
+			
+			
+			
+  
+			12674 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = ICE
+   controller = ICE
+  }
+
+ }
+ provinces = { 4861 12674 12689 13266 13267 13268 13271 }
+ local_supplies = 0.0
+}

@@ -1,0 +1,42 @@
+# Alpha 1
+state = {
+	id = 951
+	name = "STATE_951"
+	manpower = 247492
+	
+	state_category = rural
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = CHL
+		add_core_of = CHL
+		add_claim_by = PRU
+
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+		
+	}
+		
+		victory_points = {
+			5131 2
+		}
+
+		victory_points = {
+			8217 1
+		}
+
+	}
+
+	provinces = {
+		5131 8217 8231 13303
+	}
+
+	local_supplies = 0.0 
+}

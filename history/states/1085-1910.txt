@@ -1,0 +1,30 @@
+# Alpha 1
+state = {
+ id = 1085
+ name = "STATE_1085"
+ manpower = 175741
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = TUR
+  add_core_of = TUR
+  
+  buildings = {
+			infrastructure = 1
+   
+  
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   remove_core_of = TUR
+   add_core_of = MNT
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 937 6913 }
+ local_supplies = 1
+}

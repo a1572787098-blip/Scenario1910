@@ -1,0 +1,28 @@
+# Alpha 1
+state = {
+ id = 187
+ name = "STATE_187"
+ manpower = 89585
+ state_category = small_island
+ resources = {
+		
+	}
+ history = {
+  owner = GRE
+  add_core_of = GRE
+  
+  buildings = {
+			infrastructure = 1
+   
+
+  
+	}
+  1936.1.1 = {
+   owner = GRE
+   controller = GRE
+  }
+
+ }
+ provinces = { 3401 }
+ local_supplies = 3
+}

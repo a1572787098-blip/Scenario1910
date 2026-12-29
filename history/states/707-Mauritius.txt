@@ -1,0 +1,29 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=707
+	name="STATE_707"
+	manpower = 361199
+	
+	state_category = small_island
+
+	history={
+		owner = ENG
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+			13018 = { naval_base = 1 }
+	}
+	}
+	
+	provinces={
+		13018 
+	}
+
+	local_supplies=0.0 
+}

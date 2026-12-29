@@ -1,0 +1,37 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=698
+	name="STATE_698"
+	manpower = 190522
+	
+	state_category = small_island
+	
+	history={
+		owner = POR
+		victory_points = {
+			1751 3 
+		}
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+		
+			1751 = { naval_base = 2 }
+	}
+		strategic_state_location = {
+			favorable_approach = 1751
+		}
+		add_core_of = POR
+	}
+	
+	provinces={
+		1751 
+	}
+
+	local_supplies=0.0 
+}

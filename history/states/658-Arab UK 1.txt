@@ -1,0 +1,38 @@
+# Alpha 1
+state = {
+	id = 658
+	name = "STATE_658"
+	manpower = 80000
+	resources = {
+		
+	}
+	
+	state_category = pastoral
+
+
+	history = {
+		
+		owner = UAE
+		add_core_of = UAE
+
+		victory_points = {
+			7960 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+		
+			7960 = { naval_base = 2 }
+	}
+
+	}
+
+	provinces = {
+		2048 7960 8108 10904 
+	}
+
+	local_supplies = 4.0 
+}

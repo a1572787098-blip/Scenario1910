@@ -1,0 +1,37 @@
+# Alpha 1
+
+state = {
+	resources = {
+		
+	}
+
+	id = 490
+	name = "STATE_490"
+	manpower = 56837
+	
+	state_category = pastoral
+
+	history = {
+		owner = ECU 
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+		
+	}
+
+		victory_points = {
+			13289 2
+		}
+
+		add_core_of = PRU
+		add_core_of = ECU
+	}
+
+	provinces = {
+		8149 10942 13289 13290
+	}
+
+	local_supplies = 6.0 
+}

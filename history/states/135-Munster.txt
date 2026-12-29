@@ -1,0 +1,32 @@
+# Alpha 1
+state = {
+ id = 135
+ name = "STATE_135"
+ manpower = 992046
+ state_category = town
+ resources = {
+		
+	}
+ history = {
+  owner = ENG
+  add_core_of = IRE
+add_core_of = ENG
+  victory_points = { 7394 5 }
+victory_points = { 6313 1 }
+  buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+    
+			
+  
+	}
+  1936.1.1 = {
+   owner = IRE
+   controller = IRE
+   remove_core_of = ENG
+  }
+
+ }
+ provinces = { 6289 6313 6405 7394 9284 9310 9405 11237 11267 11334 }
+ local_supplies = 0.0
+}

@@ -1,0 +1,50 @@
+# Alpha 1
+state = {
+	id = 524
+	name = "STATE_524"
+	manpower = 3416861 
+	
+	state_category = large_town
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = JAP
+		add_core_of = CHI
+		add_core_of = PRC
+		add_core_of = FOR
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			 
+			
+			
+			12068 = {
+
+				
+				naval_supply_hub = 1
+			 naval_base = 7
+	}
+			
+		
+			7186 = { naval_base = 1 }
+	}
+
+		victory_points = {
+			7186 5 
+		}
+		victory_points = {
+			12068 1 
+		}
+
+	}
+	provinces = {
+		1091 1175 4096 7186 7214 9955 11914 11959 12027 12068
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,27 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=1004
+	name="STATE_1004"
+	manpower = 285683
+	state_category = rural
+
+	history={
+		owner = PER
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+		add_core_of = PER
+	}
+	provinces={
+		7573 1521 10351
+	}
+
+	local_supplies=0.0 
+}

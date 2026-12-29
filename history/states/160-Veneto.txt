@@ -1,0 +1,53 @@
+# Alpha 1
+state = {
+	id = 160
+	name = "STATE_160"
+	resources = { steel = 5 }
+	
+	state_category = large_city
+
+	history = {
+		owner = ITA
+		victory_points = { 
+			11584 10 
+		}
+		victory_points = { 
+			3604 3 
+		}
+		victory_points = { 
+			603 1
+		}
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 2
+			 
+			
+			
+			
+			
+			
+		
+			11584 = { naval_base = 4 }
+	}
+		add_core_of = ITA
+		add_core_of = LBV
+		1939.1.1 = {
+			buildings = {
+				dockyard = 2
+				industrial_complex = 5
+			}
+		}
+
+	}
+
+	provinces = {
+		603 628 3604 3657 6656 9582 9613 11584 
+	}
+	manpower = 3089611
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 5.0 
+}

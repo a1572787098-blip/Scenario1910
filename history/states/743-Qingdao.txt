@@ -1,0 +1,28 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 743
+	name = "STATE_743"
+	manpower = 239928
+	state_category = city
+	history = {
+		owner = GER
+		add_core_of = CHI
+		add_claim_by = GER
+		victory_points = { 10000 5 }
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+		
+	}
+	}
+	provinces = { 10000 }
+	local_supplies = 1
+}

@@ -1,0 +1,68 @@
+# Alpha 1
+state = {
+	id = 127
+	name = "STATE_127" 
+	manpower = 2768663
+
+	resources = {
+		
+	}
+
+	state_category = large_city
+
+	history = {
+
+		owner = ENG
+		add_core_of = ENG
+
+		victory_points = { 
+			3501 20 
+		}
+		victory_points = { 
+			9458 15 
+		}
+
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 3
+			arms_factory = 1
+			dockyard = 4
+			air_base = 1
+			 
+			
+			
+			
+			
+			
+			
+			
+			3501 = {
+
+				
+				coastal_bunker = 3
+			 naval_base = 4
+	}
+			
+			13070 = {
+				
+				naval_facility = 1
+			}
+		
+			9458 = { naval_base = 7 }
+	}
+		
+		1939.1.1 = {
+			buildings = {
+				dockyard = 3
+				industrial_complex = 2
+			}
+		}
+
+	}
+
+	provinces = {
+		507 3501 6489 9458 11446 13070 
+	}
+
+	local_supplies = 16.0 
+}

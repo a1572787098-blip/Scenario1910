@@ -1,0 +1,36 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=1012
+	name="STATE_1012"
+	provinces={
+		7049 8098 8066
+	}
+	state_category = town
+	manpower = 427559
+
+	history = {
+		owner = ENG
+		add_core_of = RAJ
+		add_core_of = KLT
+		add_core_of = PAK
+		add_core_of = BLC
+
+		buildings = {
+			infrastructure = 2
+			 
+		
+	}
+
+		victory_points = {
+			8098 1 
+		}
+		1936.1.1 = { owner = RAJ controller = RAJ remove_core_of = RAJ }
+	}
+	
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

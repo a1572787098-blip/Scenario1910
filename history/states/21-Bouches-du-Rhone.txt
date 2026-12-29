@@ -1,0 +1,49 @@
+# Alpha 1
+
+state={
+	id=21
+	name="STATE_21" 
+	manpower = 1724322 
+	resources = { aluminium = 21 }
+
+	state_category = city
+
+	history={
+		owner = FRA
+		victory_points = {
+			11834 10
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 2
+			
+			
+			
+			
+			
+			
+			11834 = {
+
+				
+				coastal_bunker = 1
+			 naval_base = 3
+	}
+		
+	}
+		add_core_of = OCC
+		add_core_of = FRA
+		1939.1.1 = {
+			buildings = {
+				dockyard = 2
+			}
+		}
+	}
+
+	provinces={
+		958 3762 11834 11849 11875 
+	}
+
+	local_supplies=0.0 
+}

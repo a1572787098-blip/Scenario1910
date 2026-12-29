@@ -1,0 +1,32 @@
+# Alpha 1
+
+state={
+	id=296
+	name="STATE_296" 
+	manpower = 283294
+	
+	state_category = enclave
+	resources={
+		
+	}
+	history={
+		owner = POR
+		add_core_of = GNB
+		victory_points = {
+			12891 1
+		}
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			12891 = { naval_base = 1 }
+	}
+	}
+
+	provinces={
+		12747 12891 
+	}
+
+	local_supplies=0.0 
+}

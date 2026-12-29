@@ -1,0 +1,36 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=783
+	name="STATE_783" 
+	manpower = 10384
+	
+	state_category = pastoral
+
+	history={
+		victory_points = {
+			12857 1
+		}
+
+		owner = MOR
+		add_core_of = MOR
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			12857 = { naval_base = 1 }
+	}
+		1936.1.1 = { owner = SPR controller = SPR }
+	}
+
+	provinces={
+		12857
+	}
+
+	local_supplies=0.0 
+}

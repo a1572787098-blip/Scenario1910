@@ -1,0 +1,55 @@
+# Alpha 1
+state = {
+
+	id = 1027
+	name = "STATE_1027" 
+	manpower = 1650840 
+
+	resources={
+		
+	}
+	
+	state_category = town
+
+	history = {
+
+		owner = USA
+		add_core_of = PHI
+
+		buildings = {
+			infrastructure = 2
+
+			
+			
+			
+
+			
+
+			
+
+		
+			7351 = { naval_base = 1 }
+			1415 = { naval_base = 1 }
+	}
+		1939.1.1 = {
+			buildings = {
+				industrial_complex = 4
+			}
+		}
+
+		victory_points = {
+			7351 2 
+		}
+
+		victory_points = {
+			1415 1 
+		}
+		
+	}
+
+	provinces = {
+		1415 4423 7275 7351 10165 10280 12253
+	}
+
+	local_supplies = 0.0 
+}

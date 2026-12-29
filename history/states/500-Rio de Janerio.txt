@@ -1,0 +1,50 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=500
+	name="STATE_500"
+	manpower = 2961430
+	
+	state_category = large_city
+	
+	history={
+		owner = BRA
+		add_core_of = BRA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			 
+			
+			
+			
+			
+			10980 = {
+
+				
+                landmark_cristo_redentor = {
+                    level = 1
+                    allowed = {
+                        has_dlc = "Gotterdammerung"
+                    }
+                }
+			 naval_base = 5
+	}
+		
+	}
+		victory_points = {
+			10980 10
+		}
+	}
+
+	provinces={
+		5172 8190 10980 12996 
+	}
+
+	local_supplies=0.0 
+}

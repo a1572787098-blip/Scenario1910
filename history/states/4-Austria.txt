@@ -1,0 +1,63 @@
+# Alpha 1
+state = {
+	id = 4
+	name = "STATE_4"
+	manpower = 1828755 
+
+	resources = { steel = 9 aluminium = 3 }
+	
+	state_category = large_city
+	
+	history = {
+
+		owner = AUS
+		add_core_of = AUS
+
+		victory_points = {
+			11666 30 
+		}
+
+		victory_points = {
+			732 10
+		}
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 3
+			air_base = 1
+			
+			
+			
+			
+            11666 = {
+                landmark_hofburg_palace = {
+                    level = 1
+                    allowed = {
+                        has_dlc = "Gotterdammerung"
+                    }
+                }
+            }
+		
+	}
+		
+		1938.3.12 = {
+			owner = GER
+			controller = GER
+			add_core_of = GER
+		}
+
+		1939.1.1 = {
+			buildings = {
+				anti_air_building = 5
+			}
+		}
+
+	}
+
+	provinces = {
+		704 732 3718 6552 6690 6723 6739 9527 11651 11666 
+	}
+
+	local_supplies = 0.0 
+}

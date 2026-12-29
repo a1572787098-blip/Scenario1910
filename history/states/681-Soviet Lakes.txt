@@ -1,0 +1,47 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 681
+	name = "STATE_681" 
+	manpower = 1427730
+
+	state_category = town
+
+	history = {
+
+		owner = ENG
+		add_core_of = SAF
+
+		buildings = {
+			infrastructure = 2
+			 
+			
+			
+
+			12589 = {
+
+				
+			    
+				dam = 1
+			 naval_base = 3
+	}
+		
+	}
+
+		victory_points = {
+			12589 10 
+		}
+		
+	
+		1936.1.1 = { owner = SAF controller = SAF }
+		}
+
+	provinces = {
+		1509 4528 4822 5203 10415 10442 10697 12419 12547 12589 12692 
+	}
+
+	local_supplies = 0.0 
+}

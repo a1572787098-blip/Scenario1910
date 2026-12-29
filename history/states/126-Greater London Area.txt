@@ -1,0 +1,67 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=126
+	name="STATE_126"
+	manpower = 8356487
+	
+	state_category = megalopolis
+
+	history={
+		owner = ENG
+		victory_points = {
+			6103 50 
+		}
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 6
+			arms_factory = 1
+			dockyard = 5
+			 
+			
+			
+			
+			
+			
+			
+			11374 = {
+
+				
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			 naval_base = 7
+	}
+
+			6103 = { 
+			    landmark_big_ben = {
+			        allowed = {
+			            has_dlc = "Gotterdammerung"
+			        }
+			        level = 1
+			    }
+			}
+
+		
+	}
+		add_core_of = ENG
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 4
+				industrial_complex = 4
+			}
+		}
+	}
+
+	provinces={
+		6103 9239 11333 11374 
+	}
+
+	local_supplies=0.0 
+}

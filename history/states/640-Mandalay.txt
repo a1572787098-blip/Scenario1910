@@ -1,0 +1,36 @@
+# Alpha 1
+state = {
+	id = 640
+	name = "STATE_640"
+
+	resources = {
+		
+	}
+	
+	manpower = 143589
+	state_category = town
+	
+	history = {
+
+		owner = ENG
+		add_core_of = BRM
+
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+
+		victory_points = {
+			1492 3 
+		}
+		1936.1.1 = { owner = BRM controller = BRM }
+	}
+
+	provinces = {
+		1492 4585 4626 7469 7562 12404 
+	}
+
+	local_supplies = 0.000
+	buildings_max_level_factor = 1.000
+}

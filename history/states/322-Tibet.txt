@@ -1,0 +1,26 @@
+# Alpha 1
+
+
+state = {
+	id = 322
+	name = "STATE_322"
+	manpower = 756310
+	state_category = large_town
+	resources = {
+		
+	}
+	history = {
+		owner = TIB
+		add_core_of = TIB
+		add_core_of = CHI
+		victory_points = { 2010 5 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+		
+	}
+	}
+	provinces = { 2010 2093 4994 5011 7926 8068 10755 10918 }
+	local_supplies = 1
+}

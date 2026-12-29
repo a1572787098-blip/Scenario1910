@@ -1,0 +1,23 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 1098
+ name = "STATE_1098"
+ 
+ manpower = 136235
+ state_category = rural
+ history = {
+  owner = ENG
+  add_core_of = CHI
+  add_claim_by = ENG
+  victory_points = { 4205 1 }
+  buildings = {
+			infrastructure = 2  
+	}
+ }
+ provinces = { 4205 }
+ local_supplies = 0
+}

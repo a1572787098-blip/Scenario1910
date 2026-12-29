@@ -1,0 +1,46 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=366
+	name="STATE_366"
+	manpower = 1233876
+	
+	state_category = city
+
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			dockyard = 1
+			
+			
+			
+			
+			
+			
+			
+		
+			1572 = { naval_base = 1 }
+			1843 = { naval_base = 3 }
+			7388 = { naval_base = 2 }
+			10352 = { naval_base = 1 }
+	}
+		add_core_of = USA
+		victory_points = {
+			1843 5 
+		}
+
+	}
+
+	provinces={
+		866 1556 1572 1584 1843 1913 7388 9834 10352 10380 10407 10489 12353 12381 12439 12752 
+	}
+	
+
+	local_supplies=10.0 
+}

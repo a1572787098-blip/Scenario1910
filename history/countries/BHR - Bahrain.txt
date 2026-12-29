@@ -1,0 +1,11 @@
+capital = 1014
+
+if = {
+    limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 }
+    set_cosmetic_tag = BHR_Y10
+    set_politics = { ruling_party = neutrality elections_allowed = no }
+    set_popularities = { neutrality = 100 }
+    set_party_name = { ideology = neutrality name = y10_court_BHR long_name = y10_court_BHR }
+    recruit_character = BHR_sc1910_leader
+    promote_character = BHR_sc1910_leader
+}

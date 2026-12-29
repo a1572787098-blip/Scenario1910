@@ -1,0 +1,41 @@
+# Alpha 1
+state = {
+	id = 274
+	name = "STATE_274"
+	state_category = rural
+	manpower = 2728150
+
+	resources = {
+		
+	} 
+
+	history = {
+
+		owner = ENG
+		add_core_of = GHA
+
+		victory_points = {
+			10862 2 
+		}
+
+		victory_points = {
+			12787 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			10862 = { naval_base = 1 }
+	}
+
+	}
+
+	provinces = {
+		8039 8096 10862 12742 12785 12787 13136 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

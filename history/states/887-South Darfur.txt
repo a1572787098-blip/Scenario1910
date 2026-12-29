@@ -1,0 +1,32 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=887
+	name="STATE_887"
+
+	manpower = 680490
+	state_category = wasteland
+	
+	history = {
+		owner = SUD
+		add_core_of = SUD
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+
+	
+		1936.1.1 = { owner = ENG controller = ENG }
+		}
+
+	provinces={
+		1960 5060 10857 
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

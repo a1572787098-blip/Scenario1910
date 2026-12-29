@@ -1,0 +1,41 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 736
+ name = "STATE_736"
+ manpower = 996918
+ state_category = city
+ 
+ history = {
+  owner = AUS
+  add_core_of = ITA
+add_core_of = SLV
+add_core_of = LBV
+add_core_of = AUS
+  victory_points = { 6626 3 }
+  buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 2
+   
+			
+			
+			
+  
+			6626 = { naval_base = 3 }
+	}
+  1936.1.1 = {
+   owner = ITA
+   controller = ITA
+   remove_core_of = AUS
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 599 6626 11595 }
+ local_supplies = 0.0
+}

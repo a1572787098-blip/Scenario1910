@@ -1,0 +1,31 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 1083
+ name = "STATE_1083"
+ manpower = 192683
+ state_category = rural
+ 
+ history = {
+  owner = GER
+  add_core_of = GER
+  
+  buildings = {
+			infrastructure = 1
+   
+  
+	}
+  1936.1.1 = {
+   owner = POL
+   controller = POL
+   remove_core_of = GER
+   add_core_of = POL
+  }
+
+ }
+ provinces = { 9290 }
+ local_supplies = 1
+}

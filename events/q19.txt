@@ -1,0 +1,2107 @@
+add_namespace = q19
+country_event = {
+    id = q19.1
+    title = q19.1.t
+    desc = q19.1.d
+    is_triggered_only = yes
+    option = {
+        name = q19.1.a
+        ai_chance = { factor = 1 }
+        set_country_flag = q19_police
+    }
+}
+country_event = {
+    id = q19.5
+    title = q19.5.t
+    desc = q19.5.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+    }
+    option = {
+        name = q19.5.a
+        ai_chance = { factor = 1 }
+        add_to_variable = { q19_crisis = 2 } q19_refresh = yes
+    }
+}
+country_event = {
+    id = q19.2
+    title = q19.2.t
+    desc = q19.2.d
+    is_triggered_only = yes
+    option = {
+        name = q19.2.a
+        ai_chance = { factor = 1 }
+    }
+}
+country_event = {
+    id = q19.3
+    title = q19.3.t
+    desc = q19.3.d
+    is_triggered_only = yes
+    trigger = {
+        controls_state = 1035 CHI = { has_country_flag = q19_war  }
+    }
+    option = {
+        name = q19.3.a
+        ai_chance = { factor = 1 }
+        recruit_character = q19_sun promote_character = q19_sun if = {
+            limit = {
+                owns_state = 1035
+            }
+            set_capital = { state = 1035 }
+        }
+    }
+}
+country_event = {
+    id = q19.4
+    title = q19.4.t
+    desc = q19.4.d
+    is_triggered_only = yes
+    option = {
+        name = q19.4.a
+        ai_chance = { factor = 1 }
+    }
+}
+country_event = {
+    id = q19.10
+    title = q19.10.t
+    desc = q19.10.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active has_country_flag = q19_war country_exists = QRP has_war_with = QRP
+    }
+    option = {
+        name = q19.10.a
+        ai_chance = { factor = 90 modifier = { factor = 100 is_historical_focus_on = yes } }
+        QRP = {
+            country_event = { id = q19.11 }
+        }
+    }
+    option = {
+        name = q19.10.b
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        q19_no_north = yes
+    }
+}
+country_event = {
+    id = q19.11
+    title = q19.11.t
+    desc = q19.11.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = {
+            has_country_flag = q19_active has_country_flag = q19_war country_exists = QRP has_war_with = QRP
+        }
+    }
+    option = {
+        name = q19.11.a
+        ai_chance = { factor = 90 modifier = { factor = 100 is_historical_focus_on = yes } }
+        CHI = {
+            set_country_flag = q19_pause white_peace = QRP country_event = { id = q19.12 days = 7 }
+        }
+    }
+    option = {
+        name = q19.11.b
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        CHI = {
+            q19_no_south = yes
+        }
+    }
+}
+country_event = {
+    id = q19.12
+    title = q19.12.t
+    desc = q19.12.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active has_country_flag = q19_war country_exists = QRP has_country_flag = q19_pause
+    }
+    option = {
+        name = q19.12.a
+        ai_chance = { factor = 90 modifier = { factor = 100 is_historical_focus_on = yes } }
+        QRP = {
+            country_event = { id = q19.13 }
+        }
+    }
+    option = {
+        name = q19.12.b
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        q19_no_north = yes
+    }
+}
+country_event = {
+    id = q19.13
+    title = q19.13.t
+    desc = q19.13.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = {
+            has_country_flag = q19_active has_country_flag = q19_war country_exists = QRP has_country_flag = q19_pause
+        }
+    }
+    option = {
+        name = q19.13.a
+        ai_chance = { factor = 90 modifier = { factor = 100 is_historical_focus_on = yes } }
+        CHI = {
+            q19_settle = yes
+        }
+    }
+    option = {
+        name = q19.13.b
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        CHI = {
+            q19_no_south = yes
+        }
+        set_country_flag = q19_sun_path
+    }
+}
+country_event = {
+    id = q19.30
+    title = q19.30.t
+    desc = q19.30.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_ENG  }
+    }
+    option = {
+        name = q19.30.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_ENG
+                }
+                clr_country_flag = q19_sent_invest_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG }
+                    }
+                    set_country_flag = q19_invest_ENG random_owned_state = {
+                        limit = {
+                            is_controlled_by = ROOT
+                        }
+                        add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.30.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_ENG
+                }
+                clr_country_flag = q19_sent_invest_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.40
+    title = q19.40.t
+    desc = q19.40.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_advisor_ENG  }
+    }
+    option = {
+        name = q19.40.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_ENG
+                }
+                clr_country_flag = q19_sent_advisor_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG }
+                    }
+                    add_ideas = q19_mission_ENG
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.40.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_ENG
+                }
+                clr_country_flag = q19_sent_advisor_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG }
+                    }
+                    clr_country_flag = q19_busy
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.31
+    title = q19.31.t
+    desc = q19.31.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_FRA  }
+    }
+    option = {
+        name = q19.31.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_FRA
+                }
+                clr_country_flag = q19_sent_invest_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA }
+                    }
+                    set_country_flag = q19_invest_FRA random_owned_state = {
+                        limit = {
+                            is_controlled_by = ROOT
+                        }
+                        add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.31.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_FRA
+                }
+                clr_country_flag = q19_sent_invest_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.41
+    title = q19.41.t
+    desc = q19.41.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_advisor_FRA  }
+    }
+    option = {
+        name = q19.41.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_FRA
+                }
+                clr_country_flag = q19_sent_advisor_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA }
+                    }
+                    add_ideas = q19_mission_FRA
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.41.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_FRA
+                }
+                clr_country_flag = q19_sent_advisor_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA }
+                    }
+                    clr_country_flag = q19_busy
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.32
+    title = q19.32.t
+    desc = q19.32.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_GER  }
+    }
+    option = {
+        name = q19.32.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_GER
+                }
+                clr_country_flag = q19_sent_invest_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER }
+                    }
+                    set_country_flag = q19_invest_GER random_owned_state = {
+                        limit = {
+                            is_controlled_by = ROOT
+                        }
+                        add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.32.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_GER
+                }
+                clr_country_flag = q19_sent_invest_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.42
+    title = q19.42.t
+    desc = q19.42.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_advisor_GER  }
+    }
+    option = {
+        name = q19.42.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_GER
+                }
+                clr_country_flag = q19_sent_advisor_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER }
+                    }
+                    add_ideas = q19_mission_GER
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.42.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_GER
+                }
+                clr_country_flag = q19_sent_advisor_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER }
+                    }
+                    clr_country_flag = q19_busy
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.33
+    title = q19.33.t
+    desc = q19.33.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_JAP  }
+    }
+    option = {
+        name = q19.33.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_JAP
+                }
+                clr_country_flag = q19_sent_invest_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP }
+                    }
+                    set_country_flag = q19_invest_JAP random_owned_state = {
+                        limit = {
+                            is_controlled_by = ROOT
+                        }
+                        add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.33.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_JAP
+                }
+                clr_country_flag = q19_sent_invest_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.43
+    title = q19.43.t
+    desc = q19.43.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_advisor_JAP  }
+    }
+    option = {
+        name = q19.43.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_JAP
+                }
+                clr_country_flag = q19_sent_advisor_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP }
+                    }
+                    add_ideas = q19_mission_JAP
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.43.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_JAP
+                }
+                clr_country_flag = q19_sent_advisor_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP }
+                    }
+                    clr_country_flag = q19_busy
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.34
+    title = q19.34.t
+    desc = q19.34.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_SOV  }
+    }
+    option = {
+        name = q19.34.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_SOV
+                }
+                clr_country_flag = q19_sent_invest_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV }
+                    }
+                    set_country_flag = q19_invest_SOV if = {
+                        limit = {
+                            714 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                        }
+                        714 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+                    }
+                    if = {
+                        limit = {
+                            328 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                        }
+                        328 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+                    }
+                    if = {
+                        limit = {
+                            714 = { is_owned_and_controlled_by = CHI }
+                        }
+                        build_railway = { level = 3 path = { 4506 12485 4876 } }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.34.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_SOV
+                }
+                clr_country_flag = q19_sent_invest_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.44
+    title = q19.44.t
+    desc = q19.44.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_advisor_SOV  }
+    }
+    option = {
+        name = q19.44.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_SOV
+                }
+                clr_country_flag = q19_sent_advisor_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV }
+                    }
+                    add_ideas = q19_mission_SOV
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.44.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_advisor_SOV
+                }
+                clr_country_flag = q19_sent_advisor_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV }
+                    }
+                    clr_country_flag = q19_busy
+                }
+                else = {
+                    clr_country_flag = q19_busy
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.35
+    title = q19.35.t
+    desc = q19.35.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_invest_USA  }
+    }
+    option = {
+        name = q19.35.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_USA
+                }
+                clr_country_flag = q19_sent_invest_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA }
+                    }
+                    set_country_flag = q19_invest_USA random_owned_state = {
+                        limit = {
+                            is_controlled_by = ROOT
+                        }
+                        add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                    }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.35.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_invest_USA
+                }
+                clr_country_flag = q19_sent_invest_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.50
+    title = q19.50.t
+    desc = q19.50.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_ENG  }
+    }
+    option = {
+        name = q19.50.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_ENG
+                }
+                clr_country_flag = q19_sent_peace_debt_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = q19_paid_ENG  }
+                    }
+                    q19_pay_ENG = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.50.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_ENG
+                }
+                clr_country_flag = q19_sent_peace_debt_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = q19_paid_ENG  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.51
+    title = q19.51.t
+    desc = q19.51.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_ENG  }
+    }
+    option = {
+        name = q19.51.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_ENG
+                }
+                clr_country_flag = q19_sent_hard_debt_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = q19_paid_ENG  }
+                    }
+                    q19_pay_ENG = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_ENG
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.51.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_ENG
+                }
+                clr_country_flag = q19_sent_hard_debt_ENG if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = q19_paid_ENG  }
+                    }
+                    set_country_flag = q19_refused_debt_ENG
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_ENG
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.52
+    title = q19.52.t
+    desc = q19.52.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_FRA  }
+    }
+    option = {
+        name = q19.52.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_FRA
+                }
+                clr_country_flag = q19_sent_peace_debt_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = q19_paid_FRA  }
+                    }
+                    q19_pay_FRA = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.52.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_FRA
+                }
+                clr_country_flag = q19_sent_peace_debt_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = q19_paid_FRA  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.53
+    title = q19.53.t
+    desc = q19.53.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_FRA  }
+    }
+    option = {
+        name = q19.53.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_FRA
+                }
+                clr_country_flag = q19_sent_hard_debt_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = q19_paid_FRA  }
+                    }
+                    q19_pay_FRA = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_FRA
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.53.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_FRA
+                }
+                clr_country_flag = q19_sent_hard_debt_FRA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = q19_paid_FRA  }
+                    }
+                    set_country_flag = q19_refused_debt_FRA
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_FRA
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.54
+    title = q19.54.t
+    desc = q19.54.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_GER  }
+    }
+    option = {
+        name = q19.54.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_GER
+                }
+                clr_country_flag = q19_sent_peace_debt_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = q19_paid_GER  }
+                    }
+                    q19_pay_GER = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.54.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_GER
+                }
+                clr_country_flag = q19_sent_peace_debt_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = q19_paid_GER  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.55
+    title = q19.55.t
+    desc = q19.55.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_GER  }
+    }
+    option = {
+        name = q19.55.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_GER
+                }
+                clr_country_flag = q19_sent_hard_debt_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = q19_paid_GER  }
+                    }
+                    q19_pay_GER = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_GER
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.55.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_GER
+                }
+                clr_country_flag = q19_sent_hard_debt_GER if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = q19_paid_GER  }
+                    }
+                    set_country_flag = q19_refused_debt_GER
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_GER
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.56
+    title = q19.56.t
+    desc = q19.56.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_JAP  }
+    }
+    option = {
+        name = q19.56.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_JAP
+                }
+                clr_country_flag = q19_sent_peace_debt_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = q19_paid_JAP  }
+                    }
+                    q19_pay_JAP = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.56.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_JAP
+                }
+                clr_country_flag = q19_sent_peace_debt_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = q19_paid_JAP  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.57
+    title = q19.57.t
+    desc = q19.57.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_JAP  }
+    }
+    option = {
+        name = q19.57.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_JAP
+                }
+                clr_country_flag = q19_sent_hard_debt_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = q19_paid_JAP  }
+                    }
+                    q19_pay_JAP = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_JAP
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.57.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_JAP
+                }
+                clr_country_flag = q19_sent_hard_debt_JAP if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = q19_paid_JAP  }
+                    }
+                    set_country_flag = q19_refused_debt_JAP if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_wargoal_against = JAP }  } create_wargoal = { type = annex_everything target = JAP }  } 
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_JAP
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.58
+    title = q19.58.t
+    desc = q19.58.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_SOV  }
+    }
+    option = {
+        name = q19.58.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_SOV
+                }
+                clr_country_flag = q19_sent_peace_debt_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = q19_paid_SOV  }
+                    }
+                    q19_pay_SOV = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.58.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_SOV
+                }
+                clr_country_flag = q19_sent_peace_debt_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = q19_paid_SOV  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.59
+    title = q19.59.t
+    desc = q19.59.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_SOV  }
+    }
+    option = {
+        name = q19.59.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_SOV
+                }
+                clr_country_flag = q19_sent_hard_debt_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = q19_paid_SOV  }
+                    }
+                    q19_pay_SOV = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_SOV
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.59.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_SOV
+                }
+                clr_country_flag = q19_sent_hard_debt_SOV if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = q19_paid_SOV  }
+                    }
+                    set_country_flag = q19_refused_debt_SOV if = { limit = { has_country_flag = q19_active has_completed_focus = qlx_f36 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_wargoal_against = SOV }  } create_wargoal = { type = annex_everything target = SOV }  } 
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_SOV
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.60
+    title = q19.60.t
+    desc = q19.60.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_USA  }
+    }
+    option = {
+        name = q19.60.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_USA
+                }
+                clr_country_flag = q19_sent_peace_debt_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = q19_paid_USA  }
+                    }
+                    q19_pay_USA = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.60.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_USA
+                }
+                clr_country_flag = q19_sent_peace_debt_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = q19_paid_USA  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.61
+    title = q19.61.t
+    desc = q19.61.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_USA  }
+    }
+    option = {
+        name = q19.61.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_USA
+                }
+                clr_country_flag = q19_sent_hard_debt_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = q19_paid_USA  }
+                    }
+                    q19_pay_USA = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_USA
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.61.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_USA
+                }
+                clr_country_flag = q19_sent_hard_debt_USA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = q19_paid_USA  }
+                    }
+                    set_country_flag = q19_refused_debt_USA
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_USA
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.62
+    title = q19.62.t
+    desc = q19.62.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_ITA  }
+    }
+    option = {
+        name = q19.62.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_ITA
+                }
+                clr_country_flag = q19_sent_peace_debt_ITA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ITA NOT = { has_war_with = ITA } NOT = { has_country_flag = q19_paid_ITA  }
+                    }
+                    q19_pay_ITA = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.62.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_ITA
+                }
+                clr_country_flag = q19_sent_peace_debt_ITA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ITA NOT = { has_war_with = ITA } NOT = { has_country_flag = q19_paid_ITA  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.63
+    title = q19.63.t
+    desc = q19.63.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_ITA  }
+    }
+    option = {
+        name = q19.63.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_ITA
+                }
+                clr_country_flag = q19_sent_hard_debt_ITA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ITA NOT = { has_war_with = ITA } NOT = { has_country_flag = q19_paid_ITA  }
+                    }
+                    q19_pay_ITA = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_ITA
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.63.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_ITA
+                }
+                clr_country_flag = q19_sent_hard_debt_ITA if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ITA NOT = { has_war_with = ITA } NOT = { has_country_flag = q19_paid_ITA  }
+                    }
+                    set_country_flag = q19_refused_debt_ITA
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_ITA
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.64
+    title = q19.64.t
+    desc = q19.64.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_debt_AUS  }
+    }
+    option = {
+        name = q19.64.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_AUS
+                }
+                clr_country_flag = q19_sent_peace_debt_AUS if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = AUS NOT = { has_war_with = AUS } NOT = { has_country_flag = q19_paid_AUS  }
+                    }
+                    q19_pay_AUS = yes
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.64.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_debt_AUS
+                }
+                clr_country_flag = q19_sent_peace_debt_AUS if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = AUS NOT = { has_war_with = AUS } NOT = { has_country_flag = q19_paid_AUS  }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.65
+    title = q19.65.t
+    desc = q19.65.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_debt_AUS  }
+    }
+    option = {
+        name = q19.65.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_AUS
+                }
+                clr_country_flag = q19_sent_hard_debt_AUS if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = AUS NOT = { has_war_with = AUS } NOT = { has_country_flag = q19_paid_AUS  }
+                    }
+                    q19_pay_AUS = yes
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_AUS
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.65.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_debt_AUS
+                }
+                clr_country_flag = q19_sent_hard_debt_AUS if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = AUS NOT = { has_war_with = AUS } NOT = { has_country_flag = q19_paid_AUS  }
+                    }
+                    set_country_flag = q19_refused_debt_AUS
+                }
+                else = {
+                    set_country_flag = q19_refused_debt_AUS
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.66
+    title = q19.66.t
+    desc = q19.66.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_326  }
+    }
+    option = {
+        name = q19.66.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_326
+                }
+                clr_country_flag = q19_sent_peace_lease_326 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 326 = { is_owned_and_controlled_by = ENG }
+                    }
+                    transfer_state = 326
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.66.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_326
+                }
+                clr_country_flag = q19_sent_peace_lease_326 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 326 = { is_owned_and_controlled_by = ENG }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.67
+    title = q19.67.t
+    desc = q19.67.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_326  }
+    }
+    option = {
+        name = q19.67.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_326
+                }
+                clr_country_flag = q19_sent_hard_lease_326 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 326 = { is_owned_and_controlled_by = ENG }
+                    }
+                    transfer_state = 326
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_326
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.67.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_326
+                }
+                clr_country_flag = q19_sent_hard_lease_326 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 326 = { is_owned_and_controlled_by = ENG }
+                    }
+                    set_country_flag = q19_refused_lease_326
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_326
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.68
+    title = q19.68.t
+    desc = q19.68.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_1098  }
+    }
+    option = {
+        name = q19.68.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_1098
+                }
+                clr_country_flag = q19_sent_peace_lease_1098 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 1098 = { is_owned_and_controlled_by = ENG }
+                    }
+                    transfer_state = 1098
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.68.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_1098
+                }
+                clr_country_flag = q19_sent_peace_lease_1098 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 1098 = { is_owned_and_controlled_by = ENG }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.69
+    title = q19.69.t
+    desc = q19.69.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_1098  }
+    }
+    option = {
+        name = q19.69.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_1098
+                }
+                clr_country_flag = q19_sent_hard_lease_1098 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 1098 = { is_owned_and_controlled_by = ENG }
+                    }
+                    transfer_state = 1098
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_1098
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.69.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_1098
+                }
+                clr_country_flag = q19_sent_hard_lease_1098 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } 1098 = { is_owned_and_controlled_by = ENG }
+                    }
+                    set_country_flag = q19_refused_lease_1098
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_1098
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.70
+    title = q19.70.t
+    desc = q19.70.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_729  }
+    }
+    option = {
+        name = q19.70.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_729
+                }
+                clr_country_flag = q19_sent_peace_lease_729 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = POR NOT = { has_war_with = POR } 729 = { is_owned_and_controlled_by = POR }
+                    }
+                    transfer_state = 729
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.70.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_729
+                }
+                clr_country_flag = q19_sent_peace_lease_729 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = POR NOT = { has_war_with = POR } 729 = { is_owned_and_controlled_by = POR }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.71
+    title = q19.71.t
+    desc = q19.71.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_729  }
+    }
+    option = {
+        name = q19.71.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_729
+                }
+                clr_country_flag = q19_sent_hard_lease_729 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = POR NOT = { has_war_with = POR } 729 = { is_owned_and_controlled_by = POR }
+                    }
+                    transfer_state = 729
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_729
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.71.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_729
+                }
+                clr_country_flag = q19_sent_hard_lease_729 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = POR NOT = { has_war_with = POR } 729 = { is_owned_and_controlled_by = POR }
+                    }
+                    set_country_flag = q19_refused_lease_729
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_729
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.72
+    title = q19.72.t
+    desc = q19.72.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_728  }
+    }
+    option = {
+        name = q19.72.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_728
+                }
+                clr_country_flag = q19_sent_peace_lease_728 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } 728 = { is_owned_and_controlled_by = FRA }
+                    }
+                    transfer_state = 728
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.72.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_728
+                }
+                clr_country_flag = q19_sent_peace_lease_728 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } 728 = { is_owned_and_controlled_by = FRA }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.73
+    title = q19.73.t
+    desc = q19.73.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_728  }
+    }
+    option = {
+        name = q19.73.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_728
+                }
+                clr_country_flag = q19_sent_hard_lease_728 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } 728 = { is_owned_and_controlled_by = FRA }
+                    }
+                    transfer_state = 728
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_728
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.73.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_728
+                }
+                clr_country_flag = q19_sent_hard_lease_728 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = FRA NOT = { has_war_with = FRA } 728 = { is_owned_and_controlled_by = FRA }
+                    }
+                    set_country_flag = q19_refused_lease_728
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_728
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.74
+    title = q19.74.t
+    desc = q19.74.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_743  }
+    }
+    option = {
+        name = q19.74.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_743
+                }
+                clr_country_flag = q19_sent_peace_lease_743 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } 743 = { is_owned_and_controlled_by = GER }
+                    }
+                    transfer_state = 743
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.74.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_743
+                }
+                clr_country_flag = q19_sent_peace_lease_743 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } 743 = { is_owned_and_controlled_by = GER }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.75
+    title = q19.75.t
+    desc = q19.75.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_743  }
+    }
+    option = {
+        name = q19.75.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_743
+                }
+                clr_country_flag = q19_sent_hard_lease_743 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } 743 = { is_owned_and_controlled_by = GER }
+                    }
+                    transfer_state = 743
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_743
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.75.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_743
+                }
+                clr_country_flag = q19_sent_hard_lease_743 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = GER NOT = { has_war_with = GER } 743 = { is_owned_and_controlled_by = GER }
+                    }
+                    set_country_flag = q19_refused_lease_743
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_743
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.76
+    title = q19.76.t
+    desc = q19.76.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_peace_lease_745  }
+    }
+    option = {
+        name = q19.76.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_745
+                }
+                clr_country_flag = q19_sent_peace_lease_745 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } 745 = { is_owned_and_controlled_by = JAP }
+                    }
+                    transfer_state = 745
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.76.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_peace_lease_745
+                }
+                clr_country_flag = q19_sent_peace_lease_745 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } 745 = { is_owned_and_controlled_by = JAP }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.77
+    title = q19.77.t
+    desc = q19.77.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_hard_lease_745  }
+    }
+    option = {
+        name = q19.77.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_745
+                }
+                clr_country_flag = q19_sent_hard_lease_745 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } 745 = { is_owned_and_controlled_by = JAP }
+                    }
+                    transfer_state = 745
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_745
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.77.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_hard_lease_745
+                }
+                clr_country_flag = q19_sent_hard_lease_745 if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = JAP NOT = { has_war_with = JAP } 745 = { is_owned_and_controlled_by = JAP }
+                    }
+                    set_country_flag = q19_refused_lease_745
+                }
+                else = {
+                    set_country_flag = q19_refused_lease_745
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.80
+    title = q19.80.t
+    desc = q19.80.d
+    is_triggered_only = yes
+    trigger = {
+        CHI = { has_country_flag = q19_sent_buy  }
+    }
+    option = {
+        name = q19.80.a
+        ai_chance = { factor = 60 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_buy
+                }
+                clr_country_flag = q19_sent_buy if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } ENG = { has_navy_size = { unit = destroyer size > 0 } }
+                    }
+                    ENG = { transfer_ship = { type = destroyer target = CHI } }
+                }
+            }
+        }
+    }
+    option = {
+        name = q19.80.b
+        ai_chance = { factor = 40 }
+        CHI = {
+            if = {
+                limit = {
+                    has_country_flag = q19_sent_buy
+                }
+                clr_country_flag = q19_sent_buy if = {
+                    limit = {
+                        has_country_flag = q19_active country_exists = ENG NOT = { has_war_with = ENG } ENG = { has_navy_size = { unit = destroyer size > 0 } }
+                    }
+                }
+            }
+        }
+    }
+}
+country_event = {
+    id = q19.90
+    title = q19.90.t
+    desc = q19.90.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active GER = { has_war_with = FRA }
+    }
+    option = {
+        name = q19.90.a
+        ai_chance = { factor = 40 }
+    }
+    option = {
+        name = q19.90.b
+        ai_chance = { factor = 60 }
+        set_country_flag = q19_willing
+    }
+}
+country_event = {
+    id = q19.91
+    title = q19.91.t
+    desc = q19.91.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active GER = { has_war_with = FRA } country_exists = FRA NOT = { has_war_with = FRA }
+    }
+    option = {
+        name = q19.91.a
+        ai_chance = { factor = 75 }
+        add_ideas = q19_labor
+    }
+    option = {
+        name = q19.91.b
+        ai_chance = { factor = 25 }
+    }
+}
+country_event = {
+    id = q19.92
+    title = q19.92.t
+    desc = q19.92.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active GER = { has_war_with = FRA } country_exists = FRA NOT = { has_war_with = FRA } OR = { is_in_faction = no is_in_faction_with = FRA } is_subject = no NOT = { has_country_flag = q19_joined  } NOT = { has_country_flag = q19_war  }
+    }
+    option = {
+        name = q19.92.a
+        ai_chance = { factor = 65 }
+        if = { limit = { OR = { NOT = { has_country_flag = qlx_reform } AND = { has_country_flag = q19_active NOT = { has_country_flag = q19_joined } NOT = { has_country_flag = q19_war } GER = { has_war_with = FRA } NOT = { has_war_with = FRA } OR = { is_in_faction = no is_in_faction_with = FRA } } } } set_country_flag = q19_joined if = {
+            limit = {
+                is_in_faction = no FRA = { is_faction_leader = yes }
+            }
+            FRA = { add_to_faction = CHI }
+        }
+        if = {
+            limit = {
+                NOT = { has_war_with = GER }
+            }
+            add_to_war = { targeted_alliance = FRA enemy = GER hostility_reason = asked_to_join }
+        } }
+    }
+    option = {
+        name = q19.92.b
+        ai_chance = { factor = 35 }
+    }
+}
+country_event = {
+    id = q19.93
+    title = q19.93.t
+    desc = q19.93.d
+    is_triggered_only = yes
+    trigger = {
+        has_country_flag = q19_active GER = { has_war_with = FRA } country_exists = GER NOT = { has_war_with = GER } OR = { is_in_faction = no is_in_faction_with = GER } is_subject = no NOT = { has_country_flag = q19_joined  } NOT = { has_country_flag = q19_war  } NOT = { has_completed_focus = qlx_f31  } NOT = { has_completed_focus = q19_f219  }
+    }
+    option = {
+        name = q19.93.a
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        if = { limit = { OR = { NOT = { has_country_flag = qlx_reform } AND = { has_country_flag = q19_active NOT = { has_country_flag = q19_joined } NOT = { has_country_flag = q19_war } GER = { has_war_with = FRA } NOT = { has_war_with = GER } OR = { is_in_faction = no is_in_faction_with = GER } NOT = { has_completed_focus = qlx_f31 } } } } set_country_flag = q19_joined set_country_flag = q19_central if = {
+            limit = {
+                is_in_faction = no GER = { is_faction_leader = yes }
+            }
+            GER = { add_to_faction = CHI }
+        }
+        if = {
+            limit = {
+                NOT = { has_war_with = FRA }
+            }
+            add_to_war = { targeted_alliance = GER enemy = FRA hostility_reason = asked_to_join }
+        } }
+    }
+    option = {
+        name = q19.93.b
+        ai_chance = { factor = 100 }
+    }
+}

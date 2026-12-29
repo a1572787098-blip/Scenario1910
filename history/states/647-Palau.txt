@@ -1,0 +1,53 @@
+# Alpha 1
+state = {
+
+	id = 647
+	name = "STATE_647"
+	state_category = small_island
+	manpower = 9591
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = GER
+		add_core_of = FSM
+		add_core_of = PLU
+
+		buildings = {
+			infrastructure = 2
+
+			
+			
+			
+			
+
+		
+			4357 = { naval_base = 1 }
+	}
+		
+		victory_points = {
+			4357 1 
+		}
+
+		victory_points = {
+			12103 2 
+		}
+
+		strategic_province_location = {
+			defensive_chokepoint = 12103
+		}
+		strategic_province_location = {
+			defensible_coastline = 4357
+		}
+		1936.1.1 = { owner = JAP controller = JAP }
+	}
+
+	provinces = {
+		4357 12103
+	}
+
+	local_supplies = 0.0 
+}

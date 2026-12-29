@@ -1,0 +1,32 @@
+# Alpha 1
+state={
+	id=1047
+	name="STATE_1047"
+	resources={
+		
+	}
+
+	history={
+		owner = HOL
+		add_core_of = INS
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			7384 = { naval_base = 1 }
+	}
+
+		victory_points = {
+			7384 1
+		}
+	}
+
+	provinces={
+		7384 7396 4211
+	}
+	manpower = 296319
+	state_category = small_island
+
+	local_supplies=0.0 
+}

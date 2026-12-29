@@ -1,0 +1,41 @@
+# Alpha 1
+state=
+{
+	id=422
+	name="STATE_422"
+	manpower = 4698576
+	
+	state_category = rural
+
+	resources = { rubber = 3 }
+
+	history={
+		add_core_of = SRL
+		owner = ENG
+		victory_points = {
+			10201 3 
+		}
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+			
+			7260 = {
+
+				
+				coastal_bunker = 3
+			 naval_base = 2
+	}
+		
+			10201 = { naval_base = 3 }
+	}
+
+	}
+	
+	provinces={
+		1213 4219 7260 7344 10201 10229 10287 12258 
+	}
+
+	local_supplies=0.0 
+}

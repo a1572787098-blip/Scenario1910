@@ -1,0 +1,37 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 163
+ name = "STATE_163"
+ manpower = 18519
+ state_category = enclave
+ 
+ history = {
+  owner = AUS
+  add_core_of = CRO
+add_core_of = LBV
+add_core_of = AUS
+  victory_points = { 3943 5 }
+  buildings = {
+			infrastructure = 2
+    
+			
+  
+			3943 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = ITA
+   controller = ITA
+   remove_core_of = AUS
+   add_core_of = YUG
+   start_resistance = CRO 
+		set_compliance = 70
+  }
+
+ }
+ provinces = { 3943 }
+ local_supplies = 0.0
+}

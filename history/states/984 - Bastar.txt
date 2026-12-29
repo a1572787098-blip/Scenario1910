@@ -1,0 +1,30 @@
+# Alpha 1
+
+state={
+	id=984
+	name="STATE_984" 
+	manpower = 28599 
+	
+	state_category = rural
+	
+	resources={
+		
+	}
+
+	history={
+		owner = ENG
+		add_core_of = RAJ
+		buildings = {
+			infrastructure = 1
+			 
+		
+	}
+		1936.1.1 = { owner = RAJ controller = RAJ remove_core_of = RAJ }
+	}
+
+	provinces={
+		7465 1622 12490 12241 12420 4557 1579 10469
+	}
+
+	local_supplies=0.0 
+}

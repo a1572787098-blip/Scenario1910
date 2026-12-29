@@ -1,0 +1,26 @@
+# Alpha 1
+
+
+state = {
+	id = 323
+	name = "STATE_323"
+	manpower = 5500000
+	state_category = town
+	resources = {
+		
+	}
+	history = {
+		owner = NEP
+		add_core_of = NEP
+		victory_points = { 4987 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			
+		
+	}
+	}
+	provinces = { 4386 4987 5310 7374 10825 10910 12892 }
+	local_supplies = 1
+}

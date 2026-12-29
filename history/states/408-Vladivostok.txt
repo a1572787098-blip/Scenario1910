@@ -1,0 +1,45 @@
+# Alpha 1
+
+state = {
+	id = 408
+	name = "STATE_408"
+	manpower = 702631
+	resources = {
+		
+	}
+	
+	state_category = town
+
+	history={
+		owner = SOV
+		victory_points = {
+			957 15
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			
+			957 = {
+
+				
+				coastal_bunker = 3
+				naval_supply_hub = 1
+			 naval_base = 5
+	}
+		
+	}
+		add_core_of = SOV
+		add_core_of = FER
+		add_core_of = VLA
+	}
+
+	provinces = {
+		664 681 810 837 957 3695 3723 3739 3753 3787 3811 3815 3843 3977 5427 6684 6686 6715 6833 6838 6961 6989 9639 9641 9762 9895 9926 11624 11626 11629 11643 11745 11750 11765 11777 11879 11904 
+	}
+
+	local_supplies = 0.0 
+}

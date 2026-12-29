@@ -1,0 +1,29 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 1034
+	name = "STATE_1034"
+	manpower = 2268209
+	state_category = town
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		victory_points = { 10076 3 }
+		victory_points = { 4091 1 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+			
+		
+	}
+	}
+	provinces = { 996 1089 4091 7120 10076 11928 11982 13142 }
+	local_supplies = 2
+}

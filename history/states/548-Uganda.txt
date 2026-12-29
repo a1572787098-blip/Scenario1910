@@ -1,0 +1,33 @@
+# Alpha 1
+state={
+	id=548
+	name="STATE_548"
+
+	state_category = rural
+	resources={
+		
+	}
+	history={
+		owner = ENG
+		buildings = {
+			infrastructure = 2
+			
+
+		
+	}
+		add_core_of = UGA
+		victory_points = {
+			12989 1
+		}
+		1910.1.1 = { BEL = { set_province_controller = 7133 } }
+		1936.1.1 = { ENG = { set_province_controller = 7133 } }
+	}
+
+	provinces={
+		3854 7088 7133 8223 12929 12989 13177 
+	}
+	manpower = 3026289
+	buildings_max_level_factor=1.000
+
+	local_supplies=0.0 
+}

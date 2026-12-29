@@ -1,0 +1,84 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 137
+	name = "STATE_137"
+	manpower = 882956
+	
+	state_category = city
+
+	history = {
+
+		owner = SOV
+
+		victory_points = {
+			3686 20 
+		}
+
+		victory_points = {
+			9680 1 
+		}
+
+		victory_points = {
+			6704 1 
+		}
+
+		victory_points = {
+			705 3 
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+
+			
+			
+			
+
+			3686 = {
+
+				
+				coastal_bunker = 3
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				} 
+			 naval_base = 7
+	}
+
+			9680 = {
+
+				
+				coastal_bunker = 1
+			 naval_base = 1
+	}
+			
+		
+	}
+
+		add_core_of = SOV
+		add_core_of = CRI
+
+		1939.1.1 = {
+			buildings = {
+				dockyard = 2
+				3686 = {
+					naval_facility = 1 
+				}
+			}
+		}
+	}
+
+	provinces = {
+		705 3686 3722 6704 6724 9677 9680 9718 11649 
+	}
+
+	local_supplies = 10.0 
+}

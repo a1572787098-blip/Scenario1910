@@ -1,0 +1,38 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 177
+	name = "STATE_177"
+	manpower = 308274
+	
+	state_category = rural
+	
+	history = {
+
+		victory_points = {
+			9793 1
+		}
+
+		owner = SPR
+		add_core_of = SPR
+		add_claim_by = CAT
+
+		buildings = {
+			infrastructure = 2
+			 
+			
+			
+			
+		
+			9793 = { naval_base = 1 }
+			7114 = { naval_base = 1 }
+	}
+		
+	}
+	
+	provinces = { 7114 9793 9845 }
+	local_supplies = 0.0 
+}

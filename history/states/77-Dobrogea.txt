@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 77
+ name = "STATE_77"
+ manpower = 311651
+ state_category = rural
+ 
+ history = {
+  owner = BUL
+  add_core_of = ROM
+add_core_of = BUL
+  victory_points = { 11597 1 }
+  buildings = {
+			infrastructure = 2
+   
+			
+  
+	}
+  1936.1.1 = {
+   owner = ROM
+   controller = ROM
+   remove_core_of = BUL
+   add_claim_by = BUL
+  }
+
+ }
+ provinces = { 9614 11597 }
+ local_supplies = 1.0
+}

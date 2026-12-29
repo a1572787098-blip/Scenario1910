@@ -1,0 +1,13 @@
+capital = 331
+if = {
+ limit = { has_start_date < 1936.1.1 }
+ set_politics = { ruling_party = democratic elections_allowed = yes }
+ set_popularities = { democratic = 100 }
+}
+
+if = { limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 } recruit_character = NFL_sc1910_leader }
+
+if = {
+    limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 }
+    set_party_name = { ideology = democratic name = y10_court_NFL long_name = y10_court_NFL }
+}

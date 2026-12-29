@@ -1,0 +1,29 @@
+# Alpha 1
+state=
+{
+	resources = {
+		
+	}
+
+	id=625
+	name="STATE_625"
+	manpower = 854420
+	
+	state_category = town
+
+	history=
+	{
+		owner = USA
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+		add_core_of = PHI
+	}
+	provinces={
+		1224 1311 1340 4269 4373 
+	}
+
+	local_supplies=0.0 
+}

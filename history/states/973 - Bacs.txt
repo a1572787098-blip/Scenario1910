@@ -1,0 +1,34 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 973
+ name = "STATE_973"
+ manpower = 562500
+ state_category = large_town
+ 
+ history = {
+  owner = AUS
+  add_core_of = HUN
+add_core_of = AUS
+  victory_points = { 6670 1 }
+victory_points = { 6700 2 }
+  buildings = {
+			infrastructure = 2
+   
+			
+			
+  
+	}
+  1936.1.1 = {
+   owner = HUN
+   controller = HUN
+   remove_core_of = AUS
+  }
+
+ }
+ provinces = { 6670 6700 11625 }
+ local_supplies = 12.0
+}

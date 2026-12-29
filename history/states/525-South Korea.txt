@@ -1,0 +1,28 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 525
+	name = "STATE_525"
+	manpower = 3953319
+	state_category = city
+	history = {
+		owner = KOR
+		add_core_of = KOR
+		add_claim_by = JAP
+		victory_points = { 7125 8 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			
+		
+	}
+	}
+	provinces = { 1100 7125 7221 10036 }
+	local_supplies = 1
+}

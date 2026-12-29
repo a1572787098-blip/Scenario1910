@@ -1,0 +1,29 @@
+# Alpha 1
+state = {
+ id = 1082
+ name = "STATE_1082"
+ manpower = 539499
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = SOV
+  add_core_of = SOV
+  victory_points = { 9494 1 }
+  buildings = {
+			infrastructure = 1
+   
+  
+	}
+  1936.1.1 = {
+   owner = POL
+   controller = POL
+   remove_core_of = SOV
+   add_core_of = POL
+  }
+
+ }
+ provinces = { 9494 11507 }
+ local_supplies = 2
+}

@@ -1,0 +1,10 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "AST 第1正规步兵部队" location = 7859 division_template = "1910 正规步兵" start_experience_factor = 0.25 start_equipment_factor = 0.79 }
+ division = { name = "AST 第1骑兵部队" location = 7798 division_template = "1910 骑兵" start_experience_factor = 0.27 start_equipment_factor = 0.75 }
+ division = { name = "AST 第1地方守备部队" location = 7564 division_template = "1910 地方守备" start_experience_factor = 0.17 start_equipment_factor = 0.65 }
+ division = { name = "AST 第2地方守备部队" location = 12910 division_template = "1910 地方守备" start_experience_factor = 0.17 start_equipment_factor = 0.65 }
+ division = { name = "AST 第3地方守备部队" location = 1652 division_template = "1910 地方守备" start_experience_factor = 0.17 start_equipment_factor = 0.65 }
+}

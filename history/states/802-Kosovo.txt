@@ -1,0 +1,30 @@
+# Alpha 1
+state = {
+ id = 802
+ name = "STATE_802"
+ manpower = 326006
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = TUR
+  add_core_of = KOS
+add_core_of = SER
+  victory_points = { 6940 3 }
+victory_points = { 9849 2 }
+  buildings = {
+			infrastructure = 1
+   
+  
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 6940 9849 9874 9890 }
+ local_supplies = 0.0
+}

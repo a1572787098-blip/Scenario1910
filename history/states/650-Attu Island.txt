@@ -1,0 +1,32 @@
+# Alpha 1
+state=
+{
+	resources = {
+		
+	}
+
+	id=650
+	name="STATE_650"
+	manpower = 17
+	state_category = tiny_island
+	
+	history=
+	{
+		owner = USA
+		victory_points = {
+			13067 1 
+		}
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			13067 = { naval_base = 1 }
+	}
+	}
+	provinces=
+	{
+13067 	}
+
+	local_supplies=0.0 
+}

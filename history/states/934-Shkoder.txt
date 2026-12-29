@@ -1,0 +1,33 @@
+# Alpha 1
+state = {
+ id = 934
+ name = "STATE_934"
+ manpower = 132731
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = TUR
+  add_core_of = ALB
+  victory_points = { 9780 3 }
+  buildings = {
+			infrastructure = 1
+   
+            
+  
+	}
+  1936.1.1 = {
+   owner = ALB
+   controller = ALB
+   add_claim_by = ITA
+  }
+		1939.4.12 = {
+		    owner = ITA
+		    controller = ITA
+		    remove_claim_by = ITA
+		}
+ }
+ provinces = { 3896 9780 11762 }
+ local_supplies = 5.000
+}

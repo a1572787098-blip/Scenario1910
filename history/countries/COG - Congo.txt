@@ -1,0 +1,2 @@
+capital = 295
+# Direct administration at scenario start.

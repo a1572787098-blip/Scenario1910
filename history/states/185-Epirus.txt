@@ -1,0 +1,30 @@
+# Alpha 1
+state = {
+ id = 185
+ name = "STATE_185"
+ manpower = 316852
+ state_category = rural
+ resources = {
+		
+	}
+ history = {
+  owner = GRE
+  add_core_of = GRE
+  victory_points = { 10203 1 }
+victory_points = { 1205 1 }
+  buildings = {
+			infrastructure = 2
+   
+
+
+  
+	}
+  1936.1.1 = {
+   owner = GRE
+   controller = GRE
+  }
+
+ }
+ provinces = { 1106 1205 9916 10203 11786 11895 12001 }
+ local_supplies = 5
+}

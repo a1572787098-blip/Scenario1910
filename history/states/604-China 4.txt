@@ -1,0 +1,25 @@
+# Alpha 1
+
+
+state = {
+	resources = {
+		
+	}
+
+	id = 604
+	name = "STATE_604"
+	manpower = 1111190
+	state_category = pastoral
+	history = {
+		owner = CHI
+		add_core_of = CHI
+		victory_points = { 8018 2 }
+		buildings = {
+			infrastructure = 1
+			
+		
+	}
+	}
+	provinces = { 4914 4964 7940 8018 8037 12899 }
+	local_supplies = 1
+}

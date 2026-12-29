@@ -1,0 +1,25 @@
+# Alpha 1
+
+
+state = {
+	id = 1029
+	name = "STATE_1029"
+	manpower = 775941
+	state_category = rural
+	resources = {
+		
+	}
+	history = {
+		owner = KOR
+		add_core_of = KOR
+		add_claim_by = JAP
+		victory_points = { 1148 1 }
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+	}
+	provinces = { 1148 4004 4103 7021 9936 11958 12011 11912 }
+	local_supplies = 1
+}

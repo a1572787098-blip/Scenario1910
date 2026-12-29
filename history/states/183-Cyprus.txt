@@ -1,0 +1,36 @@
+# Alpha 1
+state= {
+	id=183
+	name="STATE_183"
+	manpower = 185948
+	
+	state_category = rural
+	resources={
+		
+	}
+
+	history=
+	{
+		owner = TUR
+		controller = ENG
+		add_core_of = CYP
+		victory_points = {
+			11984 5
+		}
+		victory_points = {
+			7193 3
+		}
+		buildings = {
+			infrastructure = 1
+			
+			
+			
+		
+			7193 = { naval_base = 1 }
+	}
+		1936.1.1 = { owner = ENG controller = ENG }
+	}
+	provinces= { 7193 11984 }
+
+	local_supplies=0.0 
+}

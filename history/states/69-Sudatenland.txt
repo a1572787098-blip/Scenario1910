@@ -1,0 +1,58 @@
+# Alpha 1
+state = {
+ id = 69
+ name = "STATE_69"
+ manpower = 2343000
+ state_category = town
+ resources = { steel = 9 coal = 15 aluminium = 3 tungsten = 3 }
+ history = {
+  owner = AUS
+  add_core_of = AUS
+  victory_points = { 3585 3 }
+victory_points = { 11432 1 }
+victory_points = { 6470 1 }
+victory_points = { 11401 3 }
+  buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+   
+			
+			
+			
+
+			424 = {
+				bunker = 1
+			}
+			469 = {
+				bunker = 1
+			}
+			3585 = {
+				bunker = 1
+			}
+			6470 = {
+				bunker = 1
+			}
+			9555 = {
+				bunker = 1
+			}
+			11432 = {
+				bunker = 1
+			}
+  
+	}
+  1936.1.1 = {
+   owner = CZE
+   controller = CZE
+   remove_core_of = AUS
+   add_core_of = CZE
+  }
+		1938.9.30 = {
+			owner = GER
+			controller = GER
+			add_core_of = GER
+		}
+ }
+ provinces = { 424 469 3418 3585 6470 9555 11401 11414 11432 }
+ local_supplies = 0.0
+}

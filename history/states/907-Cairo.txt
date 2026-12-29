@@ -1,0 +1,47 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=907
+	name="STATE_907"
+	manpower = 3282367
+	state_category=town
+
+	history={
+		owner = TUR
+		controller = ENG
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+			
+			
+
+		
+	}
+		victory_points = {
+			7011 20 
+		}
+		
+		victory_points = {
+			3996 5 
+		}
+		
+		victory_points = {
+			1068 3 
+		}
+		add_core_of = EGY
+
+	
+		1936.1.1 = { owner = ENG controller = ENG }
+		}
+	provinces={
+		992 1068 3996 4055 4143 7011 7117 7188 10005 10031 12004 
+	}
+	
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

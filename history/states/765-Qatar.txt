@@ -1,0 +1,37 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 765
+	name = "STATE_765"
+	manpower = 30000
+	state_category = pastoral
+
+	history = {
+		
+		owner = QAT
+		add_core_of = QAT
+
+		victory_points = {
+			8051 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			
+			
+		
+			8051 = { naval_base = 1 }
+	}
+		1936.1.1 = { owner = ENG controller = ENG }
+	}
+
+	provinces = {
+		8051
+	}
+
+	local_supplies = 0.0 
+}

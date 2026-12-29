@@ -1,0 +1,31 @@
+# Alpha 1
+
+state={
+	resources = {
+		
+	}
+
+	id=642
+	name="STATE_642"
+	manpower = 20
+	
+	state_category = tiny_island
+
+	history={
+		owner = USA
+		add_core_of = HAW
+		buildings = {
+			infrastructure = 1
+			
+			
+		
+			13050 = { naval_base = 1 }
+	}
+	}
+
+	provinces={
+		13050 
+	}
+
+	local_supplies=0.0 
+}

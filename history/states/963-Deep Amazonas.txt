@@ -1,0 +1,26 @@
+# Alpha 1
+state={
+	resources = {
+		
+	}
+
+	id=963
+	name="STATE_963"
+	provinces={
+		10960 12965 
+	}
+	history={
+	buildings = {
+			infrastructure = 1
+	}
+
+		owner = BRA
+		add_core_of = BRA
+	}
+	manpower = 4559
+	impassable = yes
+	force_link_ownership_to = 495 
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=wasteland
+}

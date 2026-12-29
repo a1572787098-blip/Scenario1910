@@ -1,0 +1,41 @@
+# Alpha 1
+state = {
+	id = 334
+	name = "STATE_334"
+	
+	manpower = 555625
+
+	resources = {
+		
+	}
+	
+	state_category = rural
+
+	history = {
+
+		owner = HOL
+		add_core_of = POK
+
+		victory_points = {
+			4279 1
+		}
+
+		buildings = {
+			infrastructure = 2
+			
+			
+			
+			
+		
+			4279 = { naval_base = 1 }
+			13298 = { naval_base = 1 }
+	}
+
+	}
+
+	provinces = {
+		1304 1316 4279 4409 7227 10282 10310 12129 12955 13298
+	}
+
+	local_supplies = 0.0 
+}

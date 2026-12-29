@@ -1,0 +1,69 @@
+# Alpha 1
+state = {
+	id = 282
+	name = "STATE_282" 
+	manpower = 10059001 
+	
+	state_category = megalopolis
+	
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = JAP
+		add_core_of = JAP
+
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 3
+			air_base = 1
+			 
+			
+			
+			
+			
+
+			
+
+			1182 = {
+				landmark_tokyo_imperial_palace = {
+				    level = 1
+				    allowed = {
+				        has_dlc = "No Compromise, No Surrender"
+				    }
+				}
+				
+			}
+
+		
+			9998 = { naval_base = 4 }
+	}
+
+		victory_points = {
+			1182 50 
+		}
+
+		victory_points = {
+			9998 25 
+		}
+
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 3
+				dockyard = 4
+				industrial_complex = 5
+			}
+		}
+
+	}
+
+	provinces = {
+		993 1097 1113 1182 4000 4100 4184 4188 7016 9998 11908 
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,59 @@
+# Alpha 1
+
+state={
+	id=47
+	name="STATE_47" 
+	manpower = 1620992
+	resources={
+		
+	}
+	
+	state_category = city
+
+	history={
+		owner = GRE
+		victory_points = {
+			4109 20 
+		}
+		victory_points = {
+			3973 3
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		victory_points = {
+			7127 3
+		}
+		victory_points = {
+			3988 1
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			
+			
+			
+			
+			
+
+		
+			4109 = { naval_base = 6 }
+	}
+		add_core_of = GRE
+
+	}
+
+	provinces={
+		863 976 1109 3864 3973 3988 4109 6930 7127 
+	}
+
+	local_supplies=0.0 
+}

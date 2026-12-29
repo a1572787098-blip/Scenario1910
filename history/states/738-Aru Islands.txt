@@ -1,0 +1,41 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 738
+	name = "STATE_738"
+
+	history={
+
+		owner = HOL
+		add_core_of = TNE
+
+		victory_points = {
+			4579 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+
+			
+
+			
+
+		
+			4579 = { naval_base = 1 }
+			13400 = { naval_base = 1 }
+	}
+
+	}
+
+	provinces = {
+		4579 13400
+	}
+	manpower = 24778
+	buildings_max_level_factor = 1	
+	state_category = "small_island"
+
+	local_supplies = 0.0 
+}

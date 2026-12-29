@@ -1,0 +1,54 @@
+add_namespace = sc1910front
+
+country_event = {
+ id = sc1910front.1
+ title = sc1910front.1.t
+ desc = sc1910front.1.d
+ is_triggered_only = yes
+ fire_only_once = yes
+ option = {
+  name = sc1910front.1.a
+  ai_chance = { factor = 80 }
+  trigger = {
+   NOT = { country_exists = MON }
+   330 = { is_owned_and_controlled_by = CHI }
+   817 = { is_owned_and_controlled_by = CHI }
+   819 = { is_owned_and_controlled_by = CHI }
+   820 = { is_owned_and_controlled_by = CHI }
+  }
+  330 = { add_core_of = MON }
+  817 = { add_core_of = MON }
+  819 = { add_core_of = MON }
+  820 = { add_core_of = MON }
+  release = MON
+  # Release can strip the former owner's cores.
+  330 = { add_core_of = CHI }
+  817 = { add_core_of = CHI }
+  819 = { add_core_of = CHI }
+  820 = { add_core_of = CHI }
+  MON = {
+   set_capital = { state = 330 }
+   set_politics = { ruling_party = neutrality elections_allowed = no }
+   set_popularities = { neutrality = 100 }
+   recruit_character = MON_sc1910_bogd_khan
+   promote_character = MON_sc1910_bogd_khan
+   set_cosmetic_tag = MON_SC1910
+  }
+  set_country_flag = sc1910_khovd_pending
+ }
+ option = {
+  name = sc1910front.1.b
+  ai_chance = { factor = 20 }
+  add_political_power = -75
+  set_country_flag = sc1910_urga_settlement
+ }
+}
+
+country_event = {
+ id = sc1910front.2
+ title = sc1910front.2.t
+ desc = sc1910front.2.d
+ is_triggered_only = yes
+ fire_only_once = yes
+ option = { name = sc1910front.2.a }
+}

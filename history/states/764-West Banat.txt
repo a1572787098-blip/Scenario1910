@@ -1,0 +1,35 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 764
+ name = "STATE_764"
+ manpower = 567818
+ state_category = rural
+ 
+ history = {
+  owner = AUS
+  add_core_of = SER
+add_core_of = TRA
+add_core_of = AUS
+  victory_points = { 3614 1 }
+  buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+   
+  
+	}
+  1936.1.1 = {
+   owner = YUG
+   controller = YUG
+   remove_core_of = AUS
+   add_core_of = YUG
+  }
+
+ }
+ provinces = { 614 3614 6643 11787 }
+ local_supplies = 2.0
+}

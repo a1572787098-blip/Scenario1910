@@ -1,0 +1,36 @@
+# Alpha 1
+state = {
+	id = 981
+	name = "STATE_981" 
+	
+	state_category = rural
+	manpower = 610668
+
+	resources = {
+		
+	}
+
+	history = {
+
+		owner = ENG
+		add_core_of = ZAM
+		add_core_of = BAR
+
+		victory_points = {
+			697 1 
+		}
+
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+	}
+
+	provinces = {
+		697 7872 10538 12677
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}

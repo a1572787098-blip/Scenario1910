@@ -1,0 +1,35 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+ id = 149
+ name = "STATE_149"
+ manpower = 499651
+ state_category = town
+ 
+ history = {
+  owner = SOV
+  add_core_of = FIN
+  victory_points = { 3122 3 }
+victory_points = { 66 1 }
+victory_points = { 6013 1 }
+victory_points = { 6141 1 }
+  buildings = {
+			infrastructure = 1
+   
+			
+			
+  
+			3122 = { naval_base = 1 }
+	}
+  1936.1.1 = {
+   owner = FIN
+   controller = FIN
+  }
+
+ }
+ provinces = { 63 66 3119 3122 3172 6013 6138 6141 6198 9038 9156 9166 9219 11033 11065 11126 11144 13113 }
+ local_supplies = 0.0
+}

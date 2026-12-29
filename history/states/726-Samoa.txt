@@ -1,0 +1,43 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 726
+	name = "STATE_726"
+	manpower = 86397
+	state_category = small_island
+
+	history = {
+
+		owner = GER
+		add_core_of = SAM
+
+		buildings = {
+			infrastructure = 2
+			
+			
+		
+			7290 = { naval_base = 1 }
+	}
+
+		 
+
+		victory_points = {
+			7290 2 
+		}
+
+		victory_points = {
+			13412 1 
+		}
+	
+		1936.1.1 = { owner = NZL controller = NZL set_demilitarized_zone = yes }
+		}
+
+	provinces = {
+		7290 13412 
+	}
+
+	local_supplies = 0.0 
+}

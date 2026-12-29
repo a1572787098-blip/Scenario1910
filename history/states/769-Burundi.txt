@@ -1,0 +1,49 @@
+# Alpha 1
+state = {
+	resources = {
+		
+	}
+
+	id = 769
+	name = "STATE_769" 
+	
+	state_category = pastoral
+	manpower = 1557602
+
+	history = {
+
+		owner = GER
+
+		IF = {
+			limit = {
+				has_dlc = "Gotterdammerung"
+                NOT = { has_start_date < 1936.1.1 }
+			}
+			transfer_state_to = COG
+			add_dynamic_modifier = {
+				modifier = COG_burundian_separatism_modifier
+			}	
+		}
+		
+		add_core_of = BRD
+
+		victory_points = {
+			2220 1
+		}
+
+		buildings = {
+			infrastructure = 2
+			
+		
+	}
+		1936.1.1 = { owner = BEL controller = BEL }
+	}
+
+	provinces = {
+		2220 13363
+	}
+	
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}
