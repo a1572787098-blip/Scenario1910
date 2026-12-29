@@ -1,0 +1,20 @@
+﻿###########################
+# Low Countries Events
+###########################
+
+add_namespace = low
+
+# France Starts Extending Maginot Line
+country_event = {
+	trigger = { NOT = { has_start_date < 1936.1.1 } }
+
+	id = low.1
+	title = low.1.t
+	desc = low.1.d
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = low.1.a
+	}
+}
