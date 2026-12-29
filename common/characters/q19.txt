@@ -1,0 +1,32 @@
+characters = {
+    q19_regent = {
+        name = q19_regent
+        portraits = { civilian = { large = GFX_SC1910_portrait_CHI } }
+        country_leader = { ideology = despotism expire = "1960.1.1" id = -1 }
+    }
+    q19_emperor = {
+        name = q19_emperor
+        country_leader = { ideology = despotism expire = "1960.1.1" id = -1 }
+    }
+    q19_li = {
+        name = q19_li
+        country_leader = { ideology = liberalism expire = "1960.1.1" id = -1 }
+    }
+    q19_sun = {
+        name = q19_sun
+        country_leader = { ideology = liberalism expire = "1960.1.1" id = -1 }
+    }
+    q19_yuan = {
+        advisor = { slot = political_advisor idea_token = qlx_yuan_post cost = 150 allowed = { original_tag = CHI } available = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f06 has_country_flag = qlx_yuan_ok NOT = { has_country_flag = qlx_yuan_out  } NOT = { has_country_flag = q19_rebels  }  } visible = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f06 has_country_flag = qlx_yuan_ok NOT = { has_country_flag = qlx_yuan_out  } NOT = { has_country_flag = q19_rebels  }  } traits = { qlx_yuan_skill } ai_will_do = { factor = 1 } } 
+        name = q19_yuan
+        country_leader = { ideology = despotism expire = "1960.1.1" id = -1 }
+    }
+    q19_marshal = {
+        name = q19_marshal
+        corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+    }
+    q19_president = {
+        name = q19_president
+        country_leader = { ideology = liberalism expire = "1960.1.1" id = -1 }
+    }
+}

@@ -1,0 +1,300 @@
+ideas = {
+    country = {
+        q19_surprise = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = -0.15 army_attack_factor = -0.1 army_defence_factor = -0.15 planning_speed = -0.2 mobilization_speed = -0.2
+            }
+        }
+        q19_rush = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = -0.15 army_attack_factor = -0.15 army_defence_factor = -0.1 planning_speed = -0.2 max_planning_factor = -0.15
+            }
+        }
+        q19_i135 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.03
+            }
+        }
+        q19_i136 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.05
+            }
+        }
+        q19_crown = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.1 political_power_factor = 0.1 war_support_factor = 0.1 army_core_defence_factor = 0.03 conscription = 0.001
+            }
+        }
+        q19_i151 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.02 army_defence_factor = 0.03
+            }
+        }
+        q19_i190 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+            }
+            equipment_bonus = { infantry_equipment = { build_cost_ic = -0.08 instant = yes } }
+        }
+        q19_i185 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_artillery_attack_factor = 0.05 army_org = 2
+            }
+        }
+        q19_i186 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                supply_consumption_factor = -0.05
+            }
+        }
+        q19_i188 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                conscription = 0.0015
+            }
+        }
+        q19_i189 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                mobilization_speed = 0.15
+            }
+        }
+        q19_i191 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                conscription = 0.0025 training_time_factor = -0.08
+            }
+        }
+        q19_i192 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = 0.03 army_attack_factor = 0.02 army_defence_factor = 0.05
+            }
+        }
+        q19_i193 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = 0.03
+            }
+        }
+        q19_i194 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                experience_gain_army_factor = 0.1
+            }
+        }
+        q19_i195 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.03 army_defence_factor = 0.03
+            }
+        }
+        q19_i196 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                land_doctrine_cost_factor = -0.08 max_dig_in = 2 max_planning_factor = 0.05
+            }
+        }
+        q19_i197 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = 0.04 army_attack_factor = 0.03 army_defence_factor = 0.05
+            }
+        }
+        q19_i198 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                max_dig_in = 2 army_core_defence_factor = 0.04 production_speed_bunker_factor = 0.15
+            }
+        }
+        q19_i200 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                cavalry_attack_factor = 0.08 cavalry_defence_factor = 0.08
+            }
+        }
+        q19_i207 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                mines_planting_by_fleets_factor = 0.15 production_speed_coastal_bunker_factor = 0.15
+            }
+        }
+        q19_i208 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                navy_screen_attack_factor = 0.05 navy_screen_defence_factor = 0.08
+            }
+        }
+        q19_i211 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                navy_capital_ship_attack_factor = 0.05 navy_max_range_factor = 0.1
+            }
+        }
+        q19_i214 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                experience_gain_air_factor = 0.1
+            }
+        }
+        q19_i216 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                air_doctrine_cost_factor = -0.08
+            }
+        }
+        q19_i217 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                air_attack_factor = 0.05 air_mission_efficiency = 0.05
+            }
+        }
+        q19_i223 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05 political_power_factor = 0.05
+            }
+        }
+        q19_i225 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                war_support_factor = 0.08 conscription = 0.001
+            }
+        }
+        q19_i228 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                justify_war_goal_time = -0.15
+            }
+        }
+        q19_i240 = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                non_core_manpower = 0.03 political_power_factor = 0.05 max_planning_factor = 0.05 planning_speed = 0.05
+            }
+        }
+        q19_rebirth = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05 war_support_factor = 0.1 political_power_factor = 0.05 army_core_attack_factor = 0.02 army_core_defence_factor = 0.03
+            }
+        }
+        q19_mission_ENG = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_org_factor = 0.1 planning_speed = 0.1
+            }
+        }
+        q19_mission_FRA = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_artillery_attack_factor = 0.15 army_defence_factor = 0.05
+            }
+        }
+        q19_mission_GER = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                army_attack_factor = 0.1 breakthrough_factor = 0.1
+            }
+        }
+        q19_mission_JAP = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                experience_gain_army_factor = 0.15 training_time_factor = -0.1
+            }
+        }
+        q19_mission_SOV = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                conscription_factor = 0.1 army_defence_factor = 0.1
+            }
+        }
+        q19_labor = {
+            picture = unknown
+            allowed = { always = no }
+            removal_cost = -1
+            modifier = {
+                production_speed_buildings_factor = 0.05 consumer_goods_factor = -0.05
+            }
+        }
+    }
+}

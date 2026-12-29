@@ -1,0 +1,109 @@
+technologies = {
+  ww1_armor_1 = {
+    enable_equipments = { wf_car1 } enable_subunits = { armored_car } 
+    start_year = 1900
+    research_cost = 0.772727
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 0 } } folder = { name = nsb_armour_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_armor_2 research_cost_coeff = 1 }
+  }
+  ww1_armor_2 = {
+    enable_equipments = { wf_car2 } 
+    start_year = 1910
+    research_cost = 0.890909
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 2 } } folder = { name = nsb_armour_folder position = { x = 0 y = 2 } } 
+    path = { leads_to_tech = ww1_armor_3 research_cost_coeff = 1 }
+  }
+  ww1_armor_3 = {
+    enable_equipments = { wf_car3 } 
+    start_year = 1916
+    research_cost = 1.109091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 8 } } folder = { name = nsb_armour_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_armor_4 research_cost_coeff = 1 }
+  }
+  ww1_armor_4 = {
+    enable_equipments = { wf_car4 } 
+    start_year = 1919
+    research_cost = 1.181818
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 10 } } folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
+  }
+  ww1_armor_5 = {
+    enable_equipments = { wf_crawler } enable_subunits = { wf_crawler_unit } 
+    start_year = 1910
+    research_cost = 0.890909
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 2 } } folder = { name = nsb_armour_folder position = { x = 0 y = 2 } } 
+    path = { leads_to_tech = ww1_armor_6 research_cost_coeff = 1 }
+  }
+  ww1_armor_6 = {
+    enable_equipments = { wf_crawler2 } 
+    start_year = 1913
+    research_cost = 0.981818
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 4 } } folder = { name = nsb_armour_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_armor_7 research_cost_coeff = 1 } path = { leads_to_tech = ww1_armor_10 research_cost_coeff = 1 }
+  }
+  ww1_armor_7 = {
+    enable_equipments = { wf_proto } enable_subunits = { y10u_track } 
+    start_year = 1915
+    research_cost = 1.045455
+    allow = { date > 1914.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1915.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 3 y = 6 } } folder = { name = nsb_armour_folder position = { x = 3 y = 6 } } 
+    path = { leads_to_tech = ww1_armor_8 research_cost_coeff = 1 }
+  }
+  ww1_armor_8 = {
+    enable_equipments = { y10e_track } 
+    start_year = 1916
+    research_cost = 1.109091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 3 y = 8 } } folder = { name = nsb_armour_folder position = { x = 3 y = 8 } } 
+    path = { leads_to_tech = ww1_armor_9 research_cost_coeff = 1 }
+  }
+  ww1_armor_9 = {
+    enable_equipments = { wf_track3 } 
+    start_year = 1919
+    research_cost = 1.181818
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 3 y = 10 } } folder = { name = nsb_armour_folder position = { x = 3 y = 10 } }
+  }
+  ww1_armor_10 = {
+    category_tanks = { reliability_factor = 0.015 } 
+    start_year = 1916
+    research_cost = 1.109091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 8 } } folder = { name = nsb_armour_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_armor_11 research_cost_coeff = 1 }
+  }
+  ww1_armor_11 = {
+    category_tanks = { reliability_factor = 0.015 } 
+    start_year = 1919
+    research_cost = 1.181818
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { armor } 
+    folder = { name = armour_folder position = { x = 0 y = 10 } } folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
+  }
+}

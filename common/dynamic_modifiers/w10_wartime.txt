@@ -1,0 +1,10 @@
+w10_exhaustion = {
+    icon = GFX_idea_chi_army_corruption
+    enable = { always = yes }
+    industrial_capacity_factory = w10_industry
+    industrial_capacity_dockyard = w10_industry
+    conscription_factor = w10_industry
+    army_attack_factor = w10_attack
+    army_morale_factor = w10_attack
+    army_defence_factor = w10_defence
+}

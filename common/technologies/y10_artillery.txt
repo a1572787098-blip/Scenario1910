@@ -1,0 +1,8 @@
+technologies = {
+	y10t_field = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_field2 = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_indirect = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_mortar = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_aa = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_heavy = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+}

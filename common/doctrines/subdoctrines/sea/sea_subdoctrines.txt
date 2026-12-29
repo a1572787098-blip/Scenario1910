@@ -1,0 +1,269 @@
+# Scenario1910 海军子学说（12 个，每轨道 3 个互斥）
+
+battleship_supremacy = {
+    track = capital_ships
+    name = S1910_SD_BATTLESHIP_SUPREMACY
+    description = S1910_SD_BATTLESHIP_SUPREMACY_DESC
+    icon = GFX_doctrine_battlefleet_concentration_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    navy_capital_ship_attack_factor = 0.10
+
+    rewards = {
+        gunnery_drills = { navy_capital_ship_attack_factor = 0.05 }
+        armor_protection = { navy_capital_ship_defence_factor = 0.05 }
+        battle_line = { navy_capital_ship_attack_factor = 0.05 }
+        fire_control = { naval_detection = 0.05 }
+        battleship_mastery = { navy_capital_ship_attack_factor = 0.05 navy_capital_ship_defence_factor = 0.05 }
+    }
+}
+
+battlecruiser_squadrons = {
+    track = capital_ships
+    name = S1910_SD_BATTLECRUISER_SQUADRONS
+    description = S1910_SD_BATTLECRUISER_SQUADRONS_DESC
+    icon = GFX_doctrine_battlecruiser_supremacy_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    navy_capital_ship_attack_factor = 0.05
+    strike_force_movement_org_loss = -0.10
+
+    rewards = {
+        high_speed_engagements = { strike_force_movement_org_loss = -0.10 }
+        cruiser_scouting = { naval_detection = 0.05 }
+        hit_and_run = { navy_capital_ship_attack_factor = 0.05 }
+        raiding_squadrons = { convoy_raiding_efficiency_factor = 0.05 }
+        battlecruiser_mastery = { strike_force_movement_org_loss = -0.10 navy_capital_ship_attack_factor = 0.05 }
+    }
+}
+
+capital_ship_raiders = {
+    track = capital_ships
+    name = S1910_SD_CAPITAL_SHIP_RAIDERS
+    description = S1910_SD_CAPITAL_SHIP_RAIDERS_DESC
+    icon = GFX_doctrine_capital_ship_raiders_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    navy_capital_ship_attack_factor = 0.05
+    convoy_raiding_efficiency_factor = 0.05
+
+    rewards = {
+        lone_raiders = { convoy_raiding_efficiency_factor = 0.05 }
+        oceanic_operations = { naval_detection = 0.05 }
+        commerce_war = { convoy_raiding_efficiency_factor = 0.05 }
+        escape_evasion = { naval_detection = 0.05 }
+        raider_mastery = { convoy_raiding_efficiency_factor = 0.05 navy_capital_ship_attack_factor = 0.05 }
+    }
+}
+
+cruiser_warfare = {
+    track = screens
+    name = S1910_SD_CRUISER_WARFARE
+    description = S1910_SD_CRUISER_WARFARE_DESC
+    icon = GFX_doctrine_raider_patrols_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    naval_detection = 0.10
+
+    rewards = {
+        cruiser_patrols = { naval_detection = 0.05 }
+        trade_raiding = { convoy_raiding_efficiency_factor = 0.05 }
+        screen_attack = { navy_anti_air_attack_factor = 0.05 }
+        cruiser_escort = { convoy_escort_efficiency = 0.05 }
+        cruiser_mastery = { naval_detection = 0.05 convoy_raiding_efficiency_factor = 0.05 }
+    }
+}
+
+screen_defense = {
+    track = screens
+    name = S1910_SD_SCREEN_DEFENSE
+    description = S1910_SD_SCREEN_DEFENSE_DESC
+    icon = GFX_doctrine_convoy_escorts_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    convoy_escort_efficiency = 0.10
+
+    rewards = {
+        escort_screens = { convoy_escort_efficiency = 0.05 }
+        anti_air_screen = { navy_anti_air_attack_factor = 0.05 }
+        fleet_screening = { naval_detection = 0.05 }
+        convoy_protection = { convoy_escort_efficiency = 0.05 }
+        screen_mastery = { convoy_escort_efficiency = 0.05 navy_anti_air_attack_factor = 0.05 }
+    }
+}
+
+torpedo_craft = {
+    track = screens
+    name = S1910_SD_TORPEDO_CRAFT
+    description = S1910_SD_TORPEDO_CRAFT_DESC
+    icon = GFX_doctrine_patrol_boats_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    naval_torpedo_reveal_chance_factor = -0.10
+
+    rewards = {
+        torpedo_tactics = { naval_torpedo_reveal_chance_factor = -0.05 }
+        night_attacks = { naval_torpedo_reveal_chance_factor = -0.05 }
+        massed_boats = { naval_detection = 0.05 }
+        coastal_raiding = { convoy_raiding_efficiency_factor = 0.05 }
+        torpedo_mastery = { naval_torpedo_reveal_chance_factor = -0.10 naval_detection = 0.05 }
+    }
+}
+
+seaplane_carriers = {
+    track = carriers
+    name = S1910_SD_SEAPLANE_CARRIERS
+    description = S1910_SD_SEAPLANE_CARRIERS_DESC
+    icon = GFX_doctrine_floating_airfield_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    sortie_efficiency = 0.15
+
+    rewards = {
+        seaplane_operations = { sortie_efficiency = 0.10 }
+        carrier_scouting = { naval_detection = 0.05 }
+        naval_air_cover = { navy_carrier_air_agility_factor = 0.05 }
+        fleet_air_wing = { sortie_efficiency = 0.10 }
+        seaplane_mastery = { sortie_efficiency = 0.10 naval_detection = 0.05 }
+    }
+}
+
+naval_air_recon = {
+    track = carriers
+    name = S1910_SD_NAVAL_AIR_RECON
+    description = S1910_SD_NAVAL_AIR_RECON_DESC
+    icon = GFX_doctrine_naval_air_operations_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    naval_detection = 0.10
+
+    rewards = {
+        maritime_patrol = { naval_detection = 0.05 }
+        spotting_correction = { naval_strike_targetting_factor = 0.05 }
+        fleet_observation = { naval_detection = 0.05 }
+        air_spotting = { naval_strike_targetting_factor = 0.05 }
+        recon_mastery = { naval_detection = 0.05 naval_strike_targetting_factor = 0.05 }
+    }
+}
+
+carrier_scouting = {
+    track = carriers
+    name = S1910_SD_CARRIER_SCOUTING
+    description = S1910_SD_CARRIER_SCOUTING_DESC
+    icon = GFX_doctrine_escort_carriers_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    naval_strike_targetting_factor = 0.10
+
+    rewards = {
+        fleet_recon = { naval_detection = 0.05 }
+        strike_spotting = { naval_strike_targetting_factor = 0.05 }
+        escort_air = { convoy_escort_efficiency = 0.05 }
+        scout_planes = { naval_detection = 0.05 }
+        scouting_mastery = { naval_detection = 0.05 naval_strike_targetting_factor = 0.05 }
+    }
+}
+
+unrestricted_submarine_warfare = {
+    track = submarines
+    name = S1910_SD_UNRESTRICTED_SUBMARINE_WARFARE
+    description = S1910_SD_UNRESTRICTED_SUBMARINE_WARFARE_DESC
+    icon = GFX_doctrine_unrestricted_submarine_warfare_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    convoy_raiding_efficiency_factor = 0.15
+    submarine = { torpedo_attack = 0.10 }
+
+    rewards = {
+        tonnage_war = { convoy_raiding_efficiency_factor = 0.05 }
+        submarine_offensive = { submarine = { torpedo_attack = 0.05 } }
+        deep_sea_operations = { naval_detection = 0.05 }
+        convoy_hunting = { convoy_raiding_efficiency_factor = 0.05 }
+        uboat_mastery = { convoy_raiding_efficiency_factor = 0.05 submarine = { torpedo_attack = 0.05 } }
+    }
+}
+
+submarine_commerce_raiding = {
+    track = submarines
+    name = S1910_SD_SUBMARINE_COMMERCE_RAIDING
+    description = S1910_SD_SUBMARINE_COMMERCE_RAIDING_DESC
+    icon = GFX_doctrine_submarine_offensive_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    submarine = { max_organisation = 10 }
+
+    rewards = {
+        trade_route_hunting = { convoy_raiding_efficiency_factor = 0.05 }
+        submarine_station = { naval_detection = 0.05 }
+        stealth_operations = { naval_torpedo_reveal_chance_factor = -0.05 }
+        merchant_hunting = { convoy_raiding_efficiency_factor = 0.05 }
+        raiding_mastery = { convoy_raiding_efficiency_factor = 0.05 submarine = { max_organisation = 5 } }
+    }
+}
+
+coastal_submarine_defense = {
+    track = submarines
+    name = S1910_SD_COASTAL_SUBMARINE_DEFENSE
+    description = S1910_SD_COASTAL_SUBMARINE_DEFENSE_DESC
+    icon = GFX_doctrine_undersea_blockade_medium
+    xp_cost = 100
+    xp_type = navy
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    naval_torpedo_reveal_chance_factor = -0.10
+    mines_planting_by_fleets_factor = 0.10
+
+    rewards = {
+        coastal_ambush = { naval_torpedo_reveal_chance_factor = -0.05 }
+        mine_warfare = { mines_planting_by_fleets_factor = 0.10 }
+        harbor_defense = { naval_detection = 0.05 }
+        shallow_water_ops = { naval_torpedo_reveal_chance_factor = -0.05 }
+        coastal_mastery = { naval_torpedo_reveal_chance_factor = -0.05 naval_detection = 0.05 }
+    }
+}

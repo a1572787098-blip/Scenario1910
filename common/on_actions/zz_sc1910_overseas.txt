@@ -1,0 +1,37 @@
+on_actions = {
+ on_startup = {
+  effect = {
+   if = {
+    limit = { has_start_date < 1936.1.1 }
+    SKK = {
+     set_capital = { state = 985 }
+     set_politics = { ruling_party = neutrality elections_allowed = no }
+     set_popularities = { neutrality = 100 }
+     set_cosmetic_tag = SKK_SC1910
+    }
+    453 = { set_state_name = SC25_STATE_453 }
+    183 = { set_state_name = SC25_STATE_183 }
+    290 = { set_state_name = SC25_STATE_290 }
+    461 = { set_state_name = SC25_STATE_461 }
+    462 = { set_state_name = SC25_STATE_462 }
+    783 = { set_state_name = SC25_STATE_783 }
+    686 = { set_state_name = SC25_STATE_686 }
+    1060 = { set_state_name = SC25_STATE_1060 }
+    1021 = { set_state_name = SC25_STATE_1021 }
+    1065 = { set_state_name = SC25_STATE_1065 }
+    1024 = { set_state_name = SC25_STATE_1024 }
+    1071 = { set_state_name = SC25_STATE_1071 }
+    658 = { set_state_name = SC25_STATE_658 }
+    992 = { set_state_name = SC25_STATE_992 }
+    765 = { set_state_name = SC25_STATE_765 }
+    281 = { set_state_name = SC25_STATE_281 }
+    659 = { set_state_name = SC25_STATE_659 }
+    906 = { set_state_name = SC25_STATE_906 }
+    273 = { set_state_name = SC25_STATE_273 }
+    773 = { set_state_name = SC25_STATE_773 }
+    777 = { set_state_name = SC25_STATE_777 }
+    646 = { set_state_name = SC25_STATE_646 }
+   }
+  }
+ }
+}

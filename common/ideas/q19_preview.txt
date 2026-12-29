@@ -1,0 +1,10 @@
+ideas = {
+    country = {
+        q19_preview_industry = { picture = generic_agrarian_society allowed = { always = no } removal_cost = -1 }
+        q19_preview_rail = { picture = generic_build_infrastructure allowed = { always = no } removal_cost = -1 }
+        q19_preview_army = { picture = chi_army_corruption allowed = { always = no } removal_cost = -1 }
+        q19_preview_dynasty = { picture = por_unstable_republic allowed = { always = no } removal_cost = -1 }
+        q19_preview_shadow = { picture = asia_generic_warlord1 allowed = { always = no } removal_cost = -1 }
+        q19_preview_debt = { picture = gre_debt_to_the_ifc allowed = { always = no } removal_cost = -1 }
+    }
+}

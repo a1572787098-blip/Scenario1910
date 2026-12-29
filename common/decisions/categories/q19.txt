@@ -1,0 +1,15 @@
+q19_court = {
+    icon = generic_political_actions
+    allowed = { tag = CHI }
+    visible = { has_country_flag = q19_active  }
+}
+q19_world = {
+    icon = generic_political_actions
+    allowed = { tag = CHI }
+    visible = { has_country_flag = q19_active  }
+}
+q19_core = {
+    icon = generic_political_actions
+    allowed = { tag = CHI }
+    visible = { has_country_flag = q19_active  }
+}

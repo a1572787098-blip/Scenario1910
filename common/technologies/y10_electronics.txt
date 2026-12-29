@@ -1,0 +1,6 @@
+technologies = {
+	y10t_tab = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_telegraph = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_wireless = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_valve = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+}

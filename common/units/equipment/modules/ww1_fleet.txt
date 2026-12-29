@@ -1,0 +1,1140 @@
+equipment_modules = {
+  wf_ship_light_battery_1_2 = {
+    abbreviation = "saa"
+    		category = ship_light_battery
+    		sfx = sfx_ui_sd_module_turret
+    		
+    		add_stats = {
+    			lg_attack = 1.04
+    			build_cost_ic = 88.2	
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 1.04
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 60
+    		}
+    
+    		critical_parts = { damaged_light_guns } gfx = ship_light_battery_1 parent = ship_light_battery_1
+  }
+  wf_ship_light_medium_battery_1_2 = {
+    abbreviation = "sar"
+    		category = ship_light_medium_battery
+    		gui_category = ship_medium_battery
+    
+    		sfx = sfx_ui_sd_module_turret
+    
+    		add_stats = {	
+    			lg_attack = 4.16
+    			build_cost_ic = 294.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.03
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 5.72
+    			max_strength = 20
+    		}
+    
+    		forbid_module_categories = {
+    		     ship_medium_battery
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 500
+    		}
+    		critical_parts = { damaged_light_guns } gfx = ship_light_medium_battery_1 parent = ship_light_medium_battery_1
+  }
+  wf_ship_medium_battery_1_2 = {
+    abbreviation = "san"
+    		category = ship_medium_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		add_stats = {
+    			hg_attack = 6.24
+    			build_cost_ic = 637.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.04
+    			max_strength = 0.4
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 22.88
+    		}
+    		
+    			
+    		
+    
+    		forbid_module_categories = {
+    		    ship_light_medium_battery
+    		    dp_light_battery
+    		    ship_light_battery  
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 400
+    		}
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 400
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_medium_battery_1 parent = ship_medium_battery_1
+  }
+  wf_ship_heavy_battery_1_2 = {
+    abbreviation = "sai"
+    		category = ship_heavy_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		
+    		add_stats = {
+    			
+    			hg_attack = 14.56
+    			build_cost_ic = 1519.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.05
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 32.24
+    		}
+    		
+    			
+    		
+    		can_convert_from = {
+    			module_category = ship_heavy_battery
+    			convert_cost_ic = 700
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_heavy_battery_1 parent = ship_heavy_battery_1
+  }
+  wf_ship_secondaries_1_2 = {
+    abbreviation = "sav"
+    		category = ship_secondaries
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			lg_attack = 3.12
+    			build_cost_ic = 176.4
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = -0.02
+    		}
+    
+    		add_average_stats = {
+    			lg_armor_piercing = 5.72
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_secondaries
+    			convert_cost_ic = 100
+    		}
+    		critical_parts = { damaged_secondaries } gfx = ship_secondaries_1 parent = ship_secondaries_1
+  }
+  wf_ship_light_battery_1_4 = {
+    abbreviation = "saa"
+    		category = ship_light_battery
+    		sfx = sfx_ui_sd_module_turret
+    		
+    		add_stats = {
+    			lg_attack = 1.12
+    			build_cost_ic = 84.6	
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 1.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 60
+    		}
+    
+    		critical_parts = { damaged_light_guns } gfx = ship_light_battery_1 parent = ship_light_battery_1
+  }
+  wf_ship_light_medium_battery_1_4 = {
+    abbreviation = "sar"
+    		category = ship_light_medium_battery
+    		gui_category = ship_medium_battery
+    
+    		sfx = sfx_ui_sd_module_turret
+    
+    		add_stats = {	
+    			lg_attack = 4.48
+    			build_cost_ic = 282.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.03
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 6.16
+    			max_strength = 20
+    		}
+    
+    		forbid_module_categories = {
+    		     ship_medium_battery
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 500
+    		}
+    		critical_parts = { damaged_light_guns } gfx = ship_light_medium_battery_1 parent = ship_light_medium_battery_1
+  }
+  wf_ship_medium_battery_1_4 = {
+    abbreviation = "san"
+    		category = ship_medium_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		add_stats = {
+    			hg_attack = 6.72
+    			build_cost_ic = 611.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.04
+    			max_strength = 0.4
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 24.64
+    		}
+    		
+    			
+    		
+    
+    		forbid_module_categories = {
+    		    ship_light_medium_battery
+    		    dp_light_battery
+    		    ship_light_battery  
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 400
+    		}
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 400
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_medium_battery_1 parent = ship_medium_battery_1
+  }
+  wf_ship_heavy_battery_1_4 = {
+    abbreviation = "sai"
+    		category = ship_heavy_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		
+    		add_stats = {
+    			
+    			hg_attack = 15.68
+    			build_cost_ic = 1457.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.05
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 34.72
+    		}
+    		
+    			
+    		
+    		can_convert_from = {
+    			module_category = ship_heavy_battery
+    			convert_cost_ic = 700
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_heavy_battery_1 parent = ship_heavy_battery_1
+  }
+  wf_ship_secondaries_1_4 = {
+    abbreviation = "sav"
+    		category = ship_secondaries
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			lg_attack = 3.36
+    			build_cost_ic = 169.2
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = -0.02
+    		}
+    
+    		add_average_stats = {
+    			lg_armor_piercing = 6.16
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_secondaries
+    			convert_cost_ic = 100
+    		}
+    		critical_parts = { damaged_secondaries } gfx = ship_secondaries_1 parent = ship_secondaries_1
+  }
+  wf_ship_light_battery_1_5 = {
+    abbreviation = "saa"
+    		category = ship_light_battery
+    		sfx = sfx_ui_sd_module_turret
+    		
+    		add_stats = {
+    			lg_attack = 1.16
+    			build_cost_ic = 82.8	
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 1.16
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 60
+    		}
+    
+    		critical_parts = { damaged_light_guns } gfx = ship_light_battery_1 parent = ship_light_battery_1
+  }
+  wf_ship_light_medium_battery_1_5 = {
+    abbreviation = "sar"
+    		category = ship_light_medium_battery
+    		gui_category = ship_medium_battery
+    
+    		sfx = sfx_ui_sd_module_turret
+    
+    		add_stats = {	
+    			lg_attack = 4.64
+    			build_cost_ic = 276.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.03
+    		}
+    		add_average_stats = {
+    			lg_armor_piercing = 6.38
+    			max_strength = 20
+    		}
+    
+    		forbid_module_categories = {
+    		     ship_medium_battery
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 500
+    		}
+    		critical_parts = { damaged_light_guns } gfx = ship_light_medium_battery_1 parent = ship_light_medium_battery_1
+  }
+  wf_ship_medium_battery_1_5 = {
+    abbreviation = "san"
+    		category = ship_medium_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		add_stats = {
+    			hg_attack = 6.96
+    			build_cost_ic = 598.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.04
+    			max_strength = 0.4
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 25.52
+    		}
+    		
+    			
+    		
+    
+    		forbid_module_categories = {
+    		    ship_light_medium_battery
+    		    dp_light_battery
+    		    ship_light_battery  
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_light_battery
+    			convert_cost_ic = 400
+    		}
+    		can_convert_from = {
+    			module_category = ship_medium_battery
+    			convert_cost_ic = 400
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_medium_battery_1 parent = ship_medium_battery_1
+  }
+  wf_ship_heavy_battery_1_5 = {
+    abbreviation = "sai"
+    		category = ship_heavy_battery
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = capital_ship
+    		
+    		add_stats = {
+    			
+    			hg_attack = 16.24
+    			build_cost_ic = 1426.0
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.05
+    		}
+    		add_average_stats = {
+    			hg_armor_piercing = 35.96
+    		}
+    		
+    			
+    		
+    		can_convert_from = {
+    			module_category = ship_heavy_battery
+    			convert_cost_ic = 700
+    		}
+    		critical_parts = { damaged_heavy_guns } gfx = ship_heavy_battery_1 parent = ship_heavy_battery_1
+  }
+  wf_ship_secondaries_1_5 = {
+    abbreviation = "sav"
+    		category = ship_secondaries
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			lg_attack = 3.48
+    			build_cost_ic = 165.6
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = -0.02
+    		}
+    
+    		add_average_stats = {
+    			lg_armor_piercing = 6.38
+    		}
+    		
+    		can_convert_from = {
+    			module_category = ship_secondaries
+    			convert_cost_ic = 100
+    		}
+    		critical_parts = { damaged_secondaries } gfx = ship_secondaries_1 parent = ship_secondaries_1
+  }
+  wf_ship_armor_bb_1_2 = {
+    abbreviation = "sde"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_thick_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.12
+    			naval_speed = -0
+    			max_strength = 0.05
+    
+    		}
+    		build_cost_resources = {
+    			steel = 1
+    		}
+    		add_stats = {
+    			armor_value = 31.2
+    			naval_torpedo_enemy_critical_chance_factor = -0.1
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		dismantle_cost_ic = 2500
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 5500
+    		} parent = ship_armor_bb_1
+  }
+  wf_ship_armor_bc_1_2 = {
+    abbreviation = "sdf"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.1
+    			naval_speed = 0.052
+    			max_strength = 0.05
+    		}
+    
+    		add_stats = {
+    			armor_value = 22.88
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 4500
+    		} parent = ship_armor_bc_1
+  }
+  wf_ship_armor_cruiser_1_2 = {
+    abbreviation = "sdl"
+    		category = ship_cruiser_armor
+    		gfx = ship_armor_thin_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.1
+    			naval_speed = -0.05
+    		}
+    		dismantle_cost_ic = 2500
+    		
+    		add_stats = {
+    			armor_value = 6.24
+    		} parent = ship_armor_cruiser_1
+  }
+  wf_ship_armor_bb_1_3 = {
+    abbreviation = "sde"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_thick_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.12
+    			naval_speed = -0
+    			max_strength = 0.05
+    
+    		}
+    		build_cost_resources = {
+    			steel = 1
+    		}
+    		add_stats = {
+    			armor_value = 32.4
+    			naval_torpedo_enemy_critical_chance_factor = -0.1
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		dismantle_cost_ic = 2500
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 5500
+    		} parent = ship_armor_bb_1
+  }
+  wf_ship_armor_bc_1_3 = {
+    abbreviation = "sdf"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.1
+    			naval_speed = 0.054
+    			max_strength = 0.05
+    		}
+    
+    		add_stats = {
+    			armor_value = 23.76
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 4500
+    		} parent = ship_armor_bc_1
+  }
+  wf_ship_armor_cruiser_1_3 = {
+    abbreviation = "sdl"
+    		category = ship_cruiser_armor
+    		gfx = ship_armor_thin_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.1
+    			naval_speed = -0.05
+    		}
+    		dismantle_cost_ic = 2500
+    		
+    		add_stats = {
+    			armor_value = 6.48
+    		} parent = ship_armor_cruiser_1
+  }
+  wf_ship_armor_bb_1_4 = {
+    abbreviation = "sde"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_thick_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.12
+    			naval_speed = -0
+    			max_strength = 0.05
+    
+    		}
+    		build_cost_resources = {
+    			steel = 1
+    		}
+    		add_stats = {
+    			armor_value = 33.6
+    			naval_torpedo_enemy_critical_chance_factor = -0.1
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		dismantle_cost_ic = 2500
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 5500
+    		} parent = ship_armor_bb_1
+  }
+  wf_ship_armor_bc_1_4 = {
+    abbreviation = "sdf"
+    		category = ship_heavy_armor
+    		gfx = ship_armor_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.09
+    			naval_speed = 0.056
+    			max_strength = 0.05
+    		}
+    
+    		add_stats = {
+    			armor_value = 24.64
+    			naval_torpedo_damage_reduction_factor = 0.1
+    		}
+    		can_convert_from = {
+    			module_category = ship_heavy_armor
+    			convert_cost_ic = 4500
+    		} parent = ship_armor_bc_1
+  }
+  wf_ship_armor_cruiser_1_4 = {
+    abbreviation = "sdl"
+    		category = ship_cruiser_armor
+    		gfx = ship_armor_thin_1
+    		
+    		multiply_stats = {
+    			build_cost_ic = 0.09
+    			naval_speed = -0.05
+    		}
+    		dismantle_cost_ic = 2500
+    		
+    		add_stats = {
+    			armor_value = 6.72
+    		} parent = ship_armor_cruiser_1
+  }
+  wf_light_ship_engine_1_2 = {
+    abbreviation = "sbn"
+    		category = light_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.104
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = light_ship_engine
+    			convert_cost_ic = 250
+    		} gfx = light_ship_engine_1 parent = light_ship_engine_1
+  }
+  wf_cruiser_ship_engine_1_2 = {
+    abbreviation = "sbv"
+    		category = cruiser_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 12
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.26
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = cruiser_ship_engine
+    			convert_cost_ic = 2500
+    		} gfx = cruiser_ship_engine_1 parent = cruiser_ship_engine_1
+  }
+  wf_heavy_ship_engine_1_2 = {
+    abbreviation = "sbz"
+    		category = heavy_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 22
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.26
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = heavy_ship_engine
+    			convert_cost_ic = 4800
+    		} gfx = heavy_ship_engine_1 parent = heavy_ship_engine_1
+  }
+  wf_sub_ship_engine_1_2 = {
+    abbreviation = "sbr"
+    		category = sub_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    		
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.052
+    			build_cost_ic = 0.1
+    
+    		}
+    
+    		
+    		can_convert_from = {
+    			module_category = sub_ship_engine
+    			convert_cost_ic = 250
+    		}
+    		critical_parts = { broken_diesel } gfx = sub_ship_engine_1 parent = sub_ship_engine_1
+  }
+  wf_light_ship_engine_1_3 = {
+    abbreviation = "sbn"
+    		category = light_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.108
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = light_ship_engine
+    			convert_cost_ic = 250
+    		} gfx = light_ship_engine_1 parent = light_ship_engine_1
+  }
+  wf_cruiser_ship_engine_1_3 = {
+    abbreviation = "sbv"
+    		category = cruiser_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 12
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.27
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = cruiser_ship_engine
+    			convert_cost_ic = 2500
+    		} gfx = cruiser_ship_engine_1 parent = cruiser_ship_engine_1
+  }
+  wf_heavy_ship_engine_1_3 = {
+    abbreviation = "sbz"
+    		category = heavy_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 22
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.27
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = heavy_ship_engine
+    			convert_cost_ic = 4800
+    		} gfx = heavy_ship_engine_1 parent = heavy_ship_engine_1
+  }
+  wf_sub_ship_engine_1_3 = {
+    abbreviation = "sbr"
+    		category = sub_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    		
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.054
+    			build_cost_ic = 0.1
+    
+    		}
+    
+    		
+    		can_convert_from = {
+    			module_category = sub_ship_engine
+    			convert_cost_ic = 250
+    		}
+    		critical_parts = { broken_diesel } gfx = sub_ship_engine_1 parent = sub_ship_engine_1
+  }
+  wf_light_ship_engine_1_4 = {
+    abbreviation = "sbn"
+    		category = light_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.112
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = light_ship_engine
+    			convert_cost_ic = 250
+    		} gfx = light_ship_engine_1 parent = light_ship_engine_1
+  }
+  wf_cruiser_ship_engine_1_4 = {
+    abbreviation = "sbv"
+    		category = cruiser_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 12
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.28
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = cruiser_ship_engine
+    			convert_cost_ic = 2500
+    		} gfx = cruiser_ship_engine_1 parent = cruiser_ship_engine_1
+  }
+  wf_heavy_ship_engine_1_4 = {
+    abbreviation = "sbz"
+    		category = heavy_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 22
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.28
+    			build_cost_ic = 0.12
+    		}
+    		
+    		can_convert_from = {
+    			module_category = heavy_ship_engine
+    			convert_cost_ic = 4800
+    		} gfx = heavy_ship_engine_1 parent = heavy_ship_engine_1
+  }
+  wf_sub_ship_engine_1_4 = {
+    abbreviation = "sbr"
+    		category = sub_ship_engine
+    		sfx = sfx_ui_sd_module_engine
+    		
+    		
+    		add_stats = {
+    			
+    			fuel_consumption = 7
+    			
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = 0.056
+    			build_cost_ic = 0.09
+    
+    		}
+    
+    		
+    		can_convert_from = {
+    			module_category = sub_ship_engine
+    			convert_cost_ic = 250
+    		}
+    		critical_parts = { broken_diesel } gfx = sub_ship_engine_1 parent = sub_ship_engine_1
+  }
+  wf_ship_torpedo_1_2 = {
+    abbreviation = "sch"
+    		category = ship_torpedo
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 18.72
+    			build_cost_ic = 88.2
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_1 parent = ship_torpedo_1
+  }
+  wf_ship_torpedo_sub_1_2 = {
+    abbreviation = "scfl"
+    		category = ship_torpedo_sub
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 13.52
+    			build_cost_ic = 78.4
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_sub_1 parent = ship_torpedo_sub_1
+  }
+  wf_ship_torpedo_1_3 = {
+    abbreviation = "sch"
+    		category = ship_torpedo
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 19.44
+    			build_cost_ic = 86.4
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_1 parent = ship_torpedo_1
+  }
+  wf_ship_torpedo_sub_1_3 = {
+    abbreviation = "scfl"
+    		category = ship_torpedo_sub
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 14.04
+    			build_cost_ic = 76.8
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_sub_1 parent = ship_torpedo_sub_1
+  }
+  wf_ship_torpedo_1_4 = {
+    abbreviation = "sch"
+    		category = ship_torpedo
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 20.16
+    			build_cost_ic = 84.6
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_1 parent = ship_torpedo_1
+  }
+  wf_ship_torpedo_sub_1_4 = {
+    abbreviation = "scfl"
+    		category = ship_torpedo_sub
+    		sfx = sfx_ui_sd_module_turret
+    
+    		
+    		add_stats = {
+    			torpedo_attack = 14.56
+    			build_cost_ic = 75.2
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.01			
+    		}
+    		
+    		build_cost_resources = {
+    			steel = 0
+    		}
+    		critical_parts = { damaged_torpedoes jammed_torpedo } gfx = ship_torpedo_sub_1 parent = ship_torpedo_sub_1
+  }
+  wf_ship_fire_control_system_0_2 = {
+    abbreviation = "sbf"
+    		category = ship_fire_control_system
+    		gfx = ship_fire_control_system
+    		sfx = sfx_ui_sd_module_sonar
+    
+    		add_stats = {
+    			build_cost_ic = 58.8
+    			naval_light_gun_hit_chance_factor = 0.026
+    			naval_heavy_gun_hit_chance_factor = 0.026
+    		}
+    		
+    		multiply_stats = {
+    		} parent = ship_fire_control_system_0
+  }
+  wf_ship_fire_control_system_0_3 = {
+    abbreviation = "sbf"
+    		category = ship_fire_control_system
+    		gfx = ship_fire_control_system
+    		sfx = sfx_ui_sd_module_sonar
+    
+    		add_stats = {
+    			build_cost_ic = 57.6
+    			naval_light_gun_hit_chance_factor = 0.027
+    			naval_heavy_gun_hit_chance_factor = 0.027
+    		}
+    		
+    		multiply_stats = {
+    		} parent = ship_fire_control_system_0
+  }
+  wf_ship_fire_control_system_0_4 = {
+    abbreviation = "sbf"
+    		category = ship_fire_control_system
+    		gfx = ship_fire_control_system
+    		sfx = sfx_ui_sd_module_sonar
+    
+    		add_stats = {
+    			build_cost_ic = 56.4
+    			naval_light_gun_hit_chance_factor = 0.028
+    			naval_heavy_gun_hit_chance_factor = 0.028
+    		}
+    		
+    		multiply_stats = {
+    		} parent = ship_fire_control_system_0
+  }
+  wf_mine_lay = {
+    abbreviation = "scp"
+    		category = ship_mine_layer
+    		gui_category = ship_mine_warfare
+    		gfx = ship_mine_layer
+    		
+    		add_stats = {
+    			mines_planting = 1.04
+    			build_cost_ic = 90
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.02			
+    		}
+    	 parent = ship_mine_layer_1
+  }
+  wf_mine_sweep = {
+    abbreviation = "scr"
+    		category = ship_mine_warfare
+    		gfx = ship_mine_sweeper
+    		
+    		add_stats = {
+    			mines_sweeping = 1.04
+    			build_cost_ic = 30
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.02
+    		}
+    	 parent = ship_mine_sweeper_1
+  }
+  wf_ship_mine_layer_1_3 = {
+    abbreviation = "scp"
+    		category = ship_mine_layer
+    		gui_category = ship_mine_warfare
+    		gfx = ship_mine_layer
+    		
+    		add_stats = {
+    			mines_planting = 1.08
+    			build_cost_ic = 86.4
+    		}
+    		multiply_stats = {
+    			naval_speed = -0.02			
+    		} parent = ship_mine_layer_1
+  }
+  wf_ship_mine_sweeper_1_3 = {
+    abbreviation = "scr"
+    		category = ship_mine_warfare
+    		gfx = ship_mine_sweeper
+    		
+    		add_stats = {
+    			mines_sweeping = 1.08
+    			build_cost_ic = 28.8
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.02
+    		} parent = ship_mine_sweeper_1
+  }
+  wf_ship_depth_charge_1_2 = {
+    abbreviation = "scs"
+    		category = ship_depth_charge
+    		sfx = sfx_ui_sd_module_turret
+    		
+    		
+    		add_stats = {
+    			sub_attack = 8.32
+    			build_cost_ic = 88.2
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_depth_charge
+    			convert_cost_ic = 60
+    		}
+    
+    		multiply_stats = {
+    			naval_speed = -0.01
+    		} gfx = ship_depth_charge_1 parent = ship_depth_charge_1
+  }
+  wf_ship_sonar_1_2 = {
+    abbreviation = "sdc"
+    		category = ship_sonar
+    		gfx = ship_sonar_1
+    		sfx = sfx_ui_sd_module_sonar
+    		
+    		add_stats = {
+    			sub_detection = 8.32
+    			build_cost_ic = 39.2
+    		} parent = ship_sonar_1
+  }
+  wf_ship_anti_air_1_2 = {
+    abbreviation = "sbb"
+    		category = ship_anti_air
+    		sfx = sfx_ui_sd_module_turret
+    		add_equipment_type = anti_air
+    		
+    		add_stats = {
+    			anti_air_attack = 2.6
+    			build_cost_ic = 78.4
+    		}
+    		
+    		multiply_stats = {
+    			naval_speed = -0.005
+    		}
+    
+    		can_convert_from = {
+    			module_category = ship_anti_air
+    			convert_cost_ic = 60
+    		} gfx = ship_anti_air_1 parent = ship_anti_air_1
+  }
+}

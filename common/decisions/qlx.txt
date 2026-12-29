@@ -1,0 +1,672 @@
+qlx_business = { 
+    qlx_t1 = { 
+        icon = generic_decision cost = 15
+        visible = { NOT = { has_country_flag = qlx_t1  } has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 30 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  }  } set_country_flag = qlx_t1  }  } 
+     } 
+    qlx_t2 = { 
+        icon = generic_decision cost = 25
+        visible = { NOT = { has_country_flag = qlx_t2  } has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t1  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 30 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t1  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t1  } set_country_flag = qlx_t2  }  } 
+     } 
+    qlx_t3 = { 
+        icon = generic_decision cost = 25
+        visible = { NOT = { has_country_flag = qlx_t3  } has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t2  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 30 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t2  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f20 country_exists = TIB 322 = { is_owned_and_controlled_by = TIB } 434 = { is_owned_and_controlled_by = TIB } 601 = { is_owned_and_controlled_by = TIB } 757 = { is_owned_and_controlled_by = TIB } 758 = { is_owned_and_controlled_by = TIB } TIB = { is_subject_of = CHI has_war = no NOT = { any_owned_state = { NOT = { OR = { state = 322 state = 434 state = 601 state = 757 state = 758  }  }  }  }  } has_country_flag = qlx_t2  } set_country_flag = qlx_t3 TIB = { country_event = { id = qlx.21 } } annex_country = { target = TIB transfer_troops = yes } 322 = { add_core_of = CHI } 434 = { add_core_of = CHI } 601 = { add_core_of = CHI } 757 = { add_core_of = CHI } 758 = { add_core_of = CHI } country_event = { id = qlx.20 }  }  } 
+     } 
+    qlx_land0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  } country_exists = ENG NOT = { has_war_with = ENG } ENG = { is_subject = no } OR = { 326 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = ENG }  } OR = { 326 = { is_owned_and_controlled_by = ENG } 326 = { is_owned_and_controlled_by = CHI }  } OR = { 1098 = { is_owned_and_controlled_by = ENG } 1098 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land0_wait  } NOT = { has_country_flag = qlx_land0_done  } NOT = { has_country_flag = qlx_land0_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land0_wait days = 120 } ENG = { country_event = { id = qlx.100 }  }  } 
+     } 
+    qlx_land1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  } country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 728 = { is_owned_and_controlled_by = FRA }  } OR = { 728 = { is_owned_and_controlled_by = FRA } 728 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land1_wait  } NOT = { has_country_flag = qlx_land1_done  } NOT = { has_country_flag = qlx_land1_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land1_wait days = 120 } FRA = { country_event = { id = qlx.101 }  }  } 
+     } 
+    qlx_land2 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 728 = { is_owned_and_controlled_by = CHI } country_exists = FRA NOT = { has_war_with = FRA } FRA = { is_subject = no } OR = { 286 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = FRA }  } OR = { 286 = { is_owned_and_controlled_by = FRA } 286 = { is_owned_and_controlled_by = CHI }  } OR = { 671 = { is_owned_and_controlled_by = FRA } 671 = { is_owned_and_controlled_by = CHI }  } OR = { 1017 = { is_owned_and_controlled_by = FRA } 1017 = { is_owned_and_controlled_by = CHI }  } OR = { 1066 = { is_owned_and_controlled_by = FRA } 1066 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land2_wait  } NOT = { has_country_flag = qlx_land2_done  } NOT = { has_country_flag = qlx_land2_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land2_wait days = 120 } FRA = { country_event = { id = qlx.102 }  }  } 
+     } 
+    qlx_land3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f37  } country_exists = POR NOT = { has_war_with = POR } POR = { is_subject = no } OR = { 729 = { is_owned_and_controlled_by = POR }  } OR = { 729 = { is_owned_and_controlled_by = POR } 729 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land3_wait  } NOT = { has_country_flag = qlx_land3_done  } NOT = { has_country_flag = qlx_land3_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land3_wait days = 120 } POR = { country_event = { id = qlx.103 }  }  } 
+     } 
+    qlx_land4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f39  } country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 524 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = JAP }  } OR = { 524 = { is_owned_and_controlled_by = JAP } 524 = { is_owned_and_controlled_by = CHI }  } OR = { 745 = { is_owned_and_controlled_by = JAP } 745 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land4_wait  } NOT = { has_country_flag = qlx_land4_done  } NOT = { has_country_flag = qlx_land4_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land4_wait days = 120 } JAP = { country_event = { id = qlx.104 }  }  } 
+     } 
+    qlx_land5 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  } country_exists = KOR NOT = { has_war_with = KOR } KOR = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = KOR }  } OR = { 525 = { is_owned_and_controlled_by = KOR } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = KOR } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = KOR } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = KOR } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = KOR } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = KOR } 1031 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land5_wait  } NOT = { has_country_flag = qlx_land5_done  } NOT = { has_country_flag = qlx_land5_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land5_wait days = 120 } KOR = { country_event = { id = qlx.105 }  }  } 
+     } 
+    qlx_land6 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f38  } country_exists = SOV NOT = { has_war_with = SOV } SOV = { is_subject = no } OR = { 408 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = SOV }  } OR = { 408 = { is_owned_and_controlled_by = SOV } 408 = { is_owned_and_controlled_by = CHI }  } OR = { 409 = { is_owned_and_controlled_by = SOV } 409 = { is_owned_and_controlled_by = CHI }  } OR = { 561 = { is_owned_and_controlled_by = SOV } 561 = { is_owned_and_controlled_by = CHI }  } OR = { 657 = { is_owned_and_controlled_by = SOV } 657 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land6_wait  } NOT = { has_country_flag = qlx_land6_done  } NOT = { has_country_flag = qlx_land6_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land6_wait days = 120 } SOV = { country_event = { id = qlx.106 }  }  } 
+     } 
+    qlx_land7 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f40  } OR = { has_completed_focus = qlx_f40 524 = { is_owned_and_controlled_by = CHI } 745 = { is_owned_and_controlled_by = CHI }  } country_exists = JAP NOT = { has_war_with = JAP } JAP = { is_subject = no } OR = { 525 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = JAP }  } OR = { 525 = { is_owned_and_controlled_by = JAP } 525 = { is_owned_and_controlled_by = CHI }  } OR = { 527 = { is_owned_and_controlled_by = JAP } 527 = { is_owned_and_controlled_by = CHI }  } OR = { 1028 = { is_owned_and_controlled_by = JAP } 1028 = { is_owned_and_controlled_by = CHI }  } OR = { 1029 = { is_owned_and_controlled_by = JAP } 1029 = { is_owned_and_controlled_by = CHI }  } OR = { 1030 = { is_owned_and_controlled_by = JAP } 1030 = { is_owned_and_controlled_by = CHI }  } OR = { 1031 = { is_owned_and_controlled_by = JAP } 1031 = { is_owned_and_controlled_by = CHI }  } NOT = { has_country_flag = qlx_land7_wait  } NOT = { has_country_flag = qlx_land7_done  } NOT = { has_country_flag = qlx_land7_cool  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } complete_effect = { set_country_flag = { flag = qlx_land7_wait days = 120 } JAP = { country_event = { id = qlx.107 }  }  } 
+     } 
+    qlx_core0 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 408 = { is_owned_and_controlled_by = CHI } 409 = { is_owned_and_controlled_by = CHI } 561 = { is_owned_and_controlled_by = CHI } 657 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 408 = { is_core_of = CHI } 409 = { is_core_of = CHI } 561 = { is_core_of = CHI } 657 = { is_core_of = CHI }  }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 408 = { is_owned_and_controlled_by = CHI } 409 = { is_owned_and_controlled_by = CHI } 561 = { is_owned_and_controlled_by = CHI } 657 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 408 = { is_core_of = CHI } 409 = { is_core_of = CHI } 561 = { is_core_of = CHI } 657 = { is_core_of = CHI }  }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 408 = { is_owned_and_controlled_by = CHI } 409 = { is_owned_and_controlled_by = CHI } 561 = { is_owned_and_controlled_by = CHI } 657 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 408 = { is_core_of = CHI } 409 = { is_core_of = CHI } 561 = { is_core_of = CHI } 657 = { is_core_of = CHI }  }  }  } 408 = { add_core_of = CHI } 409 = { add_core_of = CHI } 561 = { add_core_of = CHI } 657 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_core1 = { 
+        icon = generic_decision cost = 75
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 525 = { is_owned_and_controlled_by = CHI } 527 = { is_owned_and_controlled_by = CHI } 1028 = { is_owned_and_controlled_by = CHI } 1029 = { is_owned_and_controlled_by = CHI } 1030 = { is_owned_and_controlled_by = CHI } 1031 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 525 = { is_core_of = CHI } 527 = { is_core_of = CHI } 1028 = { is_core_of = CHI } 1029 = { is_core_of = CHI } 1030 = { is_core_of = CHI } 1031 = { is_core_of = CHI }  }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 525 = { is_owned_and_controlled_by = CHI } 527 = { is_owned_and_controlled_by = CHI } 1028 = { is_owned_and_controlled_by = CHI } 1029 = { is_owned_and_controlled_by = CHI } 1030 = { is_owned_and_controlled_by = CHI } 1031 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 525 = { is_core_of = CHI } 527 = { is_core_of = CHI } 1028 = { is_core_of = CHI } 1029 = { is_core_of = CHI } 1030 = { is_core_of = CHI } 1031 = { is_core_of = CHI }  }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34 525 = { is_owned_and_controlled_by = CHI } 527 = { is_owned_and_controlled_by = CHI } 1028 = { is_owned_and_controlled_by = CHI } 1029 = { is_owned_and_controlled_by = CHI } 1030 = { is_owned_and_controlled_by = CHI } 1031 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 525 = { is_core_of = CHI } 527 = { is_core_of = CHI } 1028 = { is_core_of = CHI } 1029 = { is_core_of = CHI } 1030 = { is_core_of = CHI } 1031 = { is_core_of = CHI }  }  }  } 525 = { add_core_of = CHI } 527 = { add_core_of = CHI } 1028 = { add_core_of = CHI } 1029 = { add_core_of = CHI } 1030 = { add_core_of = CHI } 1031 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_core2 = { 
+        icon = generic_decision cost = 75
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 286 = { is_owned_and_controlled_by = CHI } 671 = { is_owned_and_controlled_by = CHI } 1017 = { is_owned_and_controlled_by = CHI } 1066 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 286 = { is_core_of = CHI } 671 = { is_core_of = CHI } 1017 = { is_core_of = CHI } 1066 = { is_core_of = CHI }  }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 286 = { is_owned_and_controlled_by = CHI } 671 = { is_owned_and_controlled_by = CHI } 1017 = { is_owned_and_controlled_by = CHI } 1066 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 286 = { is_core_of = CHI } 671 = { is_core_of = CHI } 1017 = { is_core_of = CHI } 1066 = { is_core_of = CHI }  }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f34 has_completed_focus = qlx_f41  } 286 = { is_owned_and_controlled_by = CHI } 671 = { is_owned_and_controlled_by = CHI } 1017 = { is_owned_and_controlled_by = CHI } 1066 = { is_owned_and_controlled_by = CHI } NOT = { AND = { 286 = { is_core_of = CHI } 671 = { is_core_of = CHI } 1017 = { is_core_of = CHI } 1066 = { is_core_of = CHI }  }  }  } 286 = { add_core_of = CHI } 671 = { add_core_of = CHI } 1017 = { add_core_of = CHI } 1066 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local283 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 283 = { is_owned_and_controlled_by = CHI } 283 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 283 = { is_owned_and_controlled_by = CHI } 283 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 283 = { is_owned_and_controlled_by = CHI } 283 = { NOT = { is_core_of = CHI }  }  } 283 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local287 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 287 = { is_owned_and_controlled_by = CHI } 287 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 287 = { is_owned_and_controlled_by = CHI } 287 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 287 = { is_owned_and_controlled_by = CHI } 287 = { NOT = { is_core_of = CHI }  }  } 287 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local325 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 325 = { is_owned_and_controlled_by = CHI } 325 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 325 = { is_owned_and_controlled_by = CHI } 325 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 325 = { is_owned_and_controlled_by = CHI } 325 = { NOT = { is_core_of = CHI }  }  } 325 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local326 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 326 = { is_owned_and_controlled_by = CHI } 326 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 326 = { is_owned_and_controlled_by = CHI } 326 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 326 = { is_owned_and_controlled_by = CHI } 326 = { NOT = { is_core_of = CHI }  }  } 326 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local328 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 328 = { is_owned_and_controlled_by = CHI } 328 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 328 = { is_owned_and_controlled_by = CHI } 328 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 328 = { is_owned_and_controlled_by = CHI } 328 = { NOT = { is_core_of = CHI }  }  } 328 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local329 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 329 = { is_owned_and_controlled_by = CHI } 329 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 329 = { is_owned_and_controlled_by = CHI } 329 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 329 = { is_owned_and_controlled_by = CHI } 329 = { NOT = { is_core_of = CHI }  }  } 329 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local330 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 330 = { is_owned_and_controlled_by = CHI } 330 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 330 = { is_owned_and_controlled_by = CHI } 330 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 330 = { is_owned_and_controlled_by = CHI } 330 = { NOT = { is_core_of = CHI }  }  } 330 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local524 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 524 = { is_owned_and_controlled_by = CHI } 524 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 524 = { is_owned_and_controlled_by = CHI } 524 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 524 = { is_owned_and_controlled_by = CHI } 524 = { NOT = { is_core_of = CHI }  }  } 524 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local591 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 591 = { is_owned_and_controlled_by = CHI } 591 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 591 = { is_owned_and_controlled_by = CHI } 591 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 591 = { is_owned_and_controlled_by = CHI } 591 = { NOT = { is_core_of = CHI }  }  } 591 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local592 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 592 = { is_owned_and_controlled_by = CHI } 592 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 592 = { is_owned_and_controlled_by = CHI } 592 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 592 = { is_owned_and_controlled_by = CHI } 592 = { NOT = { is_core_of = CHI }  }  } 592 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local593 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 593 = { is_owned_and_controlled_by = CHI } 593 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 593 = { is_owned_and_controlled_by = CHI } 593 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 593 = { is_owned_and_controlled_by = CHI } 593 = { NOT = { is_core_of = CHI }  }  } 593 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local594 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 594 = { is_owned_and_controlled_by = CHI } 594 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 594 = { is_owned_and_controlled_by = CHI } 594 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 594 = { is_owned_and_controlled_by = CHI } 594 = { NOT = { is_core_of = CHI }  }  } 594 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local595 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 595 = { is_owned_and_controlled_by = CHI } 595 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 595 = { is_owned_and_controlled_by = CHI } 595 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 595 = { is_owned_and_controlled_by = CHI } 595 = { NOT = { is_core_of = CHI }  }  } 595 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local596 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 596 = { is_owned_and_controlled_by = CHI } 596 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 596 = { is_owned_and_controlled_by = CHI } 596 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 596 = { is_owned_and_controlled_by = CHI } 596 = { NOT = { is_core_of = CHI }  }  } 596 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local597 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 597 = { is_owned_and_controlled_by = CHI } 597 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 597 = { is_owned_and_controlled_by = CHI } 597 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 597 = { is_owned_and_controlled_by = CHI } 597 = { NOT = { is_core_of = CHI }  }  } 597 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local598 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 598 = { is_owned_and_controlled_by = CHI } 598 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 598 = { is_owned_and_controlled_by = CHI } 598 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 598 = { is_owned_and_controlled_by = CHI } 598 = { NOT = { is_core_of = CHI }  }  } 598 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local599 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 599 = { is_owned_and_controlled_by = CHI } 599 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 599 = { is_owned_and_controlled_by = CHI } 599 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 599 = { is_owned_and_controlled_by = CHI } 599 = { NOT = { is_core_of = CHI }  }  } 599 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local600 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 600 = { is_owned_and_controlled_by = CHI } 600 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 600 = { is_owned_and_controlled_by = CHI } 600 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 600 = { is_owned_and_controlled_by = CHI } 600 = { NOT = { is_core_of = CHI }  }  } 600 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local602 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 602 = { is_owned_and_controlled_by = CHI } 602 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 602 = { is_owned_and_controlled_by = CHI } 602 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 602 = { is_owned_and_controlled_by = CHI } 602 = { NOT = { is_core_of = CHI }  }  } 602 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local603 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 603 = { is_owned_and_controlled_by = CHI } 603 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 603 = { is_owned_and_controlled_by = CHI } 603 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 603 = { is_owned_and_controlled_by = CHI } 603 = { NOT = { is_core_of = CHI }  }  } 603 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local604 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 604 = { is_owned_and_controlled_by = CHI } 604 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 604 = { is_owned_and_controlled_by = CHI } 604 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 604 = { is_owned_and_controlled_by = CHI } 604 = { NOT = { is_core_of = CHI }  }  } 604 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local605 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 605 = { is_owned_and_controlled_by = CHI } 605 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 605 = { is_owned_and_controlled_by = CHI } 605 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 605 = { is_owned_and_controlled_by = CHI } 605 = { NOT = { is_core_of = CHI }  }  } 605 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local606 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 606 = { is_owned_and_controlled_by = CHI } 606 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 606 = { is_owned_and_controlled_by = CHI } 606 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 606 = { is_owned_and_controlled_by = CHI } 606 = { NOT = { is_core_of = CHI }  }  } 606 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local607 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 607 = { is_owned_and_controlled_by = CHI } 607 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 607 = { is_owned_and_controlled_by = CHI } 607 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 607 = { is_owned_and_controlled_by = CHI } 607 = { NOT = { is_core_of = CHI }  }  } 607 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local608 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 608 = { is_owned_and_controlled_by = CHI } 608 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 608 = { is_owned_and_controlled_by = CHI } 608 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 608 = { is_owned_and_controlled_by = CHI } 608 = { NOT = { is_core_of = CHI }  }  } 608 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local609 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 609 = { is_owned_and_controlled_by = CHI } 609 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 609 = { is_owned_and_controlled_by = CHI } 609 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 609 = { is_owned_and_controlled_by = CHI } 609 = { NOT = { is_core_of = CHI }  }  } 609 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local610 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 610 = { is_owned_and_controlled_by = CHI } 610 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 610 = { is_owned_and_controlled_by = CHI } 610 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 610 = { is_owned_and_controlled_by = CHI } 610 = { NOT = { is_core_of = CHI }  }  } 610 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local611 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 611 = { is_owned_and_controlled_by = CHI } 611 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 611 = { is_owned_and_controlled_by = CHI } 611 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 611 = { is_owned_and_controlled_by = CHI } 611 = { NOT = { is_core_of = CHI }  }  } 611 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local612 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 612 = { is_owned_and_controlled_by = CHI } 612 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 612 = { is_owned_and_controlled_by = CHI } 612 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 612 = { is_owned_and_controlled_by = CHI } 612 = { NOT = { is_core_of = CHI }  }  } 612 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local613 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 613 = { is_owned_and_controlled_by = CHI } 613 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 613 = { is_owned_and_controlled_by = CHI } 613 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 613 = { is_owned_and_controlled_by = CHI } 613 = { NOT = { is_core_of = CHI }  }  } 613 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local614 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 614 = { is_owned_and_controlled_by = CHI } 614 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 614 = { is_owned_and_controlled_by = CHI } 614 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 614 = { is_owned_and_controlled_by = CHI } 614 = { NOT = { is_core_of = CHI }  }  } 614 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local615 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 615 = { is_owned_and_controlled_by = CHI } 615 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 615 = { is_owned_and_controlled_by = CHI } 615 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 615 = { is_owned_and_controlled_by = CHI } 615 = { NOT = { is_core_of = CHI }  }  } 615 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local616 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 616 = { is_owned_and_controlled_by = CHI } 616 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 616 = { is_owned_and_controlled_by = CHI } 616 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 616 = { is_owned_and_controlled_by = CHI } 616 = { NOT = { is_core_of = CHI }  }  } 616 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local617 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 617 = { is_owned_and_controlled_by = CHI } 617 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 617 = { is_owned_and_controlled_by = CHI } 617 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 617 = { is_owned_and_controlled_by = CHI } 617 = { NOT = { is_core_of = CHI }  }  } 617 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local618 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 618 = { is_owned_and_controlled_by = CHI } 618 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 618 = { is_owned_and_controlled_by = CHI } 618 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 618 = { is_owned_and_controlled_by = CHI } 618 = { NOT = { is_core_of = CHI }  }  } 618 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local619 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 619 = { is_owned_and_controlled_by = CHI } 619 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 619 = { is_owned_and_controlled_by = CHI } 619 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 619 = { is_owned_and_controlled_by = CHI } 619 = { NOT = { is_core_of = CHI }  }  } 619 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local620 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 620 = { is_owned_and_controlled_by = CHI } 620 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 620 = { is_owned_and_controlled_by = CHI } 620 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 620 = { is_owned_and_controlled_by = CHI } 620 = { NOT = { is_core_of = CHI }  }  } 620 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local621 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 621 = { is_owned_and_controlled_by = CHI } 621 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 621 = { is_owned_and_controlled_by = CHI } 621 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 621 = { is_owned_and_controlled_by = CHI } 621 = { NOT = { is_core_of = CHI }  }  } 621 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local622 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 622 = { is_owned_and_controlled_by = CHI } 622 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 622 = { is_owned_and_controlled_by = CHI } 622 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 622 = { is_owned_and_controlled_by = CHI } 622 = { NOT = { is_core_of = CHI }  }  } 622 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local714 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 714 = { is_owned_and_controlled_by = CHI } 714 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 714 = { is_owned_and_controlled_by = CHI } 714 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 714 = { is_owned_and_controlled_by = CHI } 714 = { NOT = { is_core_of = CHI }  }  } 714 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local715 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 715 = { is_owned_and_controlled_by = CHI } 715 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 715 = { is_owned_and_controlled_by = CHI } 715 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 715 = { is_owned_and_controlled_by = CHI } 715 = { NOT = { is_core_of = CHI }  }  } 715 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local716 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 716 = { is_owned_and_controlled_by = CHI } 716 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 716 = { is_owned_and_controlled_by = CHI } 716 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 716 = { is_owned_and_controlled_by = CHI } 716 = { NOT = { is_core_of = CHI }  }  } 716 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local717 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 717 = { is_owned_and_controlled_by = CHI } 717 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 717 = { is_owned_and_controlled_by = CHI } 717 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 717 = { is_owned_and_controlled_by = CHI } 717 = { NOT = { is_core_of = CHI }  }  } 717 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local728 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 728 = { is_owned_and_controlled_by = CHI } 728 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 728 = { is_owned_and_controlled_by = CHI } 728 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 728 = { is_owned_and_controlled_by = CHI } 728 = { NOT = { is_core_of = CHI }  }  } 728 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local729 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 729 = { is_owned_and_controlled_by = CHI } 729 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 729 = { is_owned_and_controlled_by = CHI } 729 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 729 = { is_owned_and_controlled_by = CHI } 729 = { NOT = { is_core_of = CHI }  }  } 729 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local743 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 743 = { is_owned_and_controlled_by = CHI } 743 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 743 = { is_owned_and_controlled_by = CHI } 743 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 743 = { is_owned_and_controlled_by = CHI } 743 = { NOT = { is_core_of = CHI }  }  } 743 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local744 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 744 = { is_owned_and_controlled_by = CHI } 744 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 744 = { is_owned_and_controlled_by = CHI } 744 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 744 = { is_owned_and_controlled_by = CHI } 744 = { NOT = { is_core_of = CHI }  }  } 744 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local745 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 745 = { is_owned_and_controlled_by = CHI } 745 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 745 = { is_owned_and_controlled_by = CHI } 745 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 745 = { is_owned_and_controlled_by = CHI } 745 = { NOT = { is_core_of = CHI }  }  } 745 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local746 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 746 = { is_owned_and_controlled_by = CHI } 746 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 746 = { is_owned_and_controlled_by = CHI } 746 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 746 = { is_owned_and_controlled_by = CHI } 746 = { NOT = { is_core_of = CHI }  }  } 746 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local747 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 747 = { is_owned_and_controlled_by = CHI } 747 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 747 = { is_owned_and_controlled_by = CHI } 747 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 747 = { is_owned_and_controlled_by = CHI } 747 = { NOT = { is_core_of = CHI }  }  } 747 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local748 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 748 = { is_owned_and_controlled_by = CHI } 748 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 748 = { is_owned_and_controlled_by = CHI } 748 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 748 = { is_owned_and_controlled_by = CHI } 748 = { NOT = { is_core_of = CHI }  }  } 748 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local749 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 749 = { is_owned_and_controlled_by = CHI } 749 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 749 = { is_owned_and_controlled_by = CHI } 749 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 749 = { is_owned_and_controlled_by = CHI } 749 = { NOT = { is_core_of = CHI }  }  } 749 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local750 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 750 = { is_owned_and_controlled_by = CHI } 750 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 750 = { is_owned_and_controlled_by = CHI } 750 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 750 = { is_owned_and_controlled_by = CHI } 750 = { NOT = { is_core_of = CHI }  }  } 750 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local751 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 751 = { is_owned_and_controlled_by = CHI } 751 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 751 = { is_owned_and_controlled_by = CHI } 751 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 751 = { is_owned_and_controlled_by = CHI } 751 = { NOT = { is_core_of = CHI }  }  } 751 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local752 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 752 = { is_owned_and_controlled_by = CHI } 752 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 752 = { is_owned_and_controlled_by = CHI } 752 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 752 = { is_owned_and_controlled_by = CHI } 752 = { NOT = { is_core_of = CHI }  }  } 752 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local753 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 753 = { is_owned_and_controlled_by = CHI } 753 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 753 = { is_owned_and_controlled_by = CHI } 753 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 753 = { is_owned_and_controlled_by = CHI } 753 = { NOT = { is_core_of = CHI }  }  } 753 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local754 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 754 = { is_owned_and_controlled_by = CHI } 754 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 754 = { is_owned_and_controlled_by = CHI } 754 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 754 = { is_owned_and_controlled_by = CHI } 754 = { NOT = { is_core_of = CHI }  }  } 754 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local755 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 755 = { is_owned_and_controlled_by = CHI } 755 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 755 = { is_owned_and_controlled_by = CHI } 755 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 755 = { is_owned_and_controlled_by = CHI } 755 = { NOT = { is_core_of = CHI }  }  } 755 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local756 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 756 = { is_owned_and_controlled_by = CHI } 756 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 756 = { is_owned_and_controlled_by = CHI } 756 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 756 = { is_owned_and_controlled_by = CHI } 756 = { NOT = { is_core_of = CHI }  }  } 756 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local759 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 759 = { is_owned_and_controlled_by = CHI } 759 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 759 = { is_owned_and_controlled_by = CHI } 759 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 759 = { is_owned_and_controlled_by = CHI } 759 = { NOT = { is_core_of = CHI }  }  } 759 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local760 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 760 = { is_owned_and_controlled_by = CHI } 760 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 760 = { is_owned_and_controlled_by = CHI } 760 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 760 = { is_owned_and_controlled_by = CHI } 760 = { NOT = { is_core_of = CHI }  }  } 760 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local761 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 761 = { is_owned_and_controlled_by = CHI } 761 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 761 = { is_owned_and_controlled_by = CHI } 761 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 761 = { is_owned_and_controlled_by = CHI } 761 = { NOT = { is_core_of = CHI }  }  } 761 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local817 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 817 = { is_owned_and_controlled_by = CHI } 817 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 817 = { is_owned_and_controlled_by = CHI } 817 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 817 = { is_owned_and_controlled_by = CHI } 817 = { NOT = { is_core_of = CHI }  }  } 817 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local818 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 818 = { is_owned_and_controlled_by = CHI } 818 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 818 = { is_owned_and_controlled_by = CHI } 818 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 818 = { is_owned_and_controlled_by = CHI } 818 = { NOT = { is_core_of = CHI }  }  } 818 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local819 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 819 = { is_owned_and_controlled_by = CHI } 819 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 819 = { is_owned_and_controlled_by = CHI } 819 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 819 = { is_owned_and_controlled_by = CHI } 819 = { NOT = { is_core_of = CHI }  }  } 819 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local820 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 820 = { is_owned_and_controlled_by = CHI } 820 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 820 = { is_owned_and_controlled_by = CHI } 820 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 820 = { is_owned_and_controlled_by = CHI } 820 = { NOT = { is_core_of = CHI }  }  } 820 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1032 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1032 = { is_owned_and_controlled_by = CHI } 1032 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1032 = { is_owned_and_controlled_by = CHI } 1032 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1032 = { is_owned_and_controlled_by = CHI } 1032 = { NOT = { is_core_of = CHI }  }  } 1032 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1033 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1033 = { is_owned_and_controlled_by = CHI } 1033 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1033 = { is_owned_and_controlled_by = CHI } 1033 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1033 = { is_owned_and_controlled_by = CHI } 1033 = { NOT = { is_core_of = CHI }  }  } 1033 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1034 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1034 = { is_owned_and_controlled_by = CHI } 1034 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1034 = { is_owned_and_controlled_by = CHI } 1034 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1034 = { is_owned_and_controlled_by = CHI } 1034 = { NOT = { is_core_of = CHI }  }  } 1034 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1035 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1035 = { is_owned_and_controlled_by = CHI } 1035 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1035 = { is_owned_and_controlled_by = CHI } 1035 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1035 = { is_owned_and_controlled_by = CHI } 1035 = { NOT = { is_core_of = CHI }  }  } 1035 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1036 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1036 = { is_owned_and_controlled_by = CHI } 1036 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1036 = { is_owned_and_controlled_by = CHI } 1036 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1036 = { is_owned_and_controlled_by = CHI } 1036 = { NOT = { is_core_of = CHI }  }  } 1036 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1037 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1037 = { is_owned_and_controlled_by = CHI } 1037 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1037 = { is_owned_and_controlled_by = CHI } 1037 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1037 = { is_owned_and_controlled_by = CHI } 1037 = { NOT = { is_core_of = CHI }  }  } 1037 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1038 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1038 = { is_owned_and_controlled_by = CHI } 1038 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1038 = { is_owned_and_controlled_by = CHI } 1038 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1038 = { is_owned_and_controlled_by = CHI } 1038 = { NOT = { is_core_of = CHI }  }  } 1038 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1039 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1039 = { is_owned_and_controlled_by = CHI } 1039 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1039 = { is_owned_and_controlled_by = CHI } 1039 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1039 = { is_owned_and_controlled_by = CHI } 1039 = { NOT = { is_core_of = CHI }  }  } 1039 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1040 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1040 = { is_owned_and_controlled_by = CHI } 1040 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1040 = { is_owned_and_controlled_by = CHI } 1040 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1040 = { is_owned_and_controlled_by = CHI } 1040 = { NOT = { is_core_of = CHI }  }  } 1040 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1041 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1041 = { is_owned_and_controlled_by = CHI } 1041 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1041 = { is_owned_and_controlled_by = CHI } 1041 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1041 = { is_owned_and_controlled_by = CHI } 1041 = { NOT = { is_core_of = CHI }  }  } 1041 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1042 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1042 = { is_owned_and_controlled_by = CHI } 1042 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1042 = { is_owned_and_controlled_by = CHI } 1042 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1042 = { is_owned_and_controlled_by = CHI } 1042 = { NOT = { is_core_of = CHI }  }  } 1042 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1043 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1043 = { is_owned_and_controlled_by = CHI } 1043 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1043 = { is_owned_and_controlled_by = CHI } 1043 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1043 = { is_owned_and_controlled_by = CHI } 1043 = { NOT = { is_core_of = CHI }  }  } 1043 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1044 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1044 = { is_owned_and_controlled_by = CHI } 1044 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1044 = { is_owned_and_controlled_by = CHI } 1044 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1044 = { is_owned_and_controlled_by = CHI } 1044 = { NOT = { is_core_of = CHI }  }  } 1044 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1045 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1045 = { is_owned_and_controlled_by = CHI } 1045 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1045 = { is_owned_and_controlled_by = CHI } 1045 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1045 = { is_owned_and_controlled_by = CHI } 1045 = { NOT = { is_core_of = CHI }  }  } 1045 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1046 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1046 = { is_owned_and_controlled_by = CHI } 1046 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1046 = { is_owned_and_controlled_by = CHI } 1046 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1046 = { is_owned_and_controlled_by = CHI } 1046 = { NOT = { is_core_of = CHI }  }  } 1046 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1092 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1092 = { is_owned_and_controlled_by = CHI } 1092 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1092 = { is_owned_and_controlled_by = CHI } 1092 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1092 = { is_owned_and_controlled_by = CHI } 1092 = { NOT = { is_core_of = CHI }  }  } 1092 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1093 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1093 = { is_owned_and_controlled_by = CHI } 1093 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1093 = { is_owned_and_controlled_by = CHI } 1093 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1093 = { is_owned_and_controlled_by = CHI } 1093 = { NOT = { is_core_of = CHI }  }  } 1093 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1094 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1094 = { is_owned_and_controlled_by = CHI } 1094 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1094 = { is_owned_and_controlled_by = CHI } 1094 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1094 = { is_owned_and_controlled_by = CHI } 1094 = { NOT = { is_core_of = CHI }  }  } 1094 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1095 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1095 = { is_owned_and_controlled_by = CHI } 1095 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1095 = { is_owned_and_controlled_by = CHI } 1095 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1095 = { is_owned_and_controlled_by = CHI } 1095 = { NOT = { is_core_of = CHI }  }  } 1095 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1096 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1096 = { is_owned_and_controlled_by = CHI } 1096 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1096 = { is_owned_and_controlled_by = CHI } 1096 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1096 = { is_owned_and_controlled_by = CHI } 1096 = { NOT = { is_core_of = CHI }  }  } 1096 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1097 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1097 = { is_owned_and_controlled_by = CHI } 1097 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1097 = { is_owned_and_controlled_by = CHI } 1097 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1097 = { is_owned_and_controlled_by = CHI } 1097 = { NOT = { is_core_of = CHI }  }  } 1097 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_local1098 = { 
+        icon = generic_decision cost = 50
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1098 = { is_owned_and_controlled_by = CHI } 1098 = { NOT = { is_core_of = CHI }  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_remove = 70 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1098 = { is_owned_and_controlled_by = CHI } 1098 = { NOT = { is_core_of = CHI }  }  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f42 has_completed_focus = qlx_f34  } 1098 = { is_owned_and_controlled_by = CHI } 1098 = { NOT = { is_core_of = CHI }  }  } 1098 = { add_core_of = CHI }  }  } 
+     } 
+    qlx_treaty0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  } 
+        available = { always = yes } ai_will_do = { factor = 0 } fire_only_once = yes days_remove = 30 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  } set_country_flag = qlx_treaty0  }  } 
+     } 
+    qlx_treaty1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  } 
+        available = { always = yes } ai_will_do = { factor = 0 } fire_only_once = yes days_remove = 30 cancel_trigger = { NOT = { AND = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  }  }  } remove_effect = { if = { limit = { has_country_flag = q19_active has_country_flag = qlx_reform has_completed_focus = qlx_f34  } set_country_flag = qlx_treaty1  }  } 
+     } 
+    qlx_aid_ENG0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = qlx_aid_ENG0_pending  }  } 
+        available = { ENG = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_ENG0_pending days = 120 } ENG = { country_event = { id = qlx.200 }  }  } 
+     } 
+    qlx_aid_ENG1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = qlx_aid_ENG1_pending  }  } 
+        available = { ENG = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_ENG1_pending days = 120 } ENG = { country_event = { id = qlx.201 }  }  } 
+     } 
+    qlx_aid_ENG2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = qlx_aid_ENG2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_ENG2_pending days = 120 } ENG = { country_event = { id = qlx.202 }  }  } 
+     } 
+    qlx_aid_ENG3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_country_flag = qlx_aid_ENG3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_ENG3_pending days = 120 } ENG = { country_event = { id = qlx.203 }  }  } 
+     } 
+    qlx_aid_ENG4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = ENG NOT = { has_war_with = ENG } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_ENG4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_ENG4_pending days = 120 } ENG = { country_event = { id = qlx.204 }  }  } 
+     } 
+    qlx_aid_USA0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = qlx_aid_USA0_pending  }  } 
+        available = { USA = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_USA0_pending days = 120 } USA = { country_event = { id = qlx.205 }  }  } 
+     } 
+    qlx_aid_USA1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = qlx_aid_USA1_pending  }  } 
+        available = { USA = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_USA1_pending days = 120 } USA = { country_event = { id = qlx.206 }  }  } 
+     } 
+    qlx_aid_USA2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = qlx_aid_USA2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_USA2_pending days = 120 } USA = { country_event = { id = qlx.207 }  }  } 
+     } 
+    qlx_aid_USA3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = USA NOT = { has_war_with = USA } NOT = { has_country_flag = qlx_aid_USA3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_USA3_pending days = 120 } USA = { country_event = { id = qlx.208 }  }  } 
+     } 
+    qlx_aid_USA4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } country_exists = USA NOT = { has_war_with = USA } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_USA4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_USA4_pending days = 120 } USA = { country_event = { id = qlx.209 }  }  } 
+     } 
+    qlx_aid_FRA0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = qlx_aid_FRA0_pending  }  } 
+        available = { FRA = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_FRA0_pending days = 120 } FRA = { country_event = { id = qlx.210 }  }  } 
+     } 
+    qlx_aid_FRA1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = qlx_aid_FRA1_pending  }  } 
+        available = { FRA = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_FRA1_pending days = 120 } FRA = { country_event = { id = qlx.211 }  }  } 
+     } 
+    qlx_aid_FRA2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = qlx_aid_FRA2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_FRA2_pending days = 120 } FRA = { country_event = { id = qlx.212 }  }  } 
+     } 
+    qlx_aid_FRA3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_country_flag = qlx_aid_FRA3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_FRA3_pending days = 120 } FRA = { country_event = { id = qlx.213 }  }  } 
+     } 
+    qlx_aid_FRA4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = FRA NOT = { has_war_with = FRA } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_FRA4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_FRA4_pending days = 120 } FRA = { country_event = { id = qlx.214 }  }  } 
+     } 
+    qlx_aid_GER0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = qlx_aid_GER0_pending  }  } 
+        available = { GER = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_GER0_pending days = 120 } GER = { country_event = { id = qlx.215 }  }  } 
+     } 
+    qlx_aid_GER1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = qlx_aid_GER1_pending  }  } 
+        available = { GER = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_GER1_pending days = 120 } GER = { country_event = { id = qlx.216 }  }  } 
+     } 
+    qlx_aid_GER2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = qlx_aid_GER2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_GER2_pending days = 120 } GER = { country_event = { id = qlx.217 }  }  } 
+     } 
+    qlx_aid_GER3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = qlx_aid_GER3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_GER3_pending days = 120 } GER = { country_event = { id = qlx.218 }  }  } 
+     } 
+    qlx_aid_GER4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = GER NOT = { has_war_with = GER } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_GER4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_GER4_pending days = 120 } GER = { country_event = { id = qlx.219 }  }  } 
+     } 
+    qlx_aid_JAP0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = qlx_aid_JAP0_pending  }  } 
+        available = { JAP = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_JAP0_pending days = 120 } JAP = { country_event = { id = qlx.220 }  }  } 
+     } 
+    qlx_aid_JAP1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = qlx_aid_JAP1_pending  }  } 
+        available = { JAP = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_JAP1_pending days = 120 } JAP = { country_event = { id = qlx.221 }  }  } 
+     } 
+    qlx_aid_JAP2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = qlx_aid_JAP2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_JAP2_pending days = 120 } JAP = { country_event = { id = qlx.222 }  }  } 
+     } 
+    qlx_aid_JAP3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_country_flag = qlx_aid_JAP3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_JAP3_pending days = 120 } JAP = { country_event = { id = qlx.223 }  }  } 
+     } 
+    qlx_aid_JAP4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = JAP NOT = { has_war_with = JAP } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_JAP4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_JAP4_pending days = 120 } JAP = { country_event = { id = qlx.224 }  }  } 
+     } 
+    qlx_aid_SOV0 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = qlx_aid_SOV0_pending  }  } 
+        available = { SOV = { has_equipment = { infantry_equipment > 1999 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_SOV0_pending days = 120 } SOV = { country_event = { id = qlx.225 }  }  } 
+     } 
+    qlx_aid_SOV1 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = qlx_aid_SOV1_pending  }  } 
+        available = { SOV = { has_equipment = { artillery_equipment > 99 }  }  } ai_will_do = { factor = 0 } days_re_enable = 180 complete_effect = { set_country_flag = { flag = qlx_aid_SOV1_pending days = 120 } SOV = { country_event = { id = qlx.226 }  }  } 
+     } 
+    qlx_aid_SOV2 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = qlx_aid_SOV2_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_SOV2_pending days = 120 } SOV = { country_event = { id = qlx.227 }  }  } 
+     } 
+    qlx_aid_SOV3 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_country_flag = qlx_aid_SOV3_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_SOV3_pending days = 120 } SOV = { country_event = { id = qlx.228 }  }  } 
+     } 
+    qlx_aid_SOV4 = { 
+        icon = generic_decision cost = 25
+        visible = { has_country_flag = q19_active has_country_flag = qlx_reform OR = { has_completed_focus = qlx_f32 has_completed_focus = qlx_f36  } has_completed_focus = q19_f178 country_exists = SOV NOT = { has_war_with = SOV } NOT = { has_idea = qlx_iaid } NOT = { has_country_flag = qlx_aid_SOV4_pending  }  } 
+        available = { always = yes } ai_will_do = { factor = 0 } days_re_enable = 365 complete_effect = { set_country_flag = { flag = qlx_aid_SOV4_pending days = 120 } SOV = { country_event = { id = qlx.229 }  }  } 
+     } 
+ } 

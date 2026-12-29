@@ -1,0 +1,2734 @@
+focus_tree = {
+    id = q19_tree
+    country = { factor = 0 modifier = { add = 1000 tag = CHI has_start_date < 1936.1.1 has_country_flag = q19_active  } }
+    default = no
+    focus = {
+        id = q19_f133
+        icon = GFX_goal_generic_political_pressure
+        x = 22
+        y = 0
+        cost = 2
+        mutually_exclusive = { focus = qlx_f01 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 10000
+        }
+        completion_reward = {
+            add_political_power = 75 add_stability = 0 if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                }
+                add_to_variable = { q19_crisis = 5 } q19_refresh = yes
+            }
+            set_country_flag = q19_absolute set_politics = { ruling_party = neutrality elections_allowed = no }
+        }
+    }
+    focus = {
+        id = q19_f134
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }  }
+        }
+        completion_reward = {
+            add_political_power = 75 add_stability = -0.05 if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                }
+                add_to_variable = { q19_crisis = 10 } q19_refresh = yes
+            }
+        }
+    }
+    focus = {
+        id = q19_f135
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f134 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }  }
+        }
+        completion_reward = {
+            add_political_power = 75 add_stability = -0.05 if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                }
+                add_to_variable = { q19_crisis = 5 } q19_refresh = yes
+            }
+            add_ideas = q19_i135
+        }
+    }
+    focus = {
+        id = q19_f136
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f135 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_political_power = 0 add_stability = -0.1 if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                }
+                add_to_variable = { q19_crisis = 15 } q19_refresh = yes
+            }
+            add_ideas = q19_i136
+        }
+    }
+    focus = {
+        id = q19_f137
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f136 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }  }
+        }
+        completion_reward = {
+            add_political_power = 100 add_stability = 0 if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                }
+                add_to_variable = { q19_crisis = 10 } q19_refresh = yes
+            }
+        }
+    }
+    focus = {
+        id = q19_f138
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 5
+        cost = 5
+        prerequisite = { focus = q19_f137 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_won
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_crown
+        }
+    }
+    focus = {
+        id = q19_f140
+        icon = GFX_goal_generic_political_pressure
+        x = 7
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes  }
+        }
+        completion_reward = {
+            add_to_variable = { q19_power = -10 } add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1000 producer = CHI } q19_refresh = yes
+        }
+    }
+    focus = {
+        id = q19_f141
+        icon = GFX_goal_generic_political_pressure
+        x = 7
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f140 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes  }
+        }
+        completion_reward = {
+            add_to_variable = { q19_power = -15 } add_to_variable = { q19_pressure = 15 } capital_scope = { create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+                create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            } q19_refresh = yes
+        }
+    }
+    focus = {
+        id = q19_f142
+        icon = GFX_goal_generic_political_pressure
+        x = 7
+        y = 3
+        cost = 2
+        prerequisite = { focus = q19_f141 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes  }
+        }
+        completion_reward = {
+            add_to_variable = { q19_pressure = 20 } add_war_support = 0.1 add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 500 producer = CHI } q19_refresh = yes
+        }
+    }
+    focus = {
+        id = q19_f143
+        icon = GFX_goal_generic_political_pressure
+        x = 7
+        y = 4
+        cost = 2
+        prerequisite = { focus = q19_f142 }
+        available = {
+            has_country_flag = q19_active 1036 = { is_owned_and_controlled_by = CHI } has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes  }
+        }
+        completion_reward = {
+            set_variable = { q19_pressure = 100 } q19_refresh = yes
+        }
+    }
+    focus = {
+        id = q19_f144
+        icon = GFX_goal_generic_political_pressure
+        x = 13
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            capital_scope = { create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+                create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            } add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1000 producer = CHI }
+        }
+    }
+    focus = {
+        id = q19_f145
+        icon = GFX_goal_generic_political_pressure
+        x = 7
+        y = 5
+        cost = 5
+        available = { NOT = { has_country_flag = qlx_reform } 
+            has_country_flag = q19_active has_country_flag = q19_won
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_political_power = 100
+        }
+    }
+    focus = {
+        id = q19_f147
+        icon = GFX_goal_generic_political_pressure
+        x = 11
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 }
+        available = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_rebels  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }
+                }
+                add_to_variable = { q19_threat = -10 } q19_refresh = yes
+            }
+            add_political_power = 50
+        }
+    }
+    focus = {
+        id = q19_f148
+        icon = GFX_goal_generic_political_pressure
+        x = 11
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f147 }
+        available = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_rebels  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }
+                }
+                add_to_variable = { q19_threat = -15 } q19_refresh = yes
+            }
+            add_stability = 0.05
+        }
+    }
+    focus = {
+        id = q19_f149
+        icon = GFX_goal_generic_political_pressure
+        x = 11
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f148 }
+        available = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_rebels  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = {
+                limit = {
+                    has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }
+                }
+                add_to_variable = { q19_threat = -25 } q19_refresh = yes
+            }
+            army_experience = 25 add_political_power = 75
+        }
+    }
+    focus = {
+        id = q19_f150
+        icon = GFX_goal_generic_political_pressure
+        x = 11
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f149 }
+        available = {
+            has_country_flag = q19_active NOT = { country_exists = QBY  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = {
+                limit = {
+                    NOT = { has_country_flag = q19_safe  }
+                }
+                q19_safe = yes recruit_character = q19_marshal
+            }
+            add_stability = 0.1
+        }
+    }
+    focus = {
+        id = q19_f151
+        icon = GFX_goal_generic_political_pressure
+        x = 11
+        y = 5
+        cost = 5
+        prerequisite = { focus = q19_f150 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i151
+        }
+    }
+    focus = {
+        id = q19_f157
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 17
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 focus = qlx_f01 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_political_power = 50 random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = q19_f158
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f157 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+            add_to_variable = { q19_industry0 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f159
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f158 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+            add_to_variable = { q19_industry1 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f160
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f159 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+            }
+            add_to_variable = { q19_industry2 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f161
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 5
+        cost = 5
+        prerequisite = { focus = q19_f160 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = {
+                limit = {
+                    613 = { is_owned_and_controlled_by = ROOT }
+                }
+                613 = {
+                    add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+                }
+            }
+            else = {
+                random_owned_state = {
+                    limit = {
+                        is_controlled_by = ROOT
+                    }
+                    add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+                }
+            }
+            add_tech_bonus = { name = q19_f161 bonus = 0.5 uses = 1 category = infantry_weapons }
+        }
+    }
+    focus = {
+        id = q19_f162
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 6
+        cost = 10
+        prerequisite = { focus = q19_f161 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+            }
+            add_to_variable = { q19_industry0 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f163
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f162 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = { limit = { is_controlled_by = ROOT } add_resource = { type = steel amount = 16 } add_resource = { type = tungsten amount = 8 } }
+        }
+    }
+    focus = {
+        id = q19_f164
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 16
+        y = 8
+        cost = 10
+        prerequisite = { focus = q19_f163 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_industry2 = 0.1 } add_to_variable = { q19_industry3 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f165
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 17
+        y = 9
+        cost = 10
+        prerequisite = { focus = q19_f164 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_industry0 = 0.1 } add_to_variable = { q19_industry1 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f166
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 17
+        y = 10
+        cost = 10
+        prerequisite = { focus = q19_f165 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = { if = { limit = { has_country_flag = qlx_reform  } subtract_from_variable = { q19_industry0 = 0.02 } subtract_from_variable = { q19_industry1 = 0.02 } } 
+            add_to_variable = { q19_industry0 = 0.05 } add_to_variable = { q19_industry1 = 0.15 } add_to_variable = { q19_industry3 = 0.05 } remove_dynamic_modifier = { modifier = q19_industry } add_dynamic_modifier = { modifier = q19_new_industry }
+        }
+    }
+    focus = {
+        id = q19_f167
+        icon = GFX_goal_generic_construct_infrastructure
+        x = 14
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f157 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_rail1 = 0.15 }
+        }
+    }
+    focus = {
+        id = q19_f168
+        icon = GFX_goal_generic_construct_infrastructure
+        x = 14
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f167 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_rail0 = -0.1 } add_to_variable = { q19_rail1 = 0.15 }
+        }
+    }
+    focus = {
+        id = q19_f169
+        icon = GFX_goal_generic_construct_infrastructure
+        x = 14
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f168 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_rail2 = 0.25 } if = {
+                limit = {
+                    614 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                }
+                614 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+            }
+            if = {
+                limit = {
+                    607 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                }
+                607 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+            }
+            if = {
+                limit = {
+                    620 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                }
+                620 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+            }
+            if = {
+                limit = {
+                    602 = { is_owned_and_controlled_by = CHI infrastructure < 5 }
+                }
+                602 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+            }
+        }
+    }
+    focus = {
+        id = q19_f170
+        icon = GFX_goal_generic_construct_infrastructure
+        x = 14
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f169 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_variable = { q19_rail0 = -0.05 } set_variable = { q19_rail1 = 0.15 } set_variable = { q19_rail2 = 0.1 } set_variable = { q19_rail3 = 0.15 } remove_dynamic_modifier = { modifier = q19_rail } add_dynamic_modifier = { modifier = q19_new_rail }
+        }
+    }
+    focus = {
+        id = q19_f171
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f157 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_industry4 = 0.05 }
+        }
+    }
+    focus = {
+        id = q19_f172
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f171 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_research_slot = 1
+        }
+    }
+    focus = {
+        id = q19_f173
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f172 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f173 bonus = 0.5 uses = 2 category = industry }
+        }
+    }
+    focus = {
+        id = q19_f174
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f173 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_research_slot = 1 add_to_variable = { q19_industry4 = 0.05 }
+        }
+    }
+    focus = {
+        id = q19_f175
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 6
+        cost = 5
+        prerequisite = { focus = q19_f174 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_industry3 = 0.05 }
+        }
+    }
+    focus = {
+        id = q19_f176
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 7
+        cost = 10
+        prerequisite = { focus = q19_f175 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_research_slot = 1
+        }
+    }
+    focus = {
+        id = q19_f177
+        icon = GFX_goal_generic_scientific_exchange
+        x = 18
+        y = 8
+        cost = 10
+        prerequisite = { focus = q19_f176 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = { if = { limit = { has_country_flag = qlx_reform  } subtract_from_variable = { q19_industry4 = 0.01 } } 
+            add_to_variable = { q19_industry4 = 0.1 }
+        }
+    }
+    focus = {
+        id = q19_f178
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 20
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f157 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_invest
+        }
+    }
+    focus = {
+        id = q19_f179
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 20
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f178 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_industry0 = 0.05 } add_to_variable = { q19_industry2 = 0.05 }
+        }
+    }
+    focus = {
+        id = q19_f180
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 focus = qlx_f01 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            army_experience = 25
+        }
+    }
+    focus = {
+        id = q19_f181
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f180 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_army0 = 0.05 } add_to_variable = { q19_army3 = -0.1 }
+        }
+    }
+    focus = {
+        id = q19_f182
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f181 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_army0 = 0.1 } add_to_variable = { q19_army2 = 0.05 } add_to_variable = { q19_army5 = 0.05 }
+        }
+    }
+    focus = {
+        id = q19_f183
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f182 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_to_variable = { q19_army3 = -0.15 } add_to_variable = { q19_army4 = -0.1 }
+        }
+    }
+    focus = {
+        id = q19_f184
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 5
+        cost = 5
+        prerequisite = { focus = q19_f183 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f184 bonus = 0.5 uses = 2 category = infantry_weapons }
+        }
+    }
+    focus = {
+        id = q19_f185
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 6
+        cost = 10
+        prerequisite = { focus = q19_f184 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i185
+        }
+    }
+    focus = {
+        id = q19_f186
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f185 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i186
+        }
+    }
+    focus = {
+        id = q19_f187
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 8
+        cost = 10
+        prerequisite = { focus = q19_f186 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            remove_dynamic_modifier = { modifier = q19_army } add_dynamic_modifier = { modifier = q19_new_army } set_variable = { q19_army0 = 0 } set_variable = { q19_army1 = 0 } set_variable = { q19_army2 = 0 } set_variable = { q19_army3 = 0 } set_variable = { q19_army4 = 0 }
+        }
+    }
+    focus = {
+        id = q19_f188
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 22
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f180 }
+        mutually_exclusive = { focus = q19_f193 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i188
+        }
+    }
+    focus = {
+        id = q19_f189
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 22
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f188 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i189
+        }
+    }
+    focus = {
+        id = q19_f190
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 22
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f189 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i190
+        }
+    }
+    focus = {
+        id = q19_f191
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 22
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f190 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i191
+        }
+    }
+    focus = {
+        id = q19_f192
+        icon = GFX_goal_generic_allies_build_infantry
+        x = 22
+        y = 6
+        cost = 10
+        prerequisite = { focus = q19_f191 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i192
+        }
+    }
+    focus = {
+        id = q19_f193
+        icon = GFX_goal_generic_army_doctrines
+        x = 24
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f180 }
+        mutually_exclusive = { focus = q19_f188 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i193
+        }
+    }
+    focus = {
+        id = q19_f194
+        icon = GFX_goal_generic_army_doctrines
+        x = 24
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f193 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i194
+        }
+    }
+    focus = {
+        id = q19_f195
+        icon = GFX_goal_generic_army_doctrines
+        x = 24
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f194 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i195
+        }
+    }
+    focus = {
+        id = q19_f196
+        icon = GFX_goal_generic_army_doctrines
+        x = 24
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f195 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i196
+        }
+    }
+    focus = {
+        id = q19_f197
+        icon = GFX_goal_generic_army_doctrines
+        x = 24
+        y = 6
+        cost = 10
+        prerequisite = { focus = q19_f196 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = { limit = { has_country_flag = qlx_reform  } add_ideas = qlx_iquality  } else = { add_ideas = q19_i197 } 
+        }
+    }
+    focus = {
+        id = q19_f198
+        icon = GFX_goal_generic_army_doctrines
+        x = 28
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f181 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            if = { limit = { has_country_flag = qlx_reform  } add_ideas = qlx_ihome  } else = { add_ideas = q19_i198 } 
+        }
+    }
+    focus = {
+        id = q19_f200
+        icon = GFX_goal_generic_army_doctrines
+        x = 28
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f180 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i200
+        }
+    }
+    focus = {
+        id = q19_f201
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 9
+        cost = 10
+        prerequisite = { focus = q19_f187 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f201 bonus = 0.5 uses = 1 category = armor ahead_reduction = 1 }
+        }
+    }
+    focus = {
+        id = q19_f202
+        icon = GFX_goal_generic_army_doctrines
+        x = 26
+        y = 10
+        cost = 10
+        prerequisite = { focus = q19_f201 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f202 bonus = 0.5 uses = 1 category = armor } add_tech_bonus = { name = q19_f202 bonus = 0.5 uses = 1 category = motorized_equipment }
+        }
+    }
+    focus = {
+        id = q19_f203
+        icon = GFX_goal_generic_political_pressure
+        x = 30
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f180 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_adviser
+        }
+    }
+    focus = {
+        id = q19_f204
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 33
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 focus = qlx_f01 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT is_coastal = yes
+                }
+                add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes }
+            }
+            navy_experience = 25
+        }
+    }
+    focus = {
+        id = q19_f205
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 33
+        y = 2
+        cost = 10
+        prerequisite = { focus = q19_f204 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT is_coastal = yes
+                }
+                add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = q19_f206
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 32
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f205 }
+        mutually_exclusive = { focus = q19_f209 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f206 bonus = 0.5 uses = 1 category = dd_tech }
+        }
+    }
+    focus = {
+        id = q19_f207
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 32
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f206 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i207
+        }
+    }
+    focus = {
+        id = q19_f208
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 32
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f207 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i208
+        }
+    }
+    focus = {
+        id = q19_f209
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 34
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f205 }
+        mutually_exclusive = { focus = q19_f206 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f209 bonus = 0.5 uses = 1 category = ca_tech }
+        }
+    }
+    focus = {
+        id = q19_f210
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 34
+        y = 4
+        cost = 10
+        prerequisite = { focus = q19_f209 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_tech_bonus = { name = q19_f210 bonus = 0.5 uses = 1 category = bb_tech } random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT is_coastal = yes
+                }
+                add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = q19_f211
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 34
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f210 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i211
+        }
+    }
+    focus = {
+        id = q19_f213
+        icon = GFX_goal_generic_air_doctrine
+        x = 36
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 focus = qlx_f01 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            air_experience = 20 add_tech_bonus = { name = q19_f213 bonus = 0.5 uses = 1 category = air_equipment }
+        }
+    }
+    focus = {
+        id = q19_f214
+        icon = GFX_goal_generic_air_doctrine
+        x = 36
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f213 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i214
+        }
+    }
+    focus = {
+        id = q19_f215
+        icon = GFX_goal_generic_air_doctrine
+        x = 36
+        y = 3
+        cost = 10
+        prerequisite = { focus = q19_f214 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            random_owned_state = {
+                limit = {
+                    is_controlled_by = ROOT
+                }
+                add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+            }
+            add_tech_bonus = { name = q19_f215 bonus = 0.5 uses = 2 category = air_equipment }
+        }
+    }
+    focus = {
+        id = q19_f216
+        icon = GFX_goal_generic_air_doctrine
+        x = 36
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f215 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i216
+        }
+    }
+    focus = {
+        id = q19_f217
+        icon = GFX_goal_generic_air_doctrine
+        x = 36
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f216 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i217
+        }
+    }
+    focus = {
+        id = q19_f218
+        icon = GFX_goal_generic_political_pressure
+        x = 3
+        y = 1
+        cost = 5
+        prerequisite = { focus = q19_f133 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_political_power = 75
+        }
+    }
+    focus = {
+        id = q19_f219
+        icon = GFX_goal_generic_political_pressure
+        x = 1
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f218 }
+        mutually_exclusive = { focus = q19_f220 }
+        available = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_central  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_peace set_rule = { can_create_factions = no }
+        }
+    }
+    focus = {
+        id = q19_f220
+        icon = GFX_goal_generic_political_pressure
+        x = 3
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f218 }
+        mutually_exclusive = { focus = q19_f219 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1 modifier = { factor = 0 is_historical_focus_on = yes }
+        }
+        completion_reward = {
+            set_country_flag = q19_hard
+        }
+    }
+    focus = {
+        id = q19_f221
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f219 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_peace_debt
+        }
+    }
+    focus = {
+        id = q19_f222
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f221 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_peace_lease
+        }
+    }
+    focus = {
+        id = q19_f223
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 5
+        cost = 10
+        prerequisite = { focus = q19_f222 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i223
+        }
+    }
+    focus = {
+        id = q19_f224
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 6
+        cost = 5
+        prerequisite = { focus = q19_f223 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_entente if = {
+                limit = {
+                    GER = { has_war_with = FRA } NOT = { has_country_flag = q19_invites  }
+                }
+                set_country_flag = q19_willing
+            }
+        }
+    }
+    focus = {
+        id = q19_f225
+        icon = GFX_goal_generic_political_pressure
+        x = 4
+        y = 4
+        cost = 5
+        prerequisite = { focus = q19_f220 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i225
+        }
+    }
+    focus = {
+        id = q19_f226
+        icon = GFX_goal_generic_political_pressure
+        x = 6
+        y = 6
+        cost = 5
+        prerequisite = { focus = q19_f225 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_hard_debt
+        }
+    }
+    focus = {
+        id = q19_f227
+        icon = GFX_goal_generic_political_pressure
+        x = 6
+        y = 8
+        cost = 10
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_hard_lease
+        }
+    }
+    focus = {
+        id = q19_f228
+        icon = GFX_goal_generic_political_pressure
+        x = 6
+        y = 10
+        cost = 10
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i228 add_political_power = 100
+        }
+    }
+    focus = {
+        id = q19_f229
+        icon = GFX_goal_generic_political_pressure
+        x = 5
+        y = 12
+        cost = 10
+        prerequisite = { focus = q19_f228 }
+        available = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_war  }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_rule = { can_create_factions = yes }
+        }
+    }
+    focus = {
+        id = q19_f230
+        icon = GFX_goal_generic_political_pressure
+        x = 5
+        y = 2
+        cost = 5
+        prerequisite = { focus = q19_f218 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_paid
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_rebirth
+        }
+    }
+    focus = {
+        id = q19_f231
+        icon = GFX_goal_generic_political_pressure
+        x = 8
+        y = 10
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            283 = { add_core_of = CHI }
+            287 = { add_core_of = CHI }
+            322 = { add_core_of = CHI }
+            325 = { add_core_of = CHI }
+            326 = { add_core_of = CHI }
+            328 = { add_core_of = CHI }
+            329 = { add_core_of = CHI }
+            330 = { add_core_of = CHI }
+            434 = { add_core_of = CHI }
+            524 = { add_core_of = CHI }
+            591 = { add_core_of = CHI }
+            592 = { add_core_of = CHI }
+            593 = { add_core_of = CHI }
+            594 = { add_core_of = CHI }
+            595 = { add_core_of = CHI }
+            596 = { add_core_of = CHI }
+            597 = { add_core_of = CHI }
+            598 = { add_core_of = CHI }
+            599 = { add_core_of = CHI }
+            600 = { add_core_of = CHI }
+            601 = { add_core_of = CHI }
+            602 = { add_core_of = CHI }
+            603 = { add_core_of = CHI }
+            604 = { add_core_of = CHI }
+            605 = { add_core_of = CHI }
+            606 = { add_core_of = CHI }
+            607 = { add_core_of = CHI }
+            608 = { add_core_of = CHI }
+            609 = { add_core_of = CHI }
+            610 = { add_core_of = CHI }
+            611 = { add_core_of = CHI }
+            612 = { add_core_of = CHI }
+            613 = { add_core_of = CHI }
+            614 = { add_core_of = CHI }
+            615 = { add_core_of = CHI }
+            616 = { add_core_of = CHI }
+            617 = { add_core_of = CHI }
+            618 = { add_core_of = CHI }
+            619 = { add_core_of = CHI }
+            620 = { add_core_of = CHI }
+            621 = { add_core_of = CHI }
+            622 = { add_core_of = CHI }
+            714 = { add_core_of = CHI }
+            715 = { add_core_of = CHI }
+            716 = { add_core_of = CHI }
+            717 = { add_core_of = CHI }
+            728 = { add_core_of = CHI }
+            729 = { add_core_of = CHI }
+            743 = { add_core_of = CHI }
+            744 = { add_core_of = CHI }
+            745 = { add_core_of = CHI }
+            746 = { add_core_of = CHI }
+            747 = { add_core_of = CHI }
+            748 = { add_core_of = CHI }
+            749 = { add_core_of = CHI }
+            750 = { add_core_of = CHI }
+            751 = { add_core_of = CHI }
+            752 = { add_core_of = CHI }
+            753 = { add_core_of = CHI }
+            754 = { add_core_of = CHI }
+            755 = { add_core_of = CHI }
+            756 = { add_core_of = CHI }
+            757 = { add_core_of = CHI }
+            758 = { add_core_of = CHI }
+            759 = { add_core_of = CHI }
+            760 = { add_core_of = CHI }
+            761 = { add_core_of = CHI }
+            817 = { add_core_of = CHI }
+            818 = { add_core_of = CHI }
+            819 = { add_core_of = CHI }
+            820 = { add_core_of = CHI }
+            1032 = { add_core_of = CHI }
+            1033 = { add_core_of = CHI }
+            1034 = { add_core_of = CHI }
+            1035 = { add_core_of = CHI }
+            1036 = { add_core_of = CHI }
+            1037 = { add_core_of = CHI }
+            1038 = { add_core_of = CHI }
+            1039 = { add_core_of = CHI }
+            1040 = { add_core_of = CHI }
+            1041 = { add_core_of = CHI }
+            1042 = { add_core_of = CHI }
+            1043 = { add_core_of = CHI }
+            1044 = { add_core_of = CHI }
+            1045 = { add_core_of = CHI }
+            1046 = { add_core_of = CHI }
+            1092 = { add_core_of = CHI }
+            1093 = { add_core_of = CHI }
+            1094 = { add_core_of = CHI }
+            1095 = { add_core_of = CHI }
+            1096 = { add_core_of = CHI }
+            1097 = { add_core_of = CHI }
+            1098 = { add_core_of = CHI }
+        }
+    }
+    focus = {
+        id = q19_f232
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 11
+        cost = 5
+        prerequisite = { focus = q19_f231 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { state = 525 state = 527 state = 1028 state = 1029 state = 1030 state = 1031 } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f233
+        icon = GFX_goal_generic_political_pressure
+        x = 8
+        y = 12
+        cost = 5
+        prerequisite = { focus = q19_f232 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { is_core_of = VIN is_core_of = LAO is_core_of = CAM } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f234
+        icon = GFX_goal_generic_political_pressure
+        x = 8
+        y = 14
+        cost = 10
+        prerequisite = { focus = q19_f233 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { is_core_of = INS is_core_of = SIA is_core_of = MAL state = 333 state = 1060 } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f235
+        icon = GFX_goal_generic_political_pressure
+        x = 12
+        y = 12
+        cost = 10
+        prerequisite = { focus = q19_f231 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { is_core_of = KAZ is_core_of = UZB is_core_of = TAJ is_core_of = KYR is_core_of = TMS } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f236
+        icon = GFX_goal_generic_political_pressure
+        x = 10
+        y = 14
+        cost = 10
+        prerequisite = { focus = q19_f232 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { is_core_of = JAP state = 524 } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f237
+        icon = GFX_goal_generic_political_pressure
+        x = 12
+        y = 14
+        cost = 10
+        prerequisite = { focus = q19_f235 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            every_other_country = {
+                limit = {
+                    any_owned_state = { OR = { is_core_of = PER is_core_of = IRQ state = 291 state = 454 state = 554 } }
+                }
+                CHI = { create_wargoal = { type = annex_everything target = PREV }  }
+            }
+        }
+    }
+    focus = {
+        id = q19_f238
+        icon = GFX_goal_generic_political_pressure
+        x = 10
+        y = 15
+        cost = 10
+        prerequisite = { focus = q19_f234 }
+        prerequisite = { focus = q19_f236 }
+        prerequisite = { focus = q19_f237 }
+        available = {
+            has_country_flag = q19_active
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            set_country_flag = q19_asia
+        }
+    }
+    focus = {
+        id = q19_f239
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 3
+        cost = 5
+        prerequisite = { focus = q19_f219 }
+        available = {
+            has_country_flag = q19_active has_war_with = GER GER = { has_war_with = FRA } controls_state = 743 GER = { owns_state = 743 }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            transfer_state = 743
+        }
+    }
+    focus = {
+        id = q19_f240
+        icon = GFX_goal_generic_political_pressure
+        x = 5
+        y = 14
+        cost = 10
+        prerequisite = { focus = q19_f229 }
+        available = {
+            has_country_flag = q19_active is_faction_leader = yes has_country_flag = q19_founded
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            add_ideas = q19_i240  set_faction_name = q19_pact
+        }
+    }
+    focus = {
+        id = q19_f300
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 8
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_ENG NOT = { has_country_flag = q19_paid_ENG  } country_exists = ENG NOT = { has_war_with = ENG }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = ENG }
+        }
+    }
+    focus = {
+        id = q19_f301
+        icon = GFX_goal_generic_political_pressure
+        x = 3
+        y = 8
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_FRA NOT = { has_country_flag = q19_paid_FRA  } country_exists = FRA NOT = { has_war_with = FRA }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = FRA }
+        }
+    }
+    focus = {
+        id = q19_f302
+        icon = GFX_goal_generic_political_pressure
+        x = 4
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_GER NOT = { has_country_flag = q19_paid_GER  } country_exists = GER NOT = { has_war_with = GER }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = GER }
+        }
+    }
+    focus = {
+        id = q19_f303
+        icon = GFX_goal_generic_political_pressure
+        x = 8
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_JAP NOT = { has_country_flag = q19_paid_JAP  } country_exists = JAP NOT = { has_war_with = JAP }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = JAP }
+        }
+    }
+    focus = {
+        id = q19_f304
+        icon = GFX_goal_generic_political_pressure
+        x = 9
+        y = 8
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_SOV NOT = { has_country_flag = q19_paid_SOV  } country_exists = SOV NOT = { has_war_with = SOV }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = SOV }
+        }
+    }
+    focus = {
+        id = q19_f305
+        icon = GFX_goal_generic_political_pressure
+        x = 12
+        y = 8
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_USA NOT = { has_country_flag = q19_paid_USA  } country_exists = USA NOT = { has_war_with = USA }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = USA }
+        }
+    }
+    focus = {
+        id = q19_f306
+        icon = GFX_goal_generic_political_pressure
+        x = 2
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_ITA NOT = { has_country_flag = q19_paid_ITA  } country_exists = ITA NOT = { has_war_with = ITA }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = ITA }
+        }
+    }
+    focus = {
+        id = q19_f307
+        icon = GFX_goal_generic_political_pressure
+        x = 10
+        y = 7
+        cost = 5
+        prerequisite = { focus = q19_f226 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_debt_AUS NOT = { has_country_flag = q19_paid_AUS  } country_exists = AUS NOT = { has_war_with = AUS }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = AUS }
+        }
+    }
+    focus = {
+        id = q19_f308
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 10
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_326 326 = { is_owned_and_controlled_by = ENG } country_exists = ENG NOT = { has_war_with = ENG }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = ENG }
+        }
+    }
+    focus = {
+        id = q19_f309
+        icon = GFX_goal_generic_political_pressure
+        x = 1
+        y = 9
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_1098 1098 = { is_owned_and_controlled_by = ENG } country_exists = ENG NOT = { has_war_with = ENG }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = ENG }
+        }
+    }
+    focus = {
+        id = q19_f310
+        icon = GFX_goal_generic_political_pressure
+        x = 4
+        y = 9
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_729 729 = { is_owned_and_controlled_by = POR } country_exists = POR NOT = { has_war_with = POR }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = POR }
+        }
+    }
+    focus = {
+        id = q19_f311
+        icon = GFX_goal_generic_political_pressure
+        x = 10
+        y = 9
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_728 728 = { is_owned_and_controlled_by = FRA } country_exists = FRA NOT = { has_war_with = FRA }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = FRA }
+        }
+    }
+    focus = {
+        id = q19_f312
+        icon = GFX_goal_generic_political_pressure
+        x = 12
+        y = 10
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_743 743 = { is_owned_and_controlled_by = GER } country_exists = GER NOT = { has_war_with = GER }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = GER }
+        }
+    }
+    focus = {
+        id = q19_f313
+        icon = GFX_goal_generic_political_pressure
+        x = 14
+        y = 9
+        cost = 5
+        prerequisite = { focus = q19_f227 }
+        available = {
+            has_country_flag = q19_active has_country_flag = q19_refused_lease_745 745 = { is_owned_and_controlled_by = JAP } country_exists = JAP NOT = { has_war_with = JAP }
+        }
+        ai_will_do = {
+            factor = 1
+        }
+        completion_reward = {
+            create_wargoal = { type = annex_everything target = JAP }
+        }
+    }
+    focus = {
+        id = qlx_f01
+        icon = GFX_goal_generic_political_pressure
+        x = 24
+        y = 0
+        cost = 5
+        mutually_exclusive = { focus = q19_f133 } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 10000 modifier = { factor = 0 is_historical_focus_on = yes } }
+        completion_reward = { custom_effect_tooltip = qlx_tip1 add_political_power = 50 if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 10 } q19_refresh = yes } set_country_flag = qlx_reform clr_country_flag = q19_police set_rule = { can_create_factions = no } set_party_name = { ideology = neutrality name = qlx_party long_name = qlx_party } country_event = { id = qlx.1 }  }
+    }
+    focus = {
+        id = qlx_f02
+        icon = GFX_goal_generic_political_pressure
+        x = 40
+        y = 1
+        cost = 5
+        prerequisite = { focus = qlx_f01  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 10 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f03
+        icon = GFX_goal_generic_political_pressure
+        x = 39
+        y = 2
+        cost = 5
+        prerequisite = { focus = qlx_f02  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { add_political_power = 50 if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 10 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f04
+        icon = GFX_goal_generic_political_pressure
+        x = 39
+        y = 3
+        cost = 5
+        prerequisite = { focus = qlx_f03  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { add_stability = 0.03 if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 5 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f05
+        icon = GFX_goal_generic_political_pressure
+        x = 39
+        y = 4
+        cost = 10
+        prerequisite = { focus = qlx_f04  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { add_political_power = 75 if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 10 } q19_refresh = yes } country_event = { id = qlx.5 }  }
+    }
+    focus = {
+        id = qlx_f06
+        icon = GFX_goal_generic_political_pressure
+        x = 41
+        y = 2
+        cost = 5
+        prerequisite = { focus = qlx_f02  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { if = { limit = { NOT = { has_country_flag = q19_won  } NOT = { has_country_flag = q19_war  }  } subtract_from_variable = { q19_crisis = 10 } q19_refresh = yes } custom_effect_tooltip = qlx_unlock  }
+    }
+    focus = {
+        id = qlx_f07
+        icon = GFX_goal_generic_political_pressure
+        x = 41
+        y = 3
+        cost = 10
+        prerequisite = { focus = qlx_f06  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { custom_effect_tooltip = qlx_tip7 country_event = { id = qlx.7 } add_ideas = qlx_i7  }
+    }
+    focus = {
+        id = qlx_f08
+        icon = GFX_goal_generic_political_pressure
+        x = 40
+        y = 5
+        cost = 10
+        prerequisite = { focus = qlx_f05  } prerequisite = { focus = qlx_f07  } 
+        available = { has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { country_exists = QRP } OR = { has_country_flag = qlx_xu_pm has_country_flag = qlx_zhang_pm  }  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { custom_effect_tooltip = qlx_tip8 if = { limit = { NOT = { has_country_flag = q19_won  }  } set_variable = { q19_crisis = 0 } q19_victory = yes } if = { limit = { has_country_flag = qlx_zhang_pm  } promote_character = qlx_zhang } else = { promote_character = qlx_xu } country_event = { id = qlx.8 }  }
+    }
+    focus = {
+        id = qlx_f09
+        icon = GFX_goal_generic_army_doctrines
+        x = 47
+        y = 4
+        cost = 5
+        prerequisite = { focus = qlx_f07  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { custom_effect_tooltip = qlx_tip9 if = { limit = { NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }  } subtract_from_variable = { q19_threat = 10 } q19_refresh = yes } country_event = { id = qlx.9 }  }
+    }
+    focus = {
+        id = qlx_f10
+        icon = GFX_goal_generic_army_doctrines
+        x = 47
+        y = 5
+        cost = 10
+        prerequisite = { focus = qlx_f09  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { add_political_power = 40 if = { limit = { NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }  } subtract_from_variable = { q19_threat = 20 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f11
+        icon = GFX_goal_generic_army_doctrines
+        x = 47
+        y = 6
+        cost = 10
+        prerequisite = { focus = qlx_f10  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { if = { limit = { NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }  } subtract_from_variable = { q19_threat = 15 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f12
+        icon = GFX_goal_generic_army_doctrines
+        x = 47
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f11  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { army_experience = 25 if = { limit = { NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }  } subtract_from_variable = { q19_threat = 15 } q19_refresh = yes }  }
+    }
+    focus = {
+        id = qlx_f13
+        icon = GFX_goal_generic_army_doctrines
+        x = 47
+        y = 9
+        cost = 10
+        prerequisite = { focus = qlx_f12  } 
+        available = { has_country_flag = q19_active NOT = { has_country_flag = q19_rebels  } NOT = { has_country_flag = q19_vassal  } NOT = { has_war_with = QBY }  }
+        ai_will_do = { factor = 8 }
+        completion_reward = { custom_effect_tooltip = qlx_tip13 if = { limit = { NOT = { has_country_flag = q19_safe  }  } set_variable = { q19_threat = 0 } q19_safe = yes } add_ideas = q19_i151 country_event = { id = qlx.13 }  }
+    }
+    focus = {
+        id = qlx_f14
+        icon = GFX_goal_generic_political_pressure
+        x = 43
+        y = 6
+        cost = 10
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_stability = 0.05 add_ideas = qlx_i14  }
+    }
+    focus = {
+        id = qlx_f15
+        icon = GFX_goal_generic_political_pressure
+        x = 45
+        y = 6
+        cost = 10
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_stability = 0.05  }
+    }
+    focus = {
+        id = qlx_f16
+        icon = GFX_goal_generic_political_pressure
+        x = 43
+        y = 8
+        cost = 10
+        prerequisite = { focus = qlx_f14  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 50 add_ideas = qlx_i16  }
+    }
+    focus = {
+        id = qlx_f17
+        icon = GFX_goal_generic_political_pressure
+        x = 43
+        y = 9
+        cost = 10
+        prerequisite = { focus = qlx_f16  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_ideas = qlx_i17  }
+    }
+    focus = {
+        id = qlx_f18
+        icon = GFX_goal_generic_political_pressure
+        x = 45
+        y = 9
+        cost = 10
+        prerequisite = { focus = qlx_f15  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 75 add_stability = 0.06  }
+    }
+    focus = {
+        id = qlx_f19
+        icon = GFX_goal_generic_political_pressure
+        x = 45
+        y = 11
+        cost = 10
+        prerequisite = { focus = qlx_f13  } prerequisite = { focus = qlx_f17  } prerequisite = { focus = qlx_f18  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { if = { limit = { has_dynamic_modifier = { modifier = q19_dynasty } } remove_dynamic_modifier = { modifier = q19_dynasty } } add_ideas = qlx_i19  }
+    }
+    focus = {
+        id = qlx_f20
+        icon = GFX_goal_generic_political_pressure
+        x = 37
+        y = 6
+        cost = 5
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip20 add_political_power = 25  }
+    }
+    focus = {
+        id = qlx_f21
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 39
+        y = 6
+        cost = 10
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 50 random_owned_state = { limit = { is_controlled_by = ROOT  } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes }  }  }
+    }
+    focus = {
+        id = qlx_f22
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 37
+        y = 8
+        cost = 5
+        prerequisite = { focus = qlx_f21  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_stability = 0.02 add_ideas = qlx_i22  }
+    }
+    focus = {
+        id = qlx_f23
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 37
+        y = 9
+        cost = 10
+        prerequisite = { focus = qlx_f22  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { random_owned_state = { limit = { is_controlled_by = ROOT  } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes }  } add_ideas = qlx_i23  }
+    }
+    focus = {
+        id = qlx_f24
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 39
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f21  } 
+        available = { has_country_flag = q19_active 608 = { is_owned_and_controlled_by = CHI } 1092 = { is_owned_and_controlled_by = CHI }  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip24 build_railway = { level = 3 path = { 9843 11761 10068 } } add_ideas = qlx_i24  }
+    }
+    focus = {
+        id = qlx_f25
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 39
+        y = 8
+        cost = 10
+        prerequisite = { focus = qlx_f24  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 50 add_ideas = qlx_i25  }
+    }
+    focus = {
+        id = qlx_f26
+        icon = GFX_goal_generic_construct_civ_factory
+        x = 39
+        y = 9
+        cost = 10
+        prerequisite = { focus = qlx_f25  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_stability = 0.03 add_ideas = qlx_i26  }
+    }
+    focus = {
+        id = qlx_f27
+        icon = GFX_goal_generic_scientific_exchange
+        x = 41
+        y = 8
+        cost = 10
+        prerequisite = { focus = qlx_f21  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_tech_bonus = { name = qlx_f27 bonus = 0.5 uses = 1 category = industry } add_ideas = qlx_i27  }
+    }
+    focus = {
+        id = qlx_f28
+        icon = GFX_goal_generic_scientific_exchange
+        x = 41
+        y = 9
+        cost = 5
+        prerequisite = { focus = qlx_f27  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_tech_bonus = { name = qlx_f28 bonus = 0.5 uses = 1 category = infantry_weapons } add_tech_bonus = { name = qlx_f28 bonus = 0.5 uses = 1 category = motorized_equipment }  }
+    }
+    focus = {
+        id = qlx_f29
+        icon = GFX_goal_generic_scientific_exchange
+        x = 39
+        y = 11
+        cost = 10
+        prerequisite = { focus = qlx_f23  } prerequisite = { focus = qlx_f26  } prerequisite = { focus = qlx_f28  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_ideas = qlx_i29  }
+    }
+    focus = {
+        id = qlx_f30
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 6
+        cost = 5
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 50  }
+    }
+    focus = {
+        id = qlx_f31
+        icon = GFX_goal_generic_political_pressure
+        x = 33
+        y = 8
+        cost = 5
+        prerequisite = { focus = qlx_f30  } mutually_exclusive = { focus = qlx_f36 } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip31 if = { limit = { country_exists = ENG } ENG = { add_opinion_modifier = { target = CHI modifier = qlx_friend } }  } if = { limit = { country_exists = USA } USA = { add_opinion_modifier = { target = CHI modifier = qlx_friend } }  }  }
+    }
+    focus = {
+        id = qlx_f32
+        icon = GFX_goal_generic_political_pressure
+        x = 32
+        y = 9
+        cost = 5
+        prerequisite = { focus = qlx_f31  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip32  }
+    }
+    focus = {
+        id = qlx_f33
+        icon = GFX_goal_generic_political_pressure
+        x = 31
+        y = 10
+        cost = 5
+        prerequisite = { focus = qlx_f32  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip33  }
+    }
+    focus = {
+        id = qlx_f34
+        icon = GFX_goal_generic_political_pressure
+        x = 31
+        y = 11
+        cost = 10
+        prerequisite = { focus = qlx_f33  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip34  }
+    }
+    focus = {
+        id = qlx_f35
+        icon = GFX_goal_generic_political_pressure
+        x = 31
+        y = 12
+        cost = 10
+        prerequisite = { focus = qlx_f34  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_stability = 0.05 add_ideas = qlx_i35  }
+    }
+    focus = {
+        id = qlx_f36
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 8
+        cost = 5
+        prerequisite = { focus = qlx_f30  } mutually_exclusive = { focus = qlx_f31 } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip36 add_political_power = 75  }
+    }
+    focus = {
+        id = qlx_f37
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 9
+        cost = 5
+        prerequisite = { focus = qlx_f36  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip37  }
+    }
+    focus = {
+        id = qlx_f38
+        icon = GFX_goal_generic_political_pressure
+        x = 33
+        y = 11
+        cost = 10
+        prerequisite = { focus = qlx_f37  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip38 408 = { add_core_of = CHI } 409 = { add_core_of = CHI } 561 = { add_core_of = CHI } 657 = { add_core_of = CHI }  }
+    }
+    focus = {
+        id = qlx_f39
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 10
+        cost = 10
+        prerequisite = { focus = qlx_f37  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip39 add_war_support = 0.05 524 = { add_core_of = CHI }  }
+    }
+    focus = {
+        id = qlx_f40
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 11
+        cost = 10
+        prerequisite = { focus = qlx_f39  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip40 525 = { add_core_of = CHI } 527 = { add_core_of = CHI } 1028 = { add_core_of = CHI } 1029 = { add_core_of = CHI } 1030 = { add_core_of = CHI } 1031 = { add_core_of = CHI }  }
+    }
+    focus = {
+        id = qlx_f41
+        icon = GFX_goal_generic_political_pressure
+        x = 37
+        y = 11
+        cost = 5
+        prerequisite = { focus = qlx_f37  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip41  }
+    }
+    focus = {
+        id = qlx_f42
+        icon = GFX_goal_generic_political_pressure
+        x = 35
+        y = 12
+        cost = 10
+        prerequisite = { focus = qlx_f38  } prerequisite = { focus = qlx_f40  } prerequisite = { focus = qlx_f41  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { custom_effect_tooltip = qlx_tip42 add_ideas = qlx_i42  }
+    }
+    focus = {
+        id = qlx_f43
+        icon = GFX_goal_generic_army_doctrines
+        x = 31
+        y = 6
+        cost = 10
+        prerequisite = { focus = qlx_f08  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_war_support = 0.08 army_experience = 20 add_ideas = qlx_i43  }
+    }
+    focus = {
+        id = qlx_f44
+        icon = GFX_goal_generic_army_doctrines
+        x = 28
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f43  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_ideas = qlx_i44  }
+    }
+    focus = {
+        id = qlx_f45
+        icon = GFX_goal_generic_army_doctrines
+        x = 30
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f43  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { army_experience = 20 add_ideas = qlx_i45  }
+    }
+    focus = {
+        id = qlx_f46
+        icon = GFX_goal_generic_army_doctrines
+        x = 32
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f43  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { random_owned_state = { limit = { is_controlled_by = ROOT  } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes }  } add_tech_bonus = { name = qlx_f46 bonus = 0.5 uses = 1 category = air_equipment }  }
+    }
+    focus = {
+        id = qlx_f47
+        icon = GFX_goal_generic_navy_doctrines_tactics
+        x = 34
+        y = 7
+        cost = 10
+        prerequisite = { focus = qlx_f43  } 
+        available = { has_country_flag = q19_active any_owned_state = { is_coastal = yes is_controlled_by = ROOT }  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { navy_experience = 25 random_owned_state = { limit = { is_controlled_by = ROOT is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes }  }  }
+    }
+    focus = {
+        id = qlx_f48
+        icon = GFX_goal_generic_political_pressure
+        x = 38
+        y = 14
+        cost = 10
+        prerequisite = { focus = qlx_f19  } prerequisite = { focus = qlx_f29  } prerequisite = { focus = qlx_f35 focus = qlx_f42  } 
+        available = { has_country_flag = q19_active  }
+        ai_will_do = { factor = 1 }
+        completion_reward = { add_political_power = 100 add_stability = 0.05 news_event = { id = qlx.48 } add_ideas = qlx_i48  }
+    }
+}

@@ -1,0 +1,58 @@
+p10_hanyang = {
+ name = p10_hanyang
+ icon = GFX_idea_CHI_hanyang
+ allowed = { original_tag = CHI }
+ available = { owner = { controls_state = 1036 has_tech = infantry_weapons } }
+ equipment_type = { infantry_equipment }
+ research_categories = { infantry_weapons }
+ research_bonus = 0
+ task_capacity = 1
+ initial_trait = {
+  name = p10_hanyang_base
+  production_bonus = { production_cost_factor = -0.03 }
+ }
+ trait = {
+  token = p10_hanyang_t1 name = p10_hanyang_t1
+  icon = GFX_generic_mio_trait_icon_build_cost_ic
+  position = { x = 1 y = 0 }
+  available = { owner = { has_tech = ww1_infantry_1 } }
+  production_bonus = { production_cost_factor = -0.02 }
+ }
+ trait = {
+  token = p10_hanyang_t2 name = p10_hanyang_t2
+  icon = GFX_generic_mio_trait_icon_reliability
+  position = { x = 1 y = 1 }
+  all_parents = { p10_hanyang_t1 }
+  available = { owner = { has_tech = ww1_infantry_2 } }
+  equipment_bonus = { reliability = 0.02 }
+ }
+}
+p10_krupp = {
+ name = p10_krupp
+ icon = GFX_idea_krupp
+ allowed = { original_tag = GER }
+ available = { owner = { controls_state = 51 has_tech = ww1_artillery_2 } }
+ equipment_type = { artillery_equipment }
+ research_categories = { artillery }
+ research_bonus = 0.02
+ task_capacity = 1
+ initial_trait = {
+  name = p10_krupp_base
+  production_bonus = { production_cost_factor = -0.02 }
+ }
+ trait = {
+  token = p10_krupp_t1 name = p10_krupp_t1
+  icon = GFX_generic_mio_trait_icon_build_cost_ic
+  position = { x = 1 y = 0 }
+  available = { owner = { has_tech = ww1_artillery_3 } }
+  production_bonus = { production_cost_factor = -0.03 }
+ }
+ trait = {
+  token = p10_krupp_t2 name = p10_krupp_t2
+  icon = GFX_generic_mio_trait_icon_reliability
+  position = { x = 1 y = 1 }
+  all_parents = { p10_krupp_t1 }
+  available = { owner = { has_tech = ww1_artillery_5 } }
+  equipment_bonus = { reliability = 0.03 }
+ }
+}

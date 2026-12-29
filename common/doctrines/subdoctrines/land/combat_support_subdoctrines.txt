@@ -1,0 +1,162 @@
+# Scenario1910 陆军炮兵与战斗支援轨道子学说（5 个，互斥）
+
+decisive_artillery_fire = {
+    track = combat_support
+    name = S1910_SD_DECISIVE_ARTILLERY_FIRE
+    description = S1910_SD_DECISIVE_ARTILLERY_FIRE_DESC
+    icon = GFX_doctrine_fire_concentration_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_line_artillery = { soft_attack = 0.10 }
+
+    rewards = {
+        predicted_fire = {
+            category_line_artillery = { defense = 0.10 }
+        }
+        massed_batteries = {
+            category_line_artillery = { soft_attack = 0.05 }
+        }
+        fire_coordination = {
+            category_line_artillery = { max_organisation = 5 }
+        }
+        continuous_bombardment = {
+            category_line_artillery = { soft_attack = 0.05 }
+        }
+        artillery_mastery = {
+            category_line_artillery = { soft_attack = 0.05 max_organisation = 5 }
+        }
+    }
+}
+
+infantry_artillery_cooperation = {
+    track = combat_support
+    name = S1910_SD_INFANTRY_ARTILLERY_COOPERATION
+    description = S1910_SD_INFANTRY_ARTILLERY_COOPERATION_DESC
+    icon = GFX_doctrine_naval_gunfire_support_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_support_artillery = { soft_attack = 0.10 }
+
+    rewards = {
+        liaison_officers = {
+            category_support_artillery = { soft_attack = 0.05 }
+        }
+        creeping_barrage = {
+            category_line_artillery = { breakthrough = 0.05 }
+        }
+        rolling_barrage = {
+            category_support_artillery = { breakthrough = 0.05 }
+        }
+        combined_arms_sync = {
+            category_support_artillery = { soft_attack = 0.05 breakthrough = 0.05 }
+        }
+        cooperation_mastery = {
+            category_support_artillery = { soft_attack = 0.05 max_organisation = 5 }
+        }
+    }
+}
+
+precise_firing_data = {
+    track = combat_support
+    name = S1910_SD_PRECISE_FIRING_DATA
+    description = S1910_SD_PRECISE_FIRING_DATA_DESC
+    icon = GFX_doctrine_flying_batteries_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_line_artillery = { defense = 0.10 }
+
+    rewards = {
+        map_and_survey = {
+            category_line_artillery = { defense = 0.05 }
+        }
+        aerial_observation = {
+            category_line_artillery = { soft_attack = 0.05 }
+        }
+        sound_ranging = {
+            category_line_artillery = { soft_attack = 0.05 }
+        }
+        meteorological_correction = {
+            category_line_artillery = { max_organisation = 5 }
+        }
+        precision_mastery = {
+            category_line_artillery = { soft_attack = 0.05 defense = 0.05 }
+        }
+    }
+}
+
+field_engineering_system = {
+    track = combat_support
+    name = S1910_SD_FIELD_ENGINEERING_SYSTEM
+    description = S1910_SD_FIELD_ENGINEERING_SYSTEM_DESC
+    icon = GFX_doctrine_field_engineering_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    dig_in_speed_factor = 0.10
+
+    rewards = {
+        entrenchment_drills = {
+            dig_in_speed_factor = 0.05
+        }
+        field_fortifications = {
+            max_dig_in_factor = 0.05
+        }
+        sapper_training = {
+            category_regimental_support_battalions = { defense = 0.05 }
+        }
+        bridging_operations = {
+            category_regimental_support_battalions = { max_organisation = 5 }
+        }
+        engineering_mastery = {
+            dig_in_speed_factor = 0.10
+            max_dig_in_factor = 0.05
+        }
+    }
+}
+
+heavy_artillery_siege = {
+    track = combat_support
+    name = S1910_SD_HEAVY_ARTILLERY_SIEGE
+    description = S1910_SD_HEAVY_ARTILLERY_SIEGE_DESC
+    icon = GFX_doctrine_siege_artillery_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_line_artillery = { hard_attack = 0.10 }
+
+    rewards = {
+        siege_preparation = {
+            category_line_artillery = { hard_attack = 0.05 }
+        }
+        fortification_bombardment = {
+            category_line_artillery = { soft_attack = 0.05 }
+        }
+        superheavy_guns = {
+            category_line_artillery = { hard_attack = 0.05 }
+        }
+        fortress_breaking = {
+            category_line_artillery = { breakthrough = 0.05 }
+        }
+        siege_mastery = {
+            category_line_artillery = { soft_attack = 0.05 hard_attack = 0.05 }
+        }
+    }
+}

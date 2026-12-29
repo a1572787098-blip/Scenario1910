@@ -1,0 +1,37 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            if = {
+                limit = { has_start_date < 1936.1.1 }
+                # Never overwrite the Qing tree in the generic pass.
+                every_possible_country = {
+                    limit = { NOT = { tag = CHI } }
+                    load_focus_tree = { tree = generic_focus keep_completed = no }
+                }
+                # Apply once to existing countries only, after the generic tree selection.
+                if = {
+                    limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 NOT = { has_global_flag = y10_start_done } }
+                    set_global_flag = y10_start_done
+                    every_country = {
+                        y10_setup_technology = yes
+                    }
+                    log = "ALPHA_1910_OOB_DONE"
+                    ENG = { set_autonomy = { target = UAE autonomous_state = autonomy_puppet freedom_level = 0.4 } }
+                    UAE = {
+                        set_politics = { ruling_party = neutrality elections_allowed = no }
+                        set_popularities = { neutrality = 100 }
+                        promote_character = UAE_sc1910_leader
+                    }
+                    TUR = { set_autonomy = { target = YEM autonomous_state = autonomy_puppet freedom_level = 0.4 } }
+                }
+                CHI = {
+                    if = {
+                        limit = { NOT = { has_country_flag = q19_initialized } }
+                        set_country_flag = q19_initialized
+                        q19_start = yes
+                    }
+                }
+            }
+        }
+    }
+}

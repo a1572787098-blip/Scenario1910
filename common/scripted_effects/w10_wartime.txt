@@ -1,0 +1,70 @@
+w10_refresh = {
+    clamp_variable = { var = w10_fatigue min = 0 max = 100 }
+    set_variable = { w10_industry = w10_fatigue }
+    multiply_variable = { w10_industry = -0.003 }
+    set_variable = { w10_attack = w10_fatigue }
+    multiply_variable = { w10_attack = -0.002 }
+    set_variable = { w10_defence = w10_fatigue }
+    multiply_variable = { w10_defence = -0.001 }
+    if = {
+        limit = { OR = { has_war = yes check_variable = { w10_fatigue > 0 } } }
+        if = {
+            limit = { NOT = { has_dynamic_modifier = w10_exhaustion } }
+            add_dynamic_modifier = { modifier = w10_exhaustion }
+        }
+    }
+    else_if = {
+        limit = { has_dynamic_modifier = w10_exhaustion }
+        remove_dynamic_modifier = { modifier = w10_exhaustion }
+    }
+}
+w10_begin = {
+    set_country_flag = w10_fighting
+    set_variable = { w10_months = 0 }
+    set_variable = { w10_home = capital }
+    set_variable = { w10_gains = 0 }
+    clear_array = w10_places
+    clear_array = w10_defeated
+    w10_refresh = yes
+}
+w10_end = {
+    clr_country_flag = w10_fighting
+    clr_country_flag = w10_recent
+    set_variable = { w10_months = 0 }
+    set_variable = { w10_gains = 0 }
+    clear_array = w10_places
+    clear_array = w10_defeated
+}
+w10_tick = {
+    if = {
+        limit = { has_war = yes }
+        if = { limit = { NOT = { has_country_flag = w10_fighting } } w10_begin = yes }
+        set_variable = { w10_gains = 0 }
+        add_to_variable = { w10_months = 1 }
+        set_variable = { w10_rate = 1 }
+        if = { limit = { has_offensive_war = yes } add_to_variable = { w10_rate = 0.5 } }
+        if = { limit = { check_variable = { w10_months > 12 } } add_to_variable = { w10_rate = 0.5 } }
+        if = { limit = { check_variable = { w10_months > 24 } } add_to_variable = { w10_rate = 0.5 } }
+        if = { limit = { check_variable = { w10_months > 36 } } add_to_variable = { w10_rate = 0.5 } }
+        if = {
+            limit = { any_owned_state = { is_core_of = ROOT controller = { has_war_with = ROOT } } }
+            add_to_variable = { w10_rate = 0.5 }
+        }
+        if = {
+            limit = { var:w10_home = { controller = { has_war_with = ROOT } } }
+            add_to_variable = { w10_rate = 1 }
+        }
+        if = { limit = { has_war_support < 0.3 } add_to_variable = { w10_rate = 0.5 } }
+        if = { limit = { has_war_support > 0.8 } add_to_variable = { w10_rate = -0.25 } }
+        add_to_variable = { w10_fatigue = w10_rate }
+        w10_refresh = yes
+    }
+    else = {
+        if = { limit = { has_country_flag = w10_fighting } w10_end = yes }
+        if = {
+            limit = { check_variable = { w10_fatigue > 0 } }
+            add_to_variable = { w10_fatigue = -3 }
+            w10_refresh = yes
+        }
+    }
+}

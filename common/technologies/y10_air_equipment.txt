@@ -1,0 +1,8 @@
+technologies = {
+	y10t_balloon = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_flight = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_obs = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_float = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_fighter = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_bomber = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+}

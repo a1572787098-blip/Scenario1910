@@ -1,0 +1,5 @@
+technologies = {
+	y10t_trial = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_track = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+	y10t_reliable = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+}

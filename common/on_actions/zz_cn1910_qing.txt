@@ -1,0 +1,75 @@
+on_actions = {
+ on_startup = {
+  effect = {
+   if = {
+    limit = { has_start_date < 1936.1.1 }
+    CHI = {
+     set_cosmetic_tag = CHI_SC1910
+     set_country_flag = sc1910_qing_frontier
+     set_autonomy = { target = TIB autonomous_state = autonomy_dominion freedom_level = 0.4 }
+    }
+    TIB = {
+     set_capital = { state = 757 }
+     set_politics = { ruling_party = neutrality elections_allowed = no }
+     set_popularities = { neutrality = 100 }
+      # Registered in TIB history
+     promote_character = TIB_sc1910_thubten_gyatso
+     set_cosmetic_tag = TIB_SC1910
+    }
+    611 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    612 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    621 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    746 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    1040 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    1043 = { add_dynamic_modifier = { modifier = sc1910_league } }
+    330 = { add_dynamic_modifier = { modifier = sc1910_khalkha } }
+    817 = { add_dynamic_modifier = { modifier = sc1910_khalkha } }
+    818 = { add_dynamic_modifier = { modifier = sc1910_khalkha } }
+    819 = { add_dynamic_modifier = { modifier = sc1910_khalkha } }
+    820 = { add_dynamic_modifier = { modifier = sc1910_khalkha } }
+    329 = { add_dynamic_modifier = { modifier = sc1910_uriankhai } }
+    604 = { add_dynamic_modifier = { modifier = sc1910_kokonor } }
+    754 = { add_dynamic_modifier = { modifier = sc1910_kokonor } }
+    755 = { add_dynamic_modifier = { modifier = sc1910_kokonor } }
+   }
+  }
+ }
+ on_daily_CHI = {
+  effect = {
+   if = {
+    limit = {
+     has_country_flag = sc1910_qing_frontier
+     date > 1911.12.28
+     date < 1912.1.1
+     NOT = { has_country_flag = sc1910_urga_called }
+     NOT = { country_exists = MON }
+     330 = { is_owned_and_controlled_by = CHI }
+     817 = { is_owned_and_controlled_by = CHI }
+     819 = { is_owned_and_controlled_by = CHI }
+     820 = { is_owned_and_controlled_by = CHI }
+    }
+    set_country_flag = sc1910_urga_called
+    country_event = { id = sc1910front.1 }
+   }
+   if = {
+    limit = {
+     has_country_flag = sc1910_khovd_pending
+     date > 1912.8.19
+    }
+    clr_country_flag = sc1910_khovd_pending
+    if = {
+     limit = {
+      date < 1912.8.22
+      country_exists = MON
+      MON = { is_subject = no owns_state = 330 NOT = { has_war_with = CHI } }
+      818 = { is_owned_and_controlled_by = CHI }
+     }
+     818 = { add_core_of = MON }
+     MON = { transfer_state = 818 }
+     818 = { add_core_of = CHI }
+     country_event = { id = sc1910front.2 }
+    }
+   }
+  }
+ }
+}

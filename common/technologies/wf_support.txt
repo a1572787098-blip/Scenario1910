@@ -1,0 +1,384 @@
+technologies = {
+  ww1_support_1 = {
+    enable_equipments = { y10e_kit } enable_subunits = { engineer } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech engineers_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_1_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_2 = {
+    enable_subunits = { recon } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech recon_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_2_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_3 = {
+    enable_subunits = { military_police } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech military_police_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_3_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_4 = {
+    enable_subunits = { y10u_medical } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech hospital_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_4_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_5 = {
+    enable_subunits = { logistics_company } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech logistics_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_5_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_6 = {
+    enable_subunits = { maintenance_company } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech maintenance_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_6_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_7 = {
+    enable_subunits = { y10u_wire } 
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech signal_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_7_tier_2 research_cost_coeff = 1 }
+  }
+  ww1_support_8 = {
+    supply_consumption_factor = -0.02
+    start_year = 1900
+    research_cost = 0.5
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { support_tech } 
+    folder = { name = support_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_support_9 research_cost_coeff = 1 }
+  }
+  ww1_support_9 = {
+    supply_consumption_factor = -0.04
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_10 research_cost_coeff = 1 }
+  }
+  ww1_support_10 = {
+    supply_consumption_factor = -0.06
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_11 research_cost_coeff = 1 }
+  }
+  ww1_support_11 = {
+    supply_consumption_factor = -0.08
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } }
+  }
+  ww1_support_1_tier_2 = {
+    engineer = { entrenchment = 0.1 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech engineers_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_1_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_1_tier_3 = {
+    engineer = { entrenchment = 0.1 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech engineers_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_1_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_1_tier_4 = {
+    engineer = { entrenchment = 0.1 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech engineers_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_1_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_1_tier_5 = {
+    engineer = { entrenchment = 0.1 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech engineers_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_2_tier_2 = {
+    recon = { recon = 0.15 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech recon_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_2_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_2_tier_3 = {
+    recon = { recon = 0.15 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech recon_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_2_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_2_tier_4 = {
+    recon = { recon = 0.15 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech recon_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_2_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_2_tier_5 = {
+    recon = { recon = 0.15 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech recon_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_3_tier_2 = {
+    military_police = { suppression_factor = 0.025 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech military_police_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_3_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_3_tier_3 = {
+    military_police = { suppression_factor = 0.025 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech military_police_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_3_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_3_tier_4 = {
+    military_police = { suppression_factor = 0.025 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech military_police_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_3_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_3_tier_5 = {
+    military_police = { suppression_factor = 0.025 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech military_police_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_4_tier_2 = {
+    y10u_medical = { casualty_trickleback = 0.015 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech hospital_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_4_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_4_tier_3 = {
+    y10u_medical = { casualty_trickleback = 0.015 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech hospital_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_4_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_4_tier_4 = {
+    y10u_medical = { casualty_trickleback = 0.015 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech hospital_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_4_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_4_tier_5 = {
+    y10u_medical = { casualty_trickleback = 0.015 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech hospital_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_5_tier_2 = {
+    logistics_company = { fuel_consumption_factor = -0.01 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech logistics_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_5_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_5_tier_3 = {
+    logistics_company = { fuel_consumption_factor = -0.01 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech logistics_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_5_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_5_tier_4 = {
+    logistics_company = { fuel_consumption_factor = -0.01 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech logistics_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_5_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_5_tier_5 = {
+    logistics_company = { fuel_consumption_factor = -0.01 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech logistics_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_6_tier_2 = {
+    maintenance_company = { equipment_capture_factor = 0.005 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech maintenance_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_6_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_6_tier_3 = {
+    maintenance_company = { equipment_capture_factor = 0.005 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech maintenance_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_6_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_6_tier_4 = {
+    maintenance_company = { equipment_capture_factor = 0.005 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech maintenance_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_6_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_6_tier_5 = {
+    maintenance_company = { equipment_capture_factor = 0.005 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech maintenance_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_7_tier_2 = {
+    y10u_wire = { initiative = 0.02 } 
+    start_year = 1910
+    research_cost = 0.618182
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { support_tech signal_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_support_7_tier_3 research_cost_coeff = 1 }
+  }
+  ww1_support_7_tier_3 = {
+    y10u_wire = { initiative = 0.02 } 
+    start_year = 1913
+    research_cost = 0.709091
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { support_tech signal_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_7_tier_4 research_cost_coeff = 1 }
+  }
+  ww1_support_7_tier_4 = {
+    y10u_wire = { initiative = 0.02 } 
+    start_year = 1916
+    research_cost = 0.772727
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { support_tech signal_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_7_tier_5 research_cost_coeff = 1 }
+  }
+  ww1_support_7_tier_5 = {
+    y10u_wire = { initiative = 0.02 } 
+    start_year = 1919
+    research_cost = 0.836364
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { support_tech signal_company_tech } 
+    folder = { name = support_folder position = { x = 0 y = 16 } }
+  }
+}

@@ -1,0 +1,13 @@
+era_line = {
+ enable = { has_start_date < 1920.1.1 has_tech = infantry_weapons }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = role_ratio id = infantry value = 80 }
+ ai_strategy = { type = equipment_production_factor id = infantry value = 40 }
+ ai_strategy = { type = equipment_production_surplus_management id = infantry_equipment value = 15 }
+}
+era_guns = {
+ enable = { has_start_date < 1920.1.1 has_tech = ww1_artillery_2 }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = equipment_production_factor id = artillery value = 25 }
+ ai_strategy = { type = equipment_production_surplus_management id = artillery_equipment value = 10 }
+}

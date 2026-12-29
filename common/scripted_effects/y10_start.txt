@@ -1,0 +1,823 @@
+y10_setup_technology = {
+ if = {
+  limit = { tag = USA }
+  set_research_slots = 4
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_air_6 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_bb_2 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_cruiser_2 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 ww1_support_weapons_2 = 1 ww1_truck = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 548 producer = USA }
+  load_oob = "alpha_USA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1050 producer = USA }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 3157 producer = USA }
+  add_equipment_to_stockpile = { type = y10e_field amount = 60 producer = USA }
+  add_equipment_to_stockpile = { type = y10e_lorry amount = 20 producer = USA }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = USA } requested_factories = 7 progress = 0.05 efficiency = 34 }
+  add_equipment_production = { equipment = { type = y10e_field creator = USA } requested_factories = 3 progress = 0.05 efficiency = 34 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 76 producer = USA }
+ }
+ if = {
+  limit = { tag = ENG }
+  set_research_slots = 5
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_air_2 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_bb_2 = 1 ww1_naval_bc_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_cruiser_2 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_engine_2 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 ww1_support_weapons_2 = 1 ww1_truck = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 600 producer = ENG }
+  load_oob = "alpha_ENG"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1200 producer = ENG }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 6081 producer = ENG }
+  add_equipment_to_stockpile = { type = y10e_field amount = 90 producer = ENG }
+  add_equipment_to_stockpile = { type = y10e_lorry amount = 34 producer = ENG }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = ENG } requested_factories = 12 progress = 0.05 efficiency = 35 }
+  add_equipment_production = { equipment = { type = y10e_field creator = ENG } requested_factories = 5 progress = 0.05 efficiency = 35 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 36 producer = ENG }
+ }
+ if = {
+  limit = { tag = GER }
+  set_research_slots = 4
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_1 = 1 ww1_engineering_10 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_bb_2 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_cruiser_2 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_engine_2 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 ww1_support_weapons_2 = 1 ww1_truck = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 300 producer = GER }
+  load_oob = "alpha_GER"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3600 producer = GER }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 14963 producer = GER }
+  add_equipment_to_stockpile = { type = y10e_field amount = 300 producer = GER }
+  add_equipment_to_stockpile = { type = y10e_lorry amount = 64 producer = GER }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = GER } requested_factories = 22 progress = 0.05 efficiency = 35 }
+  add_equipment_production = { equipment = { type = y10e_field creator = GER } requested_factories = 10 progress = 0.05 efficiency = 35 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 40 producer = GER }
+ }
+ if = {
+  limit = { tag = FRA }
+  set_research_slots = 4
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_air_6 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_cruiser_2 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_engine_2 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 ww1_support_weapons_2 = 1 ww1_truck = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 212 producer = FRA }
+  load_oob = "alpha_FRA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 4000 producer = FRA }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 14375 producer = FRA }
+  add_equipment_to_stockpile = { type = y10e_field amount = 260 producer = FRA }
+  add_equipment_to_stockpile = { type = y10e_lorry amount = 46 producer = FRA }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = FRA } requested_factories = 16 progress = 0.05 efficiency = 34 }
+  add_equipment_production = { equipment = { type = y10e_field creator = FRA } requested_factories = 7 progress = 0.05 efficiency = 34 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 37 producer = FRA }
+ }
+ if = {
+  limit = { tag = SOV }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_9 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 132 producer = SOV }
+  load_oob = "alpha_SOV"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 26430 producer = SOV }
+  add_equipment_to_stockpile = { type = y10e_field amount = 312 producer = SOV }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SOV } requested_factories = 13 progress = 0.05 efficiency = 29 }
+  add_equipment_production = { equipment = { type = y10e_field creator = SOV } requested_factories = 5 progress = 0.05 efficiency = 29 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 45 producer = SOV }
+ }
+ if = {
+  limit = { tag = AUS }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 108 producer = AUS }
+  load_oob = "alpha_AUS"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 4050 producer = AUS }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 8711 producer = AUS }
+  add_equipment_to_stockpile = { type = y10e_field amount = 214 producer = AUS }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = AUS } requested_factories = 14 progress = 0.05 efficiency = 32 }
+  add_equipment_production = { equipment = { type = y10e_field creator = AUS } requested_factories = 6 progress = 0.05 efficiency = 32 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 26 producer = AUS }
+ }
+ if = {
+  limit = { tag = ITA }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_air_1 = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 160 producer = ITA }
+  load_oob = "alpha_ITA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1800 producer = ITA }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 5540 producer = ITA }
+  add_equipment_to_stockpile = { type = y10e_field amount = 133 producer = ITA }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = ITA } requested_factories = 10 progress = 0.05 efficiency = 31 }
+  add_equipment_production = { equipment = { type = y10e_field creator = ITA } requested_factories = 4 progress = 0.05 efficiency = 31 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 19 producer = ITA }
+ }
+ if = {
+  limit = { tag = JAP }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_artillery_3 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_engine_2 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 172 producer = JAP }
+  load_oob = "alpha_JAP"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1750 producer = JAP }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 4528 producer = JAP }
+  add_equipment_to_stockpile = { type = y10e_field amount = 118 producer = JAP }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = JAP } requested_factories = 7 progress = 0.05 efficiency = 33 }
+  add_equipment_production = { equipment = { type = y10e_field creator = JAP } requested_factories = 3 progress = 0.05 efficiency = 33 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 producer = JAP }
+ }
+ if = {
+  limit = { tag = TUR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 44 producer = TUR }
+  load_oob = "alpha_TUR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 9934 producer = TUR }
+  add_equipment_to_stockpile = { type = y10e_field amount = 160 producer = TUR }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = TUR } requested_factories = 4 progress = 0.05 efficiency = 26 }
+  add_equipment_production = { equipment = { type = y10e_field creator = TUR } requested_factories = 2 progress = 0.05 efficiency = 26 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 producer = TUR }
+ }
+ if = {
+  limit = { tag = CHI }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_industry_1 = 1 ww1_industry_9 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 44 producer = CHI }
+  load_oob = "alpha_CHI"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 12056 producer = CHI }
+  add_equipment_to_stockpile = { type = y10e_field amount = 97 producer = CHI }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = CHI } requested_factories = 3 progress = 0.05 efficiency = 24 }
+  add_equipment_production = { equipment = { type = y10e_field creator = CHI } requested_factories = 2 progress = 0.05 efficiency = 24 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 21 producer = CHI }
+ }
+ if = {
+  limit = { tag = AFA }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = AFA }
+  load_oob = "alpha_AFA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 432 producer = AFA }
+ }
+ if = {
+  limit = { tag = AFG }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 support_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = AFG }
+  load_oob = "alpha_AFG"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2246 producer = AFG }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = AFG } requested_factories = 1 progress = 0.05 efficiency = 22 }
+ }
+ if = {
+  limit = { tag = ARG }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 36 producer = ARG }
+  load_oob = "alpha_ARG"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1094 producer = ARG }
+  add_equipment_to_stockpile = { type = y10e_field amount = 39 producer = ARG }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ARG } requested_factories = 2 progress = 0.05 efficiency = 30 }
+  add_equipment_production = { equipment = { type = y10e_field creator = ARG } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 producer = ARG }
+ }
+ if = {
+  limit = { tag = AST }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 22 producer = AST }
+  load_oob = "alpha_AST"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 821 producer = AST }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = AST } requested_factories = 1 progress = 0.05 efficiency = 29 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = AST }
+ }
+ if = {
+  limit = { tag = BEL }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 48 producer = BEL }
+  load_oob = "alpha_BEL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 527 producer = BEL }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 1443 producer = BEL }
+  add_equipment_to_stockpile = { type = y10e_field amount = 34 producer = BEL }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = BEL } requested_factories = 4 progress = 0.05 efficiency = 32 }
+  add_equipment_production = { equipment = { type = y10e_field creator = BEL } requested_factories = 2 progress = 0.05 efficiency = 32 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 9 producer = BEL }
+ }
+ if = {
+  limit = { tag = BHR }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = BHR }
+  load_oob = "alpha_BHR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 426 producer = BHR }
+ }
+ if = {
+  limit = { tag = BHU }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = BHU }
+  load_oob = "alpha_BHU"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 431 producer = BHU }
+ }
+ if = {
+  limit = { tag = BOL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = BOL }
+  load_oob = "alpha_BOL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 745 producer = BOL }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = BOL }
+ }
+ if = {
+  limit = { tag = BRA }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 52 producer = BRA }
+  load_oob = "alpha_BRA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2275 producer = BRA }
+  add_equipment_to_stockpile = { type = y10e_field amount = 54 producer = BRA }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = BRA } requested_factories = 2 progress = 0.05 efficiency = 28 }
+  add_equipment_production = { equipment = { type = y10e_field creator = BRA } requested_factories = 1 progress = 0.05 efficiency = 28 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 7 producer = BRA }
+ }
+ if = {
+  limit = { tag = BRN }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = BRN }
+  load_oob = "alpha_BRN"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 431 producer = BRN }
+ }
+ if = {
+  limit = { tag = BUL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 8 producer = BUL }
+  load_oob = "alpha_BUL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2435 producer = BUL }
+  add_equipment_to_stockpile = { type = y10e_field amount = 70 producer = BUL }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = BUL } requested_factories = 2 progress = 0.05 efficiency = 30 }
+  add_equipment_production = { equipment = { type = y10e_field creator = BUL } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 producer = BUL }
+ }
+ if = {
+  limit = { tag = CAN }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 44 producer = CAN }
+  load_oob = "alpha_CAN"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 947 producer = CAN }
+  add_equipment_to_stockpile = { type = y10e_field amount = 11 producer = CAN }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = CAN } requested_factories = 2 progress = 0.05 efficiency = 30 }
+  add_equipment_production = { equipment = { type = y10e_field creator = CAN } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 7 producer = CAN }
+ }
+ if = {
+  limit = { tag = CHL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 32 producer = CHL }
+  load_oob = "alpha_CHL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 221 producer = CHL }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 746 producer = CHL }
+  add_equipment_to_stockpile = { type = y10e_field amount = 26 producer = CHL }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = CHL } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_production = { equipment = { type = y10e_field creator = CHL } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = CHL }
+ }
+ if = {
+  limit = { tag = COL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = COL }
+  load_oob = "alpha_COL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 980 producer = COL }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = COL } requested_factories = 1 progress = 0.05 efficiency = 23 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = COL }
+ }
+ if = {
+  limit = { tag = COS }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = COS }
+  load_oob = "alpha_COS"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 416 producer = COS }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = COS }
+ }
+ if = {
+  limit = { tag = CRT }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = CRT }
+  load_oob = "alpha_CRT"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 410 producer = CRT }
+ }
+ if = {
+  limit = { tag = CUB }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = CUB }
+  load_oob = "alpha_CUB"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 437 producer = CUB }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = CUB } requested_factories = 1 progress = 0.05 efficiency = 26 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = CUB }
+ }
+ if = {
+  limit = { tag = DEN }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 32 producer = DEN }
+  load_oob = "alpha_DEN"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 149 producer = DEN }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 488 producer = DEN }
+  add_equipment_to_stockpile = { type = y10e_field amount = 18 producer = DEN }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = DEN } requested_factories = 1 progress = 0.05 efficiency = 31 }
+  add_equipment_production = { equipment = { type = y10e_field creator = DEN } requested_factories = 1 progress = 0.05 efficiency = 31 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 3 producer = DEN }
+ }
+ if = {
+  limit = { tag = DOM }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = DOM }
+  load_oob = "alpha_DOM"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 750 producer = DOM }
+ }
+ if = {
+  limit = { tag = ECU }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = ECU }
+  load_oob = "alpha_ECU"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 514 producer = ECU }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ECU } requested_factories = 1 progress = 0.05 efficiency = 23 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = ECU }
+ }
+ if = {
+  limit = { tag = ELS }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = ELS }
+  load_oob = "alpha_ELS"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 462 producer = ELS }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ELS } requested_factories = 1 progress = 0.05 efficiency = 23 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = ELS }
+ }
+ if = {
+  limit = { tag = ETH }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = ETH }
+  load_oob = "alpha_ETH"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5028 producer = ETH }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 producer = ETH }
+ }
+ if = {
+  limit = { tag = GRE }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 18 producer = GRE }
+  load_oob = "alpha_GRE"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1237 producer = GRE }
+  add_equipment_to_stockpile = { type = y10e_field amount = 35 producer = GRE }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = GRE } requested_factories = 1 progress = 0.05 efficiency = 27 }
+  add_equipment_production = { equipment = { type = y10e_field creator = GRE } requested_factories = 1 progress = 0.05 efficiency = 27 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 3 producer = GRE }
+ }
+ if = {
+  limit = { tag = GUA }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = GUA }
+  load_oob = "alpha_GUA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 535 producer = GUA }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = GUA } requested_factories = 1 progress = 0.05 efficiency = 22 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = GUA }
+ }
+ if = {
+  limit = { tag = HAI }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = HAI }
+  load_oob = "alpha_HAI"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 756 producer = HAI }
+ }
+ if = {
+  limit = { tag = HOL }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 64 producer = HOL }
+  load_oob = "alpha_HOL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 491 producer = HOL }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 1788 producer = HOL }
+  add_equipment_to_stockpile = { type = y10e_field amount = 35 producer = HOL }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = HOL } requested_factories = 2 progress = 0.05 efficiency = 31 }
+  add_equipment_production = { equipment = { type = y10e_field creator = HOL } requested_factories = 1 progress = 0.05 efficiency = 31 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 8 producer = HOL }
+ }
+ if = {
+  limit = { tag = HON }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = HON }
+  load_oob = "alpha_HON"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 552 producer = HON }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = HON }
+ }
+ if = {
+  limit = { tag = JBS }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = JBS }
+  load_oob = "alpha_JBS"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 605 producer = JBS }
+ }
+ if = {
+  limit = { tag = KOR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 6 producer = KOR }
+  load_oob = "alpha_KOR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 558 producer = KOR }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = KOR } requested_factories = 1 progress = 0.05 efficiency = 21 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = KOR }
+ }
+ if = {
+  limit = { tag = KUW }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = KUW }
+  load_oob = "alpha_KUW"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 423 producer = KUW }
+ }
+ if = {
+  limit = { tag = LIB }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = LIB }
+  load_oob = "alpha_LIB"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 564 producer = LIB }
+ }
+ if = {
+  limit = { tag = LUX }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = LUX }
+  load_oob = "alpha_LUX"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 404 producer = LUX }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = LUX }
+ }
+ if = {
+  limit = { tag = MAL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = MAL }
+  load_oob = "alpha_MAL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 666 producer = MAL }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = MAL }
+ }
+ if = {
+  limit = { tag = MEX }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 24 producer = MEX }
+  load_oob = "alpha_MEX"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2314 producer = MEX }
+  add_equipment_to_stockpile = { type = y10e_field amount = 51 producer = MEX }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = MEX } requested_factories = 2 progress = 0.05 efficiency = 26 }
+  add_equipment_production = { equipment = { type = y10e_field creator = MEX } requested_factories = 1 progress = 0.05 efficiency = 26 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 6 producer = MEX }
+ }
+ if = {
+  limit = { tag = MNT }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = MNT }
+  load_oob = "alpha_MNT"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 312 producer = MNT }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = MNT } requested_factories = 1 progress = 0.05 efficiency = 24 }
+ }
+ if = {
+  limit = { tag = MOR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = MOR }
+  load_oob = "alpha_MOR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2064 producer = MOR }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 3 producer = MOR }
+ }
+ if = {
+  limit = { tag = NEP }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = NEP }
+  load_oob = "alpha_NEP"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1281 producer = NEP }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = NEP } requested_factories = 1 progress = 0.05 efficiency = 25 }
+ }
+ if = {
+  limit = { tag = NFL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 14 producer = NFL }
+  load_oob = "alpha_NFL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 400 producer = NFL }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = NFL }
+ }
+ if = {
+  limit = { tag = NIC }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = NIC }
+  load_oob = "alpha_NIC"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 546 producer = NIC }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = NIC }
+ }
+ if = {
+  limit = { tag = NOR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_infantry_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 32 producer = NOR }
+  load_oob = "alpha_NOR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 126 producer = NOR }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 476 producer = NOR }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = NOR } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 3 producer = NOR }
+ }
+ if = {
+  limit = { tag = NZL }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_10 = 1 ww1_industry_9 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = NZL }
+  load_oob = "alpha_NZL"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 384 producer = NZL }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = NZL } requested_factories = 1 progress = 0.05 efficiency = 28 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = NZL }
+ }
+ if = {
+  limit = { tag = OMA }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = OMA }
+  load_oob = "alpha_OMA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 744 producer = OMA }
+ }
+ if = {
+  limit = { tag = PAN }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = PAN }
+  load_oob = "alpha_PAN"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 416 producer = PAN }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = PAN }
+ }
+ if = {
+  limit = { tag = PAR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = PAR }
+  load_oob = "alpha_PAR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 666 producer = PAR }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = PAR }
+ }
+ if = {
+  limit = { tag = PER }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 6 producer = PER }
+  load_oob = "alpha_PER"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2323 producer = PER }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = PER } requested_factories = 1 progress = 0.05 efficiency = 22 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = PER }
+ }
+ if = {
+  limit = { tag = POR }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 20 producer = POR }
+  load_oob = "alpha_POR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2394 producer = POR }
+  add_equipment_to_stockpile = { type = y10e_field amount = 47 producer = POR }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = POR } requested_factories = 1 progress = 0.05 efficiency = 27 }
+  add_equipment_production = { equipment = { type = y10e_field creator = POR } requested_factories = 1 progress = 0.05 efficiency = 27 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 producer = POR }
+ }
+ if = {
+  limit = { tag = PRU }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 16 producer = PRU }
+  load_oob = "alpha_PRU"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 938 producer = PRU }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = PRU } requested_factories = 1 progress = 0.05 efficiency = 24 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = PRU }
+ }
+ if = {
+  limit = { tag = QAT }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = QAT }
+  load_oob = "alpha_QAT"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 426 producer = QAT }
+ }
+ if = {
+  limit = { tag = ROM }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 22 producer = ROM }
+  load_oob = "alpha_ROM"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3534 producer = ROM }
+  add_equipment_to_stockpile = { type = y10e_field amount = 88 producer = ROM }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ROM } requested_factories = 3 progress = 0.05 efficiency = 29 }
+  add_equipment_production = { equipment = { type = y10e_field creator = ROM } requested_factories = 1 progress = 0.05 efficiency = 29 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 6 producer = ROM }
+ }
+ if = {
+  limit = { tag = SAR }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = SAR }
+  load_oob = "alpha_SAR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 549 producer = SAR }
+ }
+ if = {
+  limit = { tag = SAU }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = SAU }
+  load_oob = "alpha_SAU"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1020 producer = SAU }
+ }
+ if = {
+  limit = { tag = SER }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { limited_conscription civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = SER }
+  load_oob = "alpha_SER"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1520 producer = SER }
+  add_equipment_to_stockpile = { type = y10e_field amount = 49 producer = SER }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SER } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_production = { equipment = { type = y10e_field creator = SER } requested_factories = 1 progress = 0.05 efficiency = 30 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = SER }
+ }
+ if = {
+  limit = { tag = SIA }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 18 producer = SIA }
+  load_oob = "alpha_SIA"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1506 producer = SIA }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SIA } requested_factories = 1 progress = 0.05 efficiency = 26 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 4 producer = SIA }
+ }
+ if = {
+  limit = { tag = SKK }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = SKK }
+  load_oob = "alpha_SKK"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 428 producer = SKK }
+ }
+ if = {
+  limit = { tag = SPR }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 support_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_9 = 1 ww1_naval_bb_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_2 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 68 producer = SPR }
+  load_oob = "alpha_SPR"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5131 producer = SPR }
+  add_equipment_to_stockpile = { type = y10e_field amount = 130 producer = SPR }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SPR } requested_factories = 3 progress = 0.05 efficiency = 28 }
+  add_equipment_production = { equipment = { type = y10e_field creator = SPR } requested_factories = 2 progress = 0.05 efficiency = 28 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 11 producer = SPR }
+ }
+ if = {
+  limit = { tag = SUD }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = SUD }
+  load_oob = "alpha_SUD"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1068 producer = SUD }
+ }
+ if = {
+  limit = { tag = SWE }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_engineering_6 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_14 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_naval_cruiser_1 = 1 ww1_naval_dd_1 = 1 ww1_naval_sub_1 = 1 ww1_naval_support_armor_1 = 1 ww1_naval_support_engine_1 = 1 ww1_naval_support_fire_control_1 = 1 ww1_naval_support_guns_1 = 1 ww1_naval_support_torpedo_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 52 producer = SWE }
+  load_oob = "alpha_SWE"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 356 producer = SWE }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 1010 producer = SWE }
+  add_equipment_to_stockpile = { type = y10e_field amount = 39 producer = SWE }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = SWE } requested_factories = 3 progress = 0.05 efficiency = 32 }
+  add_equipment_production = { equipment = { type = y10e_field creator = SWE } requested_factories = 1 progress = 0.05 efficiency = 32 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 7 producer = SWE }
+ }
+ if = {
+  limit = { tag = SWI }
+  set_research_slots = 3
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_artillery_2 = 1 ww1_engineering_1 = 1 ww1_engineering_5 = 1 ww1_industry_1 = 1 ww1_industry_10 = 1 ww1_industry_2 = 1 ww1_industry_9 = 1 ww1_infantry_1 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = SWI }
+  load_oob = "alpha_SWI"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 144 producer = SWI }
+  add_equipment_to_stockpile = { type = y10e_rifle1 amount = 504 producer = SWI }
+  add_equipment_to_stockpile = { type = y10e_field amount = 8 producer = SWI }
+  add_equipment_production = { equipment = { type = y10e_rifle1 creator = SWI } requested_factories = 2 progress = 0.05 efficiency = 32 }
+  add_equipment_production = { equipment = { type = y10e_field creator = SWI } requested_factories = 1 progress = 0.05 efficiency = 32 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 producer = SWI }
+ }
+ if = {
+  limit = { tag = TIB }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 0 producer = TIB }
+  load_oob = "alpha_TIB"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1867 producer = TIB }
+ }
+ if = {
+  limit = { tag = UAE }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = UAE }
+  load_oob = "alpha_UAE"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 426 producer = UAE }
+ }
+ if = {
+  limit = { tag = URG }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = URG }
+  load_oob = "alpha_URG"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 451 producer = URG }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = URG } requested_factories = 1 progress = 0.05 efficiency = 25 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = URG }
+ }
+ if = {
+  limit = { tag = VEN }
+  set_research_slots = 2
+  set_technology = { basic_train = 1 infantry_weapons = 1 ww1_engineering_5 = 1 ww1_support_1 = 1 ww1_support_4 = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = VEN }
+  load_oob = "alpha_VEN"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1023 producer = VEN }
+  add_equipment_production = { equipment = { type = infantry_equipment_0 creator = VEN } requested_factories = 1 progress = 0.05 efficiency = 22 }
+  add_equipment_to_stockpile = { type = train_equipment_1 amount = 2 producer = VEN }
+ }
+ if = {
+  limit = { tag = YEM }
+  set_research_slots = 2
+  set_technology = { infantry_weapons = 1 ww1_support_8 = 1 popup = no }
+  add_ideas = { volunteer_only civilian_economy }
+  add_equipment_to_stockpile = { type = convoy_1 amount = 4 producer = YEM }
+  load_oob = "alpha_YEM"
+  add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1439 producer = YEM }
+ }
+}

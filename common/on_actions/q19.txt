@@ -1,0 +1,372 @@
+on_actions = {
+    on_daily_CHI = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = q19_active
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  } NOT = { country_exists = QRP  } 1036 = { is_owned_and_controlled_by = CHI } OR = { AND = { NOT = { has_country_flag = qlx_reform  } check_variable = { q19_pressure > 99 } }  check_variable = { q19_crisis > 99 } AND = { NOT = { has_country_flag = qlx_reform  } has_country_flag = q19_early  }   }
+                    }
+                    q19_rising = yes
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  } NOT = { has_country_flag = q19_vassal  } check_variable = { q19_threat > 99 } OR = { 614 = { is_owned_and_controlled_by = CHI } 1039 = { is_owned_and_controlled_by = CHI } 597 = { is_owned_and_controlled_by = CHI } 1038 = { is_owned_and_controlled_by = CHI } 1095 = { is_owned_and_controlled_by = CHI } 607 = { is_owned_and_controlled_by = CHI } }
+                    }
+                    q19_rebel = yes
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_war QRP = { controls_state = 1035 } NOT = { has_country_flag = q19_nanjing  }
+                    }
+                    set_country_flag = q19_nanjing QRP = {
+                        country_event = { id = q19.3 }
+                    }
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_war NOT = { has_country_flag = q19_rebels  } has_war_with = QRP NOT = { has_country_flag = q19_talk  } OR = { AND = { is_ai = yes is_historical_focus_on = yes  } surrender_progress > 0.4 }
+                    }
+                    set_country_flag = q19_talk country_event = { id = q19.10 }
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_war NOT = { country_exists = QRP  }
+                    }
+                    q19_win = yes
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_rebels NOT = { country_exists = QBY  }
+                    }
+                    q19_safe = yes
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_mission_ENG OR = { has_war_with = ENG NOT = { country_exists = ENG } }
+                    }
+                    remove_ideas = q19_mission_ENG clr_country_flag = q19_busy
+                }
+                if = {
+                    limit = {
+                        has_war_with = ENG NOT = { has_country_flag = q19_paid_ENG  }
+                    }
+                    q19_pay_ENG = yes
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_mission_FRA OR = { has_war_with = FRA NOT = { country_exists = FRA } }
+                    }
+                    remove_ideas = q19_mission_FRA clr_country_flag = q19_busy
+                }
+                if = {
+                    limit = {
+                        has_war_with = FRA NOT = { has_country_flag = q19_paid_FRA  }
+                    }
+                    q19_pay_FRA = yes
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_mission_GER OR = { has_war_with = GER NOT = { country_exists = GER } }
+                    }
+                    remove_ideas = q19_mission_GER clr_country_flag = q19_busy
+                }
+                if = {
+                    limit = {
+                        has_war_with = GER NOT = { has_country_flag = q19_paid_GER  }
+                    }
+                    q19_pay_GER = yes
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_mission_JAP OR = { has_war_with = JAP NOT = { country_exists = JAP } }
+                    }
+                    remove_ideas = q19_mission_JAP clr_country_flag = q19_busy
+                }
+                if = {
+                    limit = {
+                        has_war_with = JAP NOT = { has_country_flag = q19_paid_JAP  }
+                    }
+                    q19_pay_JAP = yes
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_mission_SOV OR = { has_war_with = SOV NOT = { country_exists = SOV } }
+                    }
+                    remove_ideas = q19_mission_SOV clr_country_flag = q19_busy
+                }
+                if = {
+                    limit = {
+                        has_war_with = SOV NOT = { has_country_flag = q19_paid_SOV  }
+                    }
+                    q19_pay_SOV = yes
+                }
+                if = {
+                    limit = {
+                        has_war_with = USA NOT = { has_country_flag = q19_paid_USA  }
+                    }
+                    q19_pay_USA = yes
+                }
+                if = {
+                    limit = {
+                        has_war_with = ITA NOT = { has_country_flag = q19_paid_ITA  }
+                    }
+                    q19_pay_ITA = yes
+                }
+                if = {
+                    limit = {
+                        has_war_with = AUS NOT = { has_country_flag = q19_paid_AUS  }
+                    }
+                    q19_pay_AUS = yes
+                }
+                if = {
+                    limit = {
+                        NOT = { has_country_flag = qlx_reform  } GER = { has_war_with = FRA } NOT = { has_country_flag = q19_ww  }
+                    }
+                    set_country_flag = q19_ww country_event = { id = q19.90 }
+                }
+                if = {
+                    limit = {
+                        GER = { has_war_with = FRA } OR = { has_completed_focus = qlx_f31 has_completed_focus = qlx_f36 AND = { has_country_flag = q19_absolute has_country_flag = q19_willing  }  }  NOT = { has_country_flag = q19_invites  } NOT = { has_country_flag = q19_war  }
+                    }
+                    set_country_flag = q19_invites country_event = { id = q19.91 days = 1 } country_event = { id = q19.92 days = 15 } country_event = { id = q19.93 days = 22 }
+                }
+                if = {
+                    limit = {
+                        has_idea = q19_labor NOT = { GER = { has_war_with = FRA }  }
+                    }
+                    remove_ideas = q19_labor
+                }
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_active NOT = { has_country_flag = q19_war  } NOT = { has_country_flag = q19_won  }
+                    }
+                    if = { limit = { has_completed_focus = qlx_f07  } add_to_variable = { q19_crisis = 1 } } else = { add_to_variable = { q19_crisis = 3 } }  if = {
+                        limit = {
+                            is_ai = yes NOT = { has_country_flag = qlx_reform  } is_historical_focus_on = yes date > 1911.9.30 NOT = { has_country_flag = q19_rail_crisis  }
+                        }
+                        set_country_flag = q19_rail_crisis country_event = { id = q19.5 }
+                    }
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  } NOT = { has_country_flag = q19_vassal  }
+                    }
+                    add_to_variable = { q19_threat = 2 }
+                }
+                q19_refresh = yes
+            }
+        }
+    }
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+                    tag = QBY CHI = { has_country_flag = q19_active has_country_flag = q19_rebels has_war_with = QBY } FROM = { tag = CHI }
+                }
+                CHI = { annex_country = { target = QBY transfer_troops = yes } q19_safe = yes }
+            }
+            if = {
+                limit = {
+                    tag = QRP FROM = { tag = CHI } CHI = { has_country_flag = q19_active has_country_flag = q19_war  }
+                }
+                CHI = { annex_country = { target = QRP transfer_troops = yes } q19_win = yes }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = QRP }
+                }
+                if = {
+                    limit = {
+                        has_country_flag = q19_vassal
+                    }
+                    QRP = { annex_country = { target = QBY transfer_troops = yes }  }
+                }
+                q19_end = yes QRP = { set_rule = { can_join_factions = yes } annex_country = { target = CHI transfer_troops = yes }  every_owned_state = { limit = { is_core_of = CHI } add_core_of = QRP } }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = QBY }
+                }
+                q19_end = yes QBY = { set_rule = { can_join_factions = yes } annex_country = { target = CHI transfer_troops = yes } load_focus_tree = { tree = generic_focus keep_completed = no }  }
+            }
+        }
+    }
+    on_war_relation_added = {
+        effect = {
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = ENG }
+                }
+                q19_pay_ENG = yes if = {
+                    limit = {
+                        has_idea = q19_mission_ENG
+                    }
+                    remove_ideas = q19_mission_ENG clr_country_flag = q19_busy
+                }
+            }
+            if = {
+                limit = {
+                    tag = ENG FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_ENG = yes if = {
+                        limit = {
+                            has_idea = q19_mission_ENG
+                        }
+                        remove_ideas = q19_mission_ENG clr_country_flag = q19_busy
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = FRA }
+                }
+                q19_pay_FRA = yes if = {
+                    limit = {
+                        has_idea = q19_mission_FRA
+                    }
+                    remove_ideas = q19_mission_FRA clr_country_flag = q19_busy
+                }
+            }
+            if = {
+                limit = {
+                    tag = FRA FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_FRA = yes if = {
+                        limit = {
+                            has_idea = q19_mission_FRA
+                        }
+                        remove_ideas = q19_mission_FRA clr_country_flag = q19_busy
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = GER }
+                }
+                q19_pay_GER = yes if = {
+                    limit = {
+                        has_idea = q19_mission_GER
+                    }
+                    remove_ideas = q19_mission_GER clr_country_flag = q19_busy
+                }
+            }
+            if = {
+                limit = {
+                    tag = GER FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_GER = yes if = {
+                        limit = {
+                            has_idea = q19_mission_GER
+                        }
+                        remove_ideas = q19_mission_GER clr_country_flag = q19_busy
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = JAP }
+                }
+                q19_pay_JAP = yes if = {
+                    limit = {
+                        has_idea = q19_mission_JAP
+                    }
+                    remove_ideas = q19_mission_JAP clr_country_flag = q19_busy
+                }
+            }
+            if = {
+                limit = {
+                    tag = JAP FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_JAP = yes if = {
+                        limit = {
+                            has_idea = q19_mission_JAP
+                        }
+                        remove_ideas = q19_mission_JAP clr_country_flag = q19_busy
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = SOV }
+                }
+                q19_pay_SOV = yes if = {
+                    limit = {
+                        has_idea = q19_mission_SOV
+                    }
+                    remove_ideas = q19_mission_SOV clr_country_flag = q19_busy
+                }
+            }
+            if = {
+                limit = {
+                    tag = SOV FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_SOV = yes if = {
+                        limit = {
+                            has_idea = q19_mission_SOV
+                        }
+                        remove_ideas = q19_mission_SOV clr_country_flag = q19_busy
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = USA }
+                }
+                q19_pay_USA = yes
+            }
+            if = {
+                limit = {
+                    tag = USA FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_USA = yes
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = ITA }
+                }
+                q19_pay_ITA = yes
+            }
+            if = {
+                limit = {
+                    tag = ITA FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_ITA = yes
+                }
+            }
+            if = {
+                limit = {
+                    tag = CHI has_country_flag = q19_active FROM = { tag = AUS }
+                }
+                q19_pay_AUS = yes
+            }
+            if = {
+                limit = {
+                    tag = AUS FROM = { tag = CHI has_country_flag = q19_active  }
+                }
+                FROM = {
+                    q19_pay_AUS = yes
+                }
+            }
+        }
+    }
+}

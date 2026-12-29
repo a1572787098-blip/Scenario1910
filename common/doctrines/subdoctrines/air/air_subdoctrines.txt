@@ -1,0 +1,266 @@
+# Scenario1910 空军子学说（12 个，每轨道 3 个互斥）
+
+dogfighting = {
+    track = fighter_aircraft
+    name = S1910_SD_DOGFIGHTING
+    description = S1910_SD_DOGFIGHTING_DESC
+    icon = GFX_doctrine_air_skirmish_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_fighter = { air_agility = 0.10 }
+
+    rewards = {
+        air_combat_drills = { category_fighter = { air_agility = 0.05 } }
+        deflection_shooting = { air_superiority_efficiency = 0.05 }
+        formation_combat = { category_fighter = { air_agility = 0.05 } }
+        aerial_marksmanship = { air_interception_detect_factor = 0.05 }
+        dogfight_mastery = { category_fighter = { air_agility = 0.05 } air_superiority_efficiency = 0.05 }
+    }
+}
+
+ace_pilots = {
+    track = fighter_aircraft
+    name = S1910_SD_ACE_PILOTS
+    description = S1910_SD_ACE_PILOTS_DESC
+    icon = GFX_doctrine_forward_interception_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_ace_generation_chance_factor = 0.10
+
+    rewards = {
+        ace_cultivation = { air_ace_generation_chance_factor = 0.05 }
+        squadron_tactics = { air_mission_xp_gain_factor = 0.05 }
+        elite_training = { air_ace_generation_chance_factor = 0.05 }
+        combat_experience = { air_mission_xp_gain_factor = 0.05 }
+        ace_mastery = { air_ace_generation_chance_factor = 0.05 air_mission_xp_gain_factor = 0.05 }
+    }
+}
+
+fighter_escort = {
+    track = fighter_aircraft
+    name = S1910_SD_FIGHTER_ESCORT
+    description = S1910_SD_FIGHTER_ESCORT_DESC
+    icon = GFX_doctrine_escort_relay_system_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_escort_efficiency = 0.10
+
+    rewards = {
+        escort_relay = { air_escort_efficiency = 0.05 }
+        bomber_protection = { air_escort_efficiency = 0.05 }
+        fighter_coverage = { air_superiority_detect_factor = 0.05 }
+        long_range_escort = { air_escort_efficiency = 0.05 }
+        escort_mastery = { air_escort_efficiency = 0.05 air_superiority_detect_factor = 0.05 }
+    }
+}
+
+close_air_support = {
+    track = strike_aircraft
+    name = S1910_SD_CLOSE_AIR_SUPPORT
+    description = S1910_SD_CLOSE_AIR_SUPPORT_DESC
+    icon = GFX_doctrine_low_echelon_support_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_cas_efficiency = 0.10
+
+    rewards = {
+        ground_coordination = { air_cas_efficiency = 0.05 }
+        frontline_support = { army_bonus_air_superiority_factor = 0.05 }
+        attack_strafing = { air_cas_efficiency = 0.05 }
+        infantry_support = { army_bonus_air_superiority_factor = 0.05 }
+        cas_mastery = { air_cas_efficiency = 0.05 army_bonus_air_superiority_factor = 0.05 }
+    }
+}
+
+ground_strafing = {
+    track = strike_aircraft
+    name = S1910_SD_GROUND_STRAFING
+    description = S1910_SD_GROUND_STRAFING_DESC
+    icon = GFX_doctrine_combat_unit_destruction_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_cas = { air_agility = 0.10 }
+
+    rewards = {
+        low_altitude_attacks = { category_cas = { air_agility = 0.05 } }
+        machine_gun_pass = { air_cas_present_factor = 0.05 }
+        target_destruction = { air_cas_efficiency = 0.05 }
+        strafing_discipline = { category_cas = { air_agility = 0.05 } }
+        strafing_mastery = { category_cas = { air_agility = 0.05 } air_cas_efficiency = 0.05 }
+    }
+}
+
+air_interdiction = {
+    track = strike_aircraft
+    name = S1910_SD_AIR_INTERDICTION
+    description = S1910_SD_AIR_INTERDICTION_DESC
+    icon = GFX_doctrine_hunt_and_destroy_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_nav_efficiency = 0.10
+
+    rewards = {
+        railway_bombing = { air_nav_efficiency = 0.05 }
+        convoy_strike = { air_nav_efficiency = 0.05 }
+        rear_area_attacks = { air_cas_efficiency = 0.05 }
+        supply_disruption = { air_nav_efficiency = 0.05 }
+        interdiction_mastery = { air_nav_efficiency = 0.05 air_cas_efficiency = 0.05 }
+    }
+}
+
+tactical_recon = {
+    track = medium_aircraft
+    name = S1910_SD_TACTICAL_RECON
+    description = S1910_SD_TACTICAL_RECON_DESC
+    icon = GFX_doctrine_home_defence_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_superiority_detect_factor = 0.10
+
+    rewards = {
+        photo_recon = { air_superiority_detect_factor = 0.05 }
+        front_observation = { army_bonus_air_superiority_factor = 0.05 }
+        aerial_mapping = { air_superiority_detect_factor = 0.05 }
+        intelligence_flights = { air_interception_detect_factor = 0.05 }
+        recon_mastery = { air_superiority_detect_factor = 0.05 army_bonus_air_superiority_factor = 0.05 }
+    }
+}
+
+artillery_spotting = {
+    track = medium_aircraft
+    name = S1910_SD_ARTILLERY_SPOTTING
+    description = S1910_SD_ARTILLERY_SPOTTING_DESC
+    icon = GFX_doctrine_ground_support_integration_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    army_bonus_air_superiority_factor = 0.10
+
+    rewards = {
+        observation_balloons = { army_bonus_air_superiority_factor = 0.05 }
+        artillery_correction = { army_bonus_air_superiority_factor = 0.05 }
+        fire_adjustment = { air_cas_efficiency = 0.05 }
+        wireless_spotting = { army_bonus_air_superiority_factor = 0.05 }
+        spotting_mastery = { army_bonus_air_superiority_factor = 0.05 air_cas_efficiency = 0.05 }
+    }
+}
+
+multirole_aircraft = {
+    track = medium_aircraft
+    name = S1910_SD_MULTIROLE_AIRCRAFT
+    description = S1910_SD_MULTIROLE_AIRCRAFT_DESC
+    icon = GFX_doctrine_air_offense_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    tac_bomber = { air_bombing = 0.10 }
+
+    rewards = {
+        two_seat_tactics = { tac_bomber = { air_bombing = 0.05 } }
+        bombing_flexibility = { tac_bomber = { air_bombing = 0.05 } }
+        fighter_bomber = { category_heavy_fighter = { air_agility = 0.05 } }
+        versatile_airframes = { air_mission_xp_gain_factor = 0.05 }
+        multirole_mastery = { tac_bomber = { air_bombing = 0.05 } category_heavy_fighter = { air_agility = 0.05 } }
+    }
+}
+
+zeppelin_bombing = {
+    track = heavy_aircraft
+    name = S1910_SD_ZEPPELIN_BOMBING
+    description = S1910_SD_ZEPPELIN_BOMBING_DESC
+    icon = GFX_doctrine_night_bombing_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_strategic_bomber_bombing_factor = 0.10
+    strategic_bomb_visibility = -0.10
+
+    rewards = {
+        airship_raids = { air_strategic_bomber_bombing_factor = 0.05 }
+        night_raids = { strategic_bomb_visibility = -0.10 }
+        terror_bombing = { air_strategic_bomber_bombing_factor = 0.05 }
+        high_altitude_approach = { strategic_bomb_visibility = -0.10 }
+        zeppelin_mastery = { air_strategic_bomber_bombing_factor = 0.05 strategic_bomb_visibility = -0.10 }
+    }
+}
+
+city_bombing = {
+    track = heavy_aircraft
+    name = S1910_SD_CITY_BOMBING
+    description = S1910_SD_CITY_BOMBING_DESC
+    icon = GFX_doctrine_keypoint_bombing_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_strategic_bomber_bombing_factor = 0.15
+
+    rewards = {
+        urban_bombardment = { air_strategic_bomber_bombing_factor = 0.05 }
+        target_marking = { air_strategic_bomber_bombing_factor = 0.05 }
+        morale_bombing = { air_strategic_bomber_bombing_factor = 0.05 }
+        navigation_aids = { air_mission_xp_gain_factor = 0.05 }
+        city_bombing_mastery = { air_strategic_bomber_bombing_factor = 0.05 air_mission_xp_gain_factor = 0.05 }
+    }
+}
+
+industrial_bombing = {
+    track = heavy_aircraft
+    name = S1910_SD_INDUSTRIAL_BOMBING
+    description = S1910_SD_INDUSTRIAL_BOMBING_DESC
+    icon = GFX_doctrine_logistical_bombing_medium
+    xp_cost = 100
+    xp_type = air
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    air_strategic_bomber_defence_factor = 0.10
+
+    rewards = {
+        factory_targeting = { air_strategic_bomber_bombing_factor = 0.05 }
+        transport_bombing = { air_strategic_bomber_bombing_factor = 0.05 }
+        bomber_formations = { air_strategic_bomber_defence_factor = 0.05 }
+        daylight_precision = { air_strategic_bomber_bombing_factor = 0.05 }
+        industrial_mastery = { air_strategic_bomber_bombing_factor = 0.05 air_strategic_bomber_defence_factor = 0.05 }
+    }
+}

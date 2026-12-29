@@ -1,0 +1,197 @@
+# Scenario1910 陆军步兵轨道子学说（6 个，互斥）
+
+deep_trench_system = {
+    track = infantry
+    name = S1910_SD_DEEP_TRENCH_SYSTEM
+    description = S1910_SD_DEEP_TRENCH_SYSTEM_DESC
+    icon = GFX_doctrine_great_war_infantry_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_light_infantry = { defense = 0.10 }
+    dig_in_speed_factor = 0.10
+
+    rewards = {
+        zigzag_trenches = {
+            dig_in_speed_factor = 0.05
+        }
+        communication_trenches = {
+            category_light_infantry = { defense = 0.05 }
+        }
+        fire_step = {
+            category_light_infantry = { entrenchment = 0.10 }
+        }
+        overhead_cover = {
+            category_light_infantry = { defense = 0.05 entrenchment = 0.10 }
+        }
+        redoubt_network = {
+            max_dig_in_factor = 0.05
+            dig_in_speed_factor = 0.10
+        }
+    }
+}
+
+infantry_assault_group = {
+    track = infantry
+    name = S1910_SD_INFANTRY_ASSAULT_GROUP
+    description = S1910_SD_INFANTRY_ASSAULT_GROUP_DESC
+    icon = GFX_doctrine_assault_infantry_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_light_infantry = { soft_attack = 0.10 breakthrough = 0.05 }
+
+    rewards = {
+        fire_and_movement = {
+            category_light_infantry = { soft_attack = 0.05 }
+        }
+        infiltration_training = {
+            category_light_infantry = { breakthrough = 0.05 }
+        }
+        assault_detachments = {
+            category_light_infantry = { soft_attack = 0.05 breakthrough = 0.05 }
+        }
+        storm_battalions = {
+            category_light_infantry = { max_organisation = 5 }
+        }
+        assault_group_mastery = {
+            category_light_infantry = { soft_attack = 0.05 breakthrough = 0.05 max_organisation = 5 }
+        }
+    }
+}
+
+war_on_horseback = {
+    track = infantry
+    name = S1910_SD_WAR_ON_HORSEBACK
+    description = S1910_SD_WAR_ON_HORSEBACK_DESC
+    icon = GFX_doctrine_mounted_infantry_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_cavalry = { breakthrough = 0.10 soft_attack = 0.05 }
+
+    rewards = {
+        cavalry_drill = {
+            category_cavalry = { soft_attack = 0.05 }
+        }
+        mounted_infantry_tactics = {
+            category_cavalry = { breakthrough = 0.10 }
+        }
+        horse_artillery = {
+            category_cavalry = { soft_attack = 0.05 }
+        }
+        scouting_tradition = {
+            category_cavalry = { max_organisation = 5 }
+        }
+        horse_mastery = {
+            category_cavalry = { breakthrough = 0.10 max_organisation = 5 }
+        }
+    }
+}
+
+dispersed_combat_formation = {
+    track = infantry
+    name = S1910_SD_DISPERSED_COMBAT_FORMATION
+    description = S1910_SD_DISPERSED_COMBAT_FORMATION_DESC
+    icon = GFX_doctrine_dispersed_operations_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_light_infantry = { defense = 0.05 }
+    org_loss_when_moving = -0.10
+
+    rewards = {
+        open_order = {
+            category_light_infantry = { defense = 0.05 }
+        }
+        squad_tactics = {
+            category_light_infantry = { max_organisation = 5 }
+        }
+        fire_discipline = {
+            category_light_infantry = { soft_attack = 0.05 }
+        }
+        fieldcraft = {
+            category_light_infantry = { defense = 0.05 }
+        }
+        dispersed_mastery = {
+            category_light_infantry = { max_organisation = 5 soft_attack = 0.05 }
+        }
+    }
+}
+
+national_armed_system = {
+    track = infantry
+    name = S1910_SD_NATIONAL_ARMED_SYSTEM
+    description = S1910_SD_NATIONAL_ARMED_SYSTEM_DESC
+    icon = GFX_doctrine_irregulars_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_light_infantry = { defense = 0.05 }
+    conscription_factor = 0.02
+
+    rewards = {
+        militia_training = {
+            category_light_infantry = { defense = 0.05 }
+        }
+        mass_conscription = {
+            category_light_infantry = { supply_consumption = -0.02 }
+        }
+        peoples_army = {
+            category_light_infantry = { max_organisation = 5 }
+        }
+        total_war = {
+            category_light_infantry = { soft_attack = 0.05 }
+        }
+        national_armed_mastery = {
+            category_light_infantry = { defense = 0.05 max_organisation = 5 }
+        }
+    }
+}
+
+professional_military = {
+    track = infantry
+    name = S1910_SD_PROFESSIONAL_MILITARY
+    description = S1910_SD_PROFESSIONAL_MILITARY_DESC
+    icon = GFX_doctrine_mission_type_tactics_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_light_infantry = { max_organisation = 5 }
+
+    rewards = {
+        nco_corps = {
+            category_light_infantry = { max_organisation = 5 }
+        }
+        drill_regulation = {
+            category_light_infantry = { defense = 0.05 }
+        }
+        professional_cadre = {
+            category_light_infantry = { soft_attack = 0.05 }
+        }
+        veteran_tradition = {
+            category_light_infantry = { max_organisation = 5 }
+        }
+        professional_mastery = {
+            category_light_infantry = { defense = 0.05 soft_attack = 0.05 }
+        }
+    }
+}

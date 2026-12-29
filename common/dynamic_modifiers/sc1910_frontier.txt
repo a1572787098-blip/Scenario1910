@@ -1,0 +1,27 @@
+sc1910_league = {
+ icon = GFX_idea_unknown
+ enable = { is_owned_by = CHI }
+ remove_trigger = { NOT = { is_owned_by = CHI } }
+ local_manpower = -0.10
+}
+
+sc1910_khalkha = {
+ icon = GFX_idea_unknown
+ enable = { is_owned_by = CHI }
+ remove_trigger = { NOT = { is_owned_by = CHI } }
+ local_manpower = -0.35
+}
+
+sc1910_uriankhai = {
+ icon = GFX_idea_unknown
+ enable = { is_owned_by = CHI }
+ remove_trigger = { NOT = { is_owned_by = CHI } }
+ local_manpower = -0.45
+}
+
+sc1910_kokonor = {
+ icon = GFX_idea_unknown
+ enable = { is_owned_by = CHI }
+ remove_trigger = { NOT = { is_owned_by = CHI } }
+ local_manpower = -0.20
+}

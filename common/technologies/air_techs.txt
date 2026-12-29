@@ -1,0 +1,1852 @@
+technologies = {
+	
+	early_transport_plane = {
+		enable_equipments = {
+			transport_plane_equipment_1
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1933
+		
+		
+		categories = {
+			air_equipment
+			transport_planes_cat
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = { modifier = { factor = 0 date < 1933.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	improved_transport_plane = {
+		enable_equipments = {
+			transport_plane_equipment_2
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			air_equipment
+			transport_planes_cat
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	strategic_airlifter = {
+		enable_equipments = {
+			transport_plane_equipment_3
+		}
+		
+		research_cost = 2
+		start_year = 1945
+		
+		
+		categories = {
+			air_equipment
+			transport_planes_cat
+		}
+		special_project_specialization = { specialization_air }
+		ai_will_do = { modifier = { factor = 0 date < 1945.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	early_fighter = {
+		enable_equipments = {
+			fighter_equipment_0
+		}
+	
+		
+
+
+		
+		
+		
+		research_cost = 2
+		start_year = 1933
+		
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+
+		}
+		special_project_specialization = { specialization_air }
+		
+		sub_technologies = {
+			cv_early_fighter
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1933.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_early_fighter = {
+		enable_equipments = {
+			cv_fighter_equipment_0
+		}
+	
+		research_cost = 1.0 
+		start_year = 1933
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1.5
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = fighter1
+					is_researching_technology = fighter1
+				}
+			}
+			modifier = {
+				factor = 3
+				has_navy_size = { type = carrier size > 3 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	fighter1 = {
+		enable_equipments = {
+			fighter_equipment_1
+			
+		}	
+		
+		
+		research_cost = 2
+		start_year = 1936
+
+		
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		sub_technologies = {
+			cv_fighter1
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 4
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1937.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1938.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1939.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1940.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_fighter1 = {
+		enable_equipments = {
+			cv_fighter_equipment_1
+		}
+	
+		research_cost = 1 
+		start_year = 1936
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 2
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = fighter2
+					is_researching_technology = fighter2
+				}
+			}
+
+			modifier = {
+				factor = 2.5
+				has_navy_size = { type = carrier size > 3 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	fighter2 = {
+		enable_equipments = {
+			fighter_equipment_2
+			
+		}
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_jet_engine	
+			}
+		}			
+		
+				
+
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		sub_technologies = {
+			cv_fighter2
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 4
+			
+			modifier = {
+				factor = 4
+				is_major = yes
+			}
+
+			modifier = {
+				factor = 0
+				original_tag = GER
+				date < "1941.1.1"
+			}
+
+			modifier = {
+				factor = 1.2
+				date > "1941.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1942.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1943.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1944.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_fighter2 = {
+		enable_equipments = {
+			cv_fighter_equipment_2
+		}
+	
+		research_cost = 1.0 
+		start_year = 1940
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 2.5
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 10
+				AND = {
+					is_historical_focus_on = yes
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				date > "1941.6.1"
+			}
+
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = fighter3
+					is_researching_technology = fighter3
+				}
+			}
+			modifier = {
+				factor = 2.5
+				has_navy_size = { type = carrier size > 3 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	fighter3 = {
+		enable_equipments = {
+			fighter_equipment_3
+			
+		}
+		
+		
+		
+		research_cost = 2
+		start_year = 1944
+
+		
+		
+		categories = {
+			light_air
+			light_fighter
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		sub_technologies = {
+			cv_fighter3
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 4
+			
+			modifier = {
+				factor = 4
+				is_major = yes
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1945.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1946.1.1"
+			}
+			
+			modifier = {
+				factor = 1.2
+				date > "1947.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				date > "1948.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_fighter3 = {
+		enable_equipments = {
+			cv_fighter_equipment_3
+		}
+	
+		research_cost = 1.0 
+		start_year = 1944
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_light_fighter_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 2
+				tag = JAP
+			}
+			modifier = {
+				factor = 1.5
+				date > "1945.1.1"
+			}
+			modifier = {
+				factor = 2.5
+				has_navy_size = { type = carrier size > 3 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	jet_fighter1 = {
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_axial_jet_engine	
+			}
+		}
+		enable_equipments = {
+			jet_fighter_equipment_1
+		}
+			
+		
+
+		
+
+		is_special_project_tech = yes
+		research_cost = 2
+		start_year = 1945
+
+		
+		
+		categories = {
+			light_air
+			jet_technology
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+
+		ai_will_do = { modifier = { factor = 0 date < 1945.1.1 } 
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				tag = GER
+				factor = 2
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	jet_fighter2 = {
+		
+
+		enable_equipments = {
+			jet_fighter_equipment_2
+		}
+		
+		research_cost = 2
+		start_year = 1950
+
+		
+		
+		categories = {
+			light_air
+			jet_technology
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes		
+		ai_will_do = { modifier = { factor = 0 date < 1950.1.1 } 
+			factor = 1
+		}
+	
+allow = { always = no }
+	}
+
+	supersonic_fighter1 = {
+		allow_branch = {
+			has_dlc = "Gotterdammerung"		
+		}
+
+		
+		enable_equipments = {
+			supersonic_fighter_equipment_1
+		}
+		
+		research_cost = 2
+		start_year = 1950
+		
+		categories = {
+			light_air
+			jet_technology
+			mio_cat_all_light_fighter_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes		
+		ai_will_do = {
+			factor = 0
+		}
+	
+allow = { always = no }
+	}
+	
+	
+	CAS1 = {
+		enable_equipments = {
+			CAS_equipment_1
+		}	
+		
+		
+		research_cost = 2
+		start_year = 1936
+
+		
+		
+		sub_technologies = {
+			cv_CAS1
+		}
+		
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+			mio_cat_all_cas_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+			
+			modifier = {
+				factor = 100
+				tag = SOV
+			}
+			modifier = {
+				has_war_with = GER
+				tag = SOV
+				factor = 2
+			}
+
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_CAS1 = {
+		enable_equipments = {
+			cv_CAS_equipment_1
+		}
+	
+		research_cost = 1.0 
+		start_year = 1936
+		
+		categories = {
+			naval_air
+			air_equipment
+			cas_bomber
+			mio_cat_all_cas_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = CAS2
+					is_researching_technology = CAS2
+				}
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	CAS2 = {
+		enable_equipments = {
+			CAS_equipment_2
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1940
+
+		
+		
+		sub_technologies = {
+			cv_CAS2
+		}
+		
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+			mio_cat_all_cas_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 400
+					type = cas
+				}
+				factor = 3
+			}
+
+			modifier = {
+				factor = 2
+				OR = {
+					has_war_with = GER
+					has_war_with = SOV
+				}
+			}
+			
+			modifier = {
+				factor = 3
+				tag = SOV
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_CAS2 = {
+		enable_equipments = {
+			cv_CAS_equipment_2
+		}
+	
+		research_cost = 1.0 
+		start_year = 1940
+		
+		categories = {
+			naval_air
+			air_equipment
+			cas_bomber
+			mio_cat_all_cas_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = CAS3
+					is_researching_technology = CAS3
+				}
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	CAS3 = {
+		enable_equipments = {
+			CAS_equipment_3
+		}
+		
+		
+		
+		research_cost = 2
+		start_year = 1944
+		
+		
+		sub_technologies = {
+			cv_CAS3
+		}
+		
+		categories = {
+			light_air
+			cas_bomber
+			air_equipment
+			mio_cat_all_cas_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = cas
+				}
+				factor = 3
+			}
+			modifier = {
+				factor = 2
+				OR = {
+					has_war_with = GER
+					has_war_with = SOV
+				}
+			}
+			modifier = {
+				factor = 2
+				tag = SOV
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_CAS3 = {
+		enable_equipments = {
+			cv_CAS_equipment_3
+		}
+	
+		research_cost = 1.0 
+		start_year = 1944
+		
+		categories = {
+			naval_air
+			air_equipment
+			cas_bomber
+			mio_cat_all_cas_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	naval_bomber1 = {
+		enable_equipments = {
+			nav_bomber_equipment_1
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1936
+		
+		
+		sub_technologies = {
+			cv_naval_bomber1
+		}
+		
+		categories = {
+			naval_air
+			naval_bomber
+			air_equipment
+			mio_cat_all_naval_bomber_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+			modifier = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = USA
+					has_war_with = JAP
+				}
+				factor = 3
+			}
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 5
+				tag = JAP
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_naval_bomber1 = {
+		enable_equipments = {
+			cv_nav_bomber_equipment_1
+		}
+	
+		research_cost = 1.0 
+		start_year = 1936
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_naval_bomber_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 0
+				OR = {
+					has_tech = naval_bomber2
+					is_researching_technology = naval_bomber2
+				}
+			}
+			modifier = {
+				factor = 2.5
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	naval_bomber2 = {
+		enable_equipments = {
+			nav_bomber_equipment_2
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1940
+		
+		
+		sub_technologies = {
+			cv_naval_bomber2
+		}
+		
+		categories = {
+			naval_air
+			air_equipment
+			naval_bomber
+			mio_cat_all_naval_bomber_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1.5
+			modifier = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = USA
+					has_war_with = JAP
+				}
+				factor = 3
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = naval_bomber
+				}
+				factor = 1.5
+			}
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 5
+				tag = JAP
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_naval_bomber2 = {
+		enable_equipments = {
+			cv_nav_bomber_equipment_2
+		}
+	
+		research_cost = 1.0 
+		start_year = 1940
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_naval_bomber_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 5 
+			
+		modifier = {
+				factor = 0
+				OR = {
+					has_tech = naval_bomber3
+					is_researching_technology = naval_bomber3
+				}
+			}
+			modifier = {
+				factor = 2.5
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+					has_war_with = ENG
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	naval_bomber3 = {
+		enable_equipments = {
+			nav_bomber_equipment_3
+		}
+		
+		
+		
+		research_cost = 2
+		start_year = 1944
+		
+		
+		sub_technologies = {
+			cv_naval_bomber3
+		}
+		
+		categories = {
+			naval_air
+			naval_bomber
+			air_equipment
+			mio_cat_all_naval_bomber_and_modules
+			mio_cat_all_light_aircraft_and_modules
+		}
+
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1.5
+			modifier = {
+				OR = {
+					has_war_with = ENG
+					has_war_with = USA
+					has_war_with = JAP
+				}
+				factor = 3
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = naval_bomber
+				}
+				factor = 1.5
+			}
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 5
+				tag = JAP
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	cv_naval_bomber3 = {
+		enable_equipments = {
+			cv_nav_bomber_equipment_3
+		}
+	
+		research_cost = 1.0 
+		start_year = 1944
+		
+		categories = {
+			naval_air
+			air_equipment
+			mio_cat_all_naval_bomber_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2.5
+				OR = {
+					tag = USA
+					tag = JAP
+				}
+			}
+			modifier = {
+				factor = 1.5
+				OR = {
+					has_war_with = USA
+					has_war_with = JAP
+				}
+			}
+			modifier = {
+				factor = 2
+				has_navy_size = { type = carrier size > 0 }
+			}
+			modifier = {
+				factor = 0
+				has_navy_size = { type = carrier size < 1 }
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	early_bomber = {
+		enable_equipments = {
+			tac_bomber_equipment_0
+		}
+	
+		
+		
+
+		
+		
+		
+		
+		
+		research_cost = 2
+		start_year = 1933
+		
+		
+		categories = {
+			medium_air
+			tactical_bomber
+			air_equipment
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1933.1.1 } 
+			factor = 1
+		}
+	
+
+allow = { always = no }
+	}
+	
+	heavy_fighter1 = {
+		enable_equipments = {
+			heavy_fighter_equipment_1
+		}	
+		
+		
+		research_cost = 2
+		start_year = 1936
+		
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+		}
+	
+
+allow = { always = no }
+	}
+	
+	heavy_fighter2 = {
+		enable_equipments = {
+			heavy_fighter_equipment_2
+		}
+	
+		
+		
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+		}
+	
+
+allow = { always = no }
+	}
+	
+	heavy_fighter3 = {
+		enable_equipments = {
+			heavy_fighter_equipment_3
+		}
+		
+		
+		
+		
+		
+
+		research_cost = 2
+		start_year = 1944
+		
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_heavy_fighter
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+		}
+	
+
+allow = { always = no }
+	}
+
+	scout_plane1 = {
+		enable_equipments = {
+			scout_plane_equipment_1
+		}
+	
+		
+		allow_branch = { has_dlc = "La Resistance" }
+		research_cost = 2
+		start_year = 1936
+		
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_scout_plane
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				has_war = yes
+				factor = 1.5
+			}
+			modifier = {
+				has_tech = fighter1
+				has_tech = tactical_bomber1
+				has_tech = CAS1
+				factor = 3
+			}
+			modifier = {
+				factor = 4
+				original_tag = GER
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	scout_plane2 = {
+		enable_equipments = {
+			scout_plane_equipment_2
+		}
+		
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			medium_air
+			air_equipment
+			cat_scout_plane
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 2
+			}
+			modifier = {
+				has_war = yes
+				factor = 1.5
+			}
+			modifier = {
+				has_tech = fighter2
+				has_tech = tactical_bomber2
+				has_tech = CAS2
+				factor = 3
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	tactical_bomber1 = {
+		enable_equipments = {
+			tac_bomber_equipment_1
+			
+		}	
+		
+
+		research_cost = 2
+		start_year = 1936
+
+		
+		
+		categories = {
+			medium_air
+			tactical_bomber
+			air_equipment
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1936.1.1"
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = tactical_bomber
+				}
+				factor = 2
+			}
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1938.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				is_major = yes
+				date > "1940.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	tactical_bomber2 = {
+		enable_equipments = {
+			tac_bomber_equipment_2	
+		}
+	
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_jet_engine	
+			}
+		}		
+		on_research_complete = {
+			if = {
+				limit = {
+					has_dlc = "Gotterdammerung"
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_air_bouncing_bomb	
+				}
+			}
+		}
+
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			medium_air
+			tactical_bomber
+			air_equipment
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1940.1.1"
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = tactical_bomber
+				}
+				factor = 2
+			}
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1941.1.1"
+			}
+			
+			modifier = {
+				factor = 5
+				is_major = yes
+				date > "1944.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	tactical_bomber3 = {
+		enable_equipments = {
+			tac_bomber_equipment_3
+		}
+		
+		
+
+		research_cost = 2
+		start_year = 1944
+		
+		
+		categories = {
+			medium_air
+			tactical_bomber
+			air_equipment
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1944.1.1"
+			}
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = tactical_bomber
+				}
+				factor = 2
+			}
+			modifier = {
+				factor = 1.2
+				is_major = yes
+				date > "1945.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	jet_tactical_bomber1 = {
+		
+		on_research_complete = {
+			custom_effect_tooltip = {
+				localization_key = SP_UNLOCK_PROJECT
+				PROJECT = sp_air_axial_jet_engine	
+			}
+		}
+		enable_equipments = {
+			jet_tac_bomber_equipment_1
+		}
+		
+		
+		
+		research_cost = 2
+		start_year = 1945
+		
+		
+		
+		categories = {
+			medium_air
+			jet_technology
+			tactical_bomber
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes
+		ai_will_do = { modifier = { factor = 0 date < 1945.1.1 } 
+			factor = 1
+			modifier = {
+				is_major = yes
+				factor = 4
+			}
+		}
+	
+allow = { always = no }
+	}
+	
+	jet_tactical_bomber2 = {
+		
+
+		enable_equipments = {
+			jet_tac_bomber_equipment_2
+		}
+		
+		research_cost = 2
+		start_year = 1950
+		
+		
+		categories = {
+			medium_air
+			jet_technology
+			tactical_bomber
+			mio_cat_all_medium_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes
+		ai_will_do = { modifier = { factor = 0 date < 1950.1.1 } 
+			factor = 1
+		}
+	
+allow = { always = no }
+	}
+	
+	
+	strategic_bomber1 = {
+		enable_equipments = {
+			strat_bomber_equipment_1
+		}
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 5
+				tag = ENG
+			}
+			
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	strategic_bomber2 = {
+		enable_equipments = {
+			strat_bomber_equipment_2
+			
+		}
+		on_research_complete = {
+			if = {
+				limit = { has_dlc = "Gotterdammerung"}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_air_intercontinental_bomber	
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_air_mothership_aircraft	
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_air_bouncing_bomb	
+				}	
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_PROJECT
+					PROJECT = sp_air_earthshaker_bomb	
+				}														
+			}
+		}
+	
+		
+
+		
+		
+		research_cost = 2
+		start_year = 1940
+		
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 5
+				tag = ENG
+			}
+			
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	strategic_bomber3 = {
+		enable_equipments = {
+			strat_bomber_equipment_3
+			
+		}
+		
+		
+
+		research_cost = 2
+		start_year = 1944
+		
+		
+		categories = {
+			heavy_air
+			air_equipment
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+			
+			modifier = {
+				factor = 5
+				tag = ENG
+			}
+			
+			modifier = {
+				factor = 5
+				tag = USA
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	
+	jet_strategic_bomber1 = {
+		
+
+		enable_equipments = {
+			jet_strat_bomber_equipment_1
+		}
+		
+		research_cost = 2
+		start_year = 1950
+
+		
+		
+		categories = {
+			heavy_air
+			jet_technology
+			cat_strategic_bomber
+			mio_cat_all_heavy_aircraft_and_modules
+		}
+		special_project_specialization = { specialization_air }
+		is_special_project_tech = yes
+		ai_will_do = { modifier = { factor = 0 date < 1950.1.1 } 
+			factor = 1
+			modifier = {
+				has_deployed_air_force_size = {
+					size > 500
+					type = strategic_bomber
+				}
+				factor = 4.5
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	suicide_craft = {
+		enable_equipments = {
+			rocket_suicide_equipment_1
+		}
+				
+		research_cost = 1.5 
+		start_year = 1944
+
+		
+		
+
+		
+		
+		
+		
+		
+		ai_will_do = {
+			factor = 0
+		}
+		
+	
+allow = { always = no }
+	}
+}

@@ -1,0 +1,23 @@
+on_actions = {
+ on_startup = {
+  effect = {
+   if = {
+    limit = { has_start_date > 1909.12.31 has_start_date < 1910.1.2 NOT = { has_global_flag = era_relations } }
+    set_global_flag = era_relations
+    log = "ERA_LAB_START"
+    FRA = { add_opinion_modifier = { target = SOV modifier = era_treaty } }
+    SOV = { add_opinion_modifier = { target = FRA modifier = era_treaty } }
+    ENG = { add_opinion_modifier = { target = FRA modifier = era_accord } }
+    FRA = { add_opinion_modifier = { target = ENG modifier = era_accord } }
+    ENG = { add_opinion_modifier = { target = SOV modifier = era_accord } }
+    SOV = { add_opinion_modifier = { target = ENG modifier = era_accord } }
+    GER = { add_opinion_modifier = { target = AUS modifier = era_treaty } }
+    AUS = { add_opinion_modifier = { target = GER modifier = era_treaty } }
+    GER = { add_opinion_modifier = { target = ITA modifier = era_treaty } }
+    ITA = { add_opinion_modifier = { target = GER modifier = era_treaty } }
+    AUS = { add_opinion_modifier = { target = ITA modifier = era_treaty } }
+    ITA = { add_opinion_modifier = { target = AUS modifier = era_treaty } }
+   }
+  }
+ }
+}

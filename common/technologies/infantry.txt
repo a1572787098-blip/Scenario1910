@@ -1,0 +1,2986 @@
+technologies = {
+
+	@1918 = 0
+	@1924 = 1
+	@1936 = 2
+	@1938 = 4
+	@1939 = 6
+	@1940 = 8
+	@1941 = 10
+	@1942 = 12
+	@1943 = 14
+	@1944 = 16
+	@1945 = 18
+	@1946 = 20
+
+	infantry_weapons = { enable_equipments = { infantry_equipment_0 } enable_subunits = { infantry } 
+start_year = 1900
+research_cost = 0.636364
+allow = { date > 1899.12.31 }
+ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1900.1.1 } }
+categories = { infantry_weapons } 
+folder = { name = infantry_folder position = { x = 0 y = 0 } } 
+path = { leads_to_tech = ww1_infantry_1 research_cost_coeff = 1 }  } 
+
+	infantry_weapons1 = {
+		enable_equipments = {
+			infantry_equipment_1
+		}
+
+		
+
+		research_cost = 1.5
+		start_year = 1936
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			base = 2
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+				factor = 10
+				original_tag = CHI
+
+				OR = {
+					date > 1937.1.1
+					JAP = { is_ai = no }
+				}
+			}
+
+			modifier = {
+				factor = 10
+				date > 1936.1.3
+			}
+
+			modifier = {
+				factor = 0.5
+				date < 1939.1.1
+				original_tag = PRC
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	infantry_weapons2 = {
+		category_light_infantry = {
+			soft_attack = 0.05
+		}
+
+		category_cavalry = {
+			soft_attack = 0.05
+		}
+
+		category_vehicle_infantry = {
+			soft_attack = 0.1
+		}
+
+		
+
+		research_cost = 1.5
+		start_year = 1938
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1938.1.1 } 
+			base = 2
+
+			modifier = {
+				factor = 5
+
+				OR = {
+					tag = CHI
+					tag = PRC
+					tag = XSM
+					tag = SIK
+					tag = GXC
+					tag = SHX
+					tag = YUN
+				}
+			}
+
+			modifier = {
+				factor = 5
+				is_major = yes
+				date > "1938.1.1"
+			}
+
+			modifier = {
+				factor = 5
+				date > "1939.1.1"
+			}
+
+			modifier = {
+				factor = 0.5
+				date < 1939.1.1
+				tag = PRC
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	improved_infantry_weapons = {
+		enable_equipments = {
+			infantry_equipment_2
+		}
+
+		
+		
+
+		research_cost = 2
+		start_year = 1939
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1939.1.1 } 
+			factor = 3
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+				factor = 10
+				date > "1939.1.1"
+			}
+			modifier = {
+				num_of_military_factories < 50
+				factor = 0.5
+			}
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		}
+	
+
+allow = { always = no }
+	}
+	improved_infantry_weapons_2 = {
+		category_light_infantry = {
+			soft_attack = 0.05
+		}
+
+		category_cavalry = {
+			soft_attack = 0.05
+		}
+
+		category_vehicle_infantry = {
+			soft_attack = 0.1
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1940
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 2
+
+			modifier = {
+				factor = 2
+				date > "1940.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+
+			modifier = {
+				factor = 5
+				date > "1942.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	infantry_at = {
+		category_all_infantry = {
+			hard_attack = 0.25
+			ap_attack = 1
+		}
+
+		category_cavalry = {
+			hard_attack = 0.1
+			ap_attack = 0.4
+		}
+
+		fire_support = {
+			hard_attack = 0.15
+			ap_attack = 0.5
+		}
+		mot_fire_support = {
+			hard_attack = 0.15
+			ap_attack = 0.5
+		}
+
+		
+
+		research_cost = 1.5
+		start_year = 1942
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1942.1.6"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	infantry_at2 = {
+		category_all_infantry = {
+			hard_attack = 0.25
+			ap_attack = 1
+		}
+
+		category_cavalry = {
+			hard_attack = 0.1
+			ap_attack = 0.4
+		}
+		fire_support = {
+			hard_attack = 0.15
+			ap_attack = 0.5
+		}
+		mot_fire_support = {
+			hard_attack = 0.15
+			ap_attack = 0.5
+		}
+		research_cost = 1.5
+		start_year = 1943
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1943.1.6"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	advanced_infantry_weapons = {
+		enable_equipments = {
+			infantry_equipment_3
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1942
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			base = 1
+
+
+			modifier = {
+				tag = GER
+				factor = 2.5
+			}
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+
+			modifier = {
+				num_of_military_factories > 150
+				factor = 2.5
+			}
+
+			modifier = {
+				num_of_military_factories < 50
+				factor = 0.5
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	advanced_infantry_weapons2 = {
+		category_light_infantry = {
+			soft_attack = 0.05
+		}
+		category_cavalry = {
+			soft_attack = 0.05
+		}
+		category_vehicle_infantry = {
+			soft_attack = 0.1
+		}
+
+		research_cost = 1.5
+		start_year = 1944
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1944.1.6"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1946.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	paratroopers = {
+		enable_subunits = {
+			paratrooper
+		}
+		enable_subunits = {
+			limit = { has_dlc = "Thunder at Our Gates"}
+			hq_paratrooper
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+
+		on_research_complete_limit = {
+			NOT = {
+				has_template_containing_unit = paratrooper
+			}
+		}
+		on_research_complete = {
+			hidden_effect = {
+				load_oob = "unlock_paratroopers"
+			}
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+
+			IF = {
+				limit = { has_dlc = "Gotterdammerung" }
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_RAID
+					RAID_TYPE = raid_type_mine_sabotage_raid
+				}
+				custom_effect_tooltip = {
+					localization_key = SP_UNLOCK_RAID
+					RAID_TYPE = raid_type_pathfinder_raid
+				}
+			}
+		}
+
+		categories = {
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 0.5
+
+			modifier = {
+				factor = 20
+				tag = USA
+				date > 1943.1.1
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+
+			modifier = {
+				factor = 5
+				tag = ENG
+			}
+
+			modifier = { 
+				factor = 20
+				tag = GER
+				has_completed_focus = GER_anschluss
+				CZE = { 
+					is_ai = no
+				}
+			}
+
+			modifier = {
+				factor = 5
+				tag = GER
+				has_completed_focus = GER_fallschirmjager
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	paratroopers2 = {
+		paratrooper = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
+
+		
+
+		research_cost = 1.5
+		start_year = 1939
+		
+
+		categories = {
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1939.1.1 } 
+			factor = 0.5
+
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+
+			modifier = {
+				factor = 2
+				tag = ENG
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	paratroopers3 = {
+		paratrooper = {
+			max_organisation = 5
+		}
+
+
+		research_cost = 2.0
+		start_year = 1943
+		
+
+		categories = {
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 0.5
+
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+
+			modifier = {
+				factor = 2
+				tag = GER
+			}
+
+			modifier = {
+				factor = 2
+				tag = ENG
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	marines = {
+		enable_subunits = {
+			marine
+		}
+
+		on_research_complete_limit = {
+			NOT = {
+				has_template_containing_unit = marine
+			}
+		}
+		on_research_complete = {
+			hidden_effect = {
+				load_oob = "unlock_marines"
+			}
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+
+		categories = {
+			marine_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 0.7
+
+			modifier = {
+				factor = 3
+				tag = USA
+			}
+
+			modifier = {
+				factor = 3
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 5
+				tag = ENG
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	marines2 = {
+		marine = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1939
+		
+
+		categories = {
+			marine_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1939.1.1 } 
+			factor = 0.7
+
+			modifier = {
+				factor = 3
+				tag = USA
+			}
+
+			modifier = {
+				factor = 3
+				tag = JAP
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	marines3 = {
+		marine = {
+			max_organisation = 5
+		}
+
+		research_cost = 2.0
+		start_year = 1943
+		
+
+		categories = {
+			marine_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 0.7
+
+			modifier = {
+				factor = 3
+				tag = USA
+			}
+
+			modifier = {
+				factor = 3
+				tag = JAP
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	tech_mountaineers = {
+		enable_subunits = {
+			mountaineers
+		}
+
+		on_research_complete_limit = {
+			NOT = {
+				has_template_containing_unit = mountaineers
+			}
+		}
+		on_research_complete = {
+			hidden_effect = {
+				load_oob = "unlock_mountineers"
+			}
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+
+		categories = {
+			infantry_tech
+			mountaineers_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	tech_mountaineers2 = {
+		mountaineers = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1939
+		
+
+		categories = {
+			infantry_tech
+			mountaineers_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1939.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	tech_mountaineers3 = {
+		mountaineers = {
+			max_organisation = 5
+		}
+
+		research_cost = 2.0
+		start_year = 1943
+		
+
+		categories = {
+			infantry_tech
+			mountaineers_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	rangers_tech = {
+		allow_branch = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+
+		enable_subunits = {
+			ranger_battalion
+		}
+		
+		on_research_complete_limit = {
+			NOT = {
+				has_template_containing_unit = ranger_battalion
+			}
+		}
+		on_research_complete = {
+			hidden_effect = {
+				load_oob = "unlock_rangers"
+			}			
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+		
+		categories = {
+			infantry_tech
+			rangers_tech_cat
+			cat_special_forces_generic
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 0.7
+			
+			modifier = {
+				factor = 2
+				tag = USA
+			}
+			
+			modifier = {
+				factor = 5
+				tag = JAP
+			}
+
+			modifier = {
+				factor = 5
+				tag = BRA
+			}
+			
+			modifier = {
+				factor = 2
+				tag = ENG
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	rangers_tech2 = {
+		ranger_battalion = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
+		
+
+		research_cost = 1.5
+		start_year = 1939
+		
+		
+		categories = {
+			infantry_tech
+			rangers_tech_cat
+			cat_special_forces_generic
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1939.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	rangers_tech3 = {
+		ranger_battalion = {
+			max_organisation = 5
+		}
+		
+		research_cost = 1.5
+		start_year = 1943
+		
+		
+		categories = {
+			infantry_tech
+			rangers_tech_cat
+			cat_special_forces_generic
+		}
+		
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	tech_special_forces = {
+		category_special_forces = {
+			acclimatization_hot_climate_gain_factor = 0.05
+			acclimatization_cold_climate_gain_factor = 0.05
+		}
+
+		allow_branch = { NOT = { has_dlc = "Arms Against Tyranny" } }
+
+		
+		
+		
+		
+		
+		
+		
+
+		
+
+		
+
+		research_cost = 2
+		start_year = 1938
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1938.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	advanced_special_forces = {
+		xor={
+			improved_special_forces
+		}
+
+		category_special_forces = {
+			max_organisation = 5
+			defense = 0.05
+		}
+
+		special_forces_training_time_factor = 0.1
+
+		
+
+		research_cost = 2
+		start_year = 1940
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	improved_special_forces = {
+		xor={
+			advanced_special_forces
+		}
+
+		special_forces_cap = 0.10
+		special_forces_training_time_factor = -0.1
+
+		
+
+		research_cost = 2
+		start_year = 1940
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	extreme_environment_training = {
+		category_special_forces = {
+			acclimatization_hot_climate_gain_factor = 0.20
+			acclimatization_cold_climate_gain_factor = 0.20
+		}
+
+		special_forces_no_supply_grace = 24
+		special_forces_training_time_factor = 0.1
+
+		
+
+		research_cost = 2
+		start_year = 1942
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	survival_training = {
+		category_special_forces = {
+			acclimatization_hot_climate_gain_factor = 0.10
+			acclimatization_cold_climate_gain_factor = 0.10
+		}
+
+		special_forces_out_of_supply_factor = -0.1
+
+		
+
+		research_cost = 2
+		start_year = 1942
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+
+	elite_forces = {
+		category_special_forces = {
+			max_organisation = 5
+			soft_attack = 0.05
+		}
+
+		special_forces_no_supply_grace = 24
+
+		research_cost = 2
+		start_year = 1944
+		
+
+		categories = {
+			mountaineers_tech
+			marine_tech
+			para_tech
+			cat_special_forces_generic
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 0.7
+		}
+	
+
+allow = { always = no }
+	}
+
+	jungle_warfare = {
+		research_cost = 1
+
+		
+		
+
+
+		
+		
+		marine = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+
+		mountaineers = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+
+		paratrooper = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+
+	
+allow = { always = no }
+	}
+
+	jungle_training_tech = {
+ 
+		research_cost = 1
+		
+		
+		marine = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		mountaineers = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		paratrooper = {
+			jungle = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		infantry = {
+			jungle = {
+				attack = 0.03
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	desert_training_tech = {
+ 
+		research_cost = 1
+		
+		
+		marine = {
+			desert = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		mountaineers = {
+			desert = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		paratrooper = {
+			desert = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		infantry = {
+			desert = {
+				attack = 0.03
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	hills_training_tech = {
+ 
+		research_cost = 1
+		
+		
+		marine = {
+			hills = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		mountaineers = {
+			hills = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		paratrooper = {
+			hills = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		infantry = {
+			hills = {
+				attack = 0.03
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	urban_training_tech = {
+ 
+		research_cost = 1
+		
+		
+		marine = {
+			urban = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		mountaineers = {
+			urban = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		paratrooper = {
+			urban = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+		infantry = {
+			urban = {
+				attack = 0.03
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+
+	SWI_mountaineer_paratroopers_tech = {
+ 
+
+		research_cost = 1
+
+		
+
+		paratrooper = {  
+			mountain = {
+				attack = 0.35
+				defence = 0.1
+				movement = 0.2
+			}
+			hills = {
+				attack = 0.2
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+
+	
+allow = { always = no }
+	}
+
+	HUN_light_infantry_tech = {
+		research_cost = 1
+
+		
+		
+
+
+		
+		
+		infantry = {
+			forest = {
+				attack = 0.02
+				movement = 0.05
+			}
+
+			urban = {
+				attack = 0.05
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	mountain_warfare = {
+		research_cost = 1
+
+		
+		
+
+
+		
+		
+		infantry = {
+			mountain = {
+				defence = 0.05
+				movement = 0.05
+			}
+		}
+
+		marine = {
+			mountain = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+
+		mountaineers = {
+			mountain = {
+				attack = 0.05
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+
+		paratrooper = {
+			mountain = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+
+	
+allow = { always = no }
+	}
+
+	mountain_defensive_training = {
+		research_cost = 1
+
+		
+		
+
+
+		
+		
+		infantry = {
+			mountain = {
+				defence = 0.05
+				movement = 0.05
+			}
+		}
+
+		mountaineers = {
+			mountain = {
+				defence = 0.05
+				movement = 0.1
+			}
+		}
+
+	
+allow = { always = no }
+	}
+
+
+	night_vision = {
+		land_night_attack = 0.1
+
+		
+
+		research_cost = 2.5
+		start_year = 1943
+		
+
+		categories = {
+			night_vision
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 4
+
+			modifier = {
+				factor = 2
+				date > "1942.1.9"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+
+			modifier = {
+				factor = 5
+				date > "1943.1.6"
+			}
+
+			modifier = {
+				factor = 5
+				date > "1946.1.1"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	night_vision2 = {
+		land_night_attack = 0.15
+
+		research_cost = 2
+		start_year = 1946
+		
+
+		categories = {
+			night_vision
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1946.1.1 } 
+			factor = 4
+
+			modifier = {
+				factor = 2
+				date > "1945.1.9"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1946.1.1"
+			}
+
+			modifier = {
+				factor = 5
+				date > "1946.1.6"
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	support_weapons = { category_light_infantry = { defense = 0.015 breakthrough = 0.01 } 
+start_year = 1900
+research_cost = 0.909091
+allow = { date > 1899.12.31 }
+ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1900.1.1 } }
+categories = { infantry_weapons } 
+folder = { name = infantry_folder position = { x = 0 y = 0 } } 
+path = { leads_to_tech = ww1_support_weapons_2 research_cost_coeff = 1 }  } 
+
+	support_weapons2 = {
+		fire_support = {
+			defense = 0.15
+			breakthrough = 0.15
+			soft_attack = 0.1
+		}
+
+		mot_fire_support = {
+			defense = 0.15
+			breakthrough = 0.05
+			soft_attack = 0.1
+		}
+
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+		
+
+		research_cost = 1.5
+		start_year = 1938
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1938.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 5
+
+				OR = {
+					tag = CHI
+					tag = PRC
+					tag = XSM
+					tag = SIK
+					tag = GXC
+					tag = SHX
+					tag = YUN
+				}
+			}
+			modifier = {
+				factor = 2
+				date > "1938.1.6"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1939.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1940.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	support_weapons3 = {
+		fire_support = {
+			defense = 0.15
+			breakthrough = 0.15
+			soft_attack = 0.1
+		}
+
+		mot_fire_support = {
+			defense = 0.15
+			breakthrough = 0.05
+			soft_attack = 0.1
+		}
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+		
+
+		research_cost = 1.5
+		start_year = 1940
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1940.1.6"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	support_weapons4 = {
+		fire_support = {
+			defense = 0.15
+			breakthrough = 0.15
+			soft_attack = 0.1
+		}
+		mot_fire_support = {
+			defense = 0.15
+			breakthrough = 0.05
+			soft_attack = 0.1
+		}
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+		research_cost = 1.5
+		start_year = 1942
+		
+
+		categories = {
+			infantry_weapons
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1945.1.1"
+			}
+			modifier = {
+				has_war = yes
+				factor = 2
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	tech_trucks = {
+		enable_subunits = {
+			mot_anti_tank_brigade
+			mot_artillery_brigade
+			mot_anti_air_brigade
+
+		}
+		enable_subunits = {
+			limit = { has_dlc = "Thunder at Our Gates"}
+			hq_motorized
+		}
+
+		enable_equipments = {
+			motorized_equipment_0
+		}
+
+		enable_equipment_modules = {
+			tank_wheeled_suspension
+		}
+
+
+		
+
+		
+
+		research_cost = 1.5
+		start_year = 1936
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1937.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1938.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1939.1.1"
+			}
+			modifier = {
+				is_major = no
+				factor = 0.75
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	motorised_infantry = {
+		enable_subunits = {
+			motorized
+		}
+
+		enable_equipments = {
+			motorized_equipment_1
+		}
+
+		mot_fire_support = {
+			breakthrough = 0.1
+		}
+		
+		
+		
+
+		on_research_complete_limit = {
+			NOT = {
+				has_template_containing_unit = motorized
+			}
+		}
+		on_research_complete = {
+			hidden_effect = {
+				load_oob = "unlock_motorized"
+			}
+			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+		}
+
+		
+
+		
+
+		research_cost = 2
+		start_year = 1936
+		
+
+		
+
+		sub_technologies = {
+			motorized_rocket_unit
+		}
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1936.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1937.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1938.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1939.1.1"
+			}
+			modifier = {
+				is_major = no
+				factor = 0.5
+			}
+		}
+	
+
+allow = { always = no }
+	}
+	motorized_rocket_unit = {
+		enable_subunits = {
+			motorized_rocket_brigade
+		}
+		enable_equipments = {
+			motorized_rocket_equipment_1
+		}
+		dependencies = {
+			rocket_artillery = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1939
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				tag = SOV
+			}
+		}
+
+		categories = {
+			mot_rockets
+			mio_cat_tech_all_motorized_mechanized
+		}
+		special_project_specialization = { specialization_land }
+	
+allow = { always = no }
+	}
+
+	armored_car1 = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+
+	armored_car2 = {
+		enable_equipments = {
+			armored_car_equipment_1
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1940
+		
+
+		categories = {
+			motorized_equipment
+			armor
+			cat_armored_cars
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1940.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1941.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+			modifier = {
+				is_major = no
+				factor = 0.5
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	armored_car3 = {
+		enable_equipments = {
+			armored_car_equipment_2
+		}
+
+		research_cost = 2
+		start_year = 1942
+		
+
+		categories = {
+			motorized_equipment
+			armor
+			cat_armored_cars
+		}
+		special_project_specialization = { specialization_land }
+
+		sub_technologies = {
+			armored_car_at_upgrade
+		}
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+			modifier = {
+				is_major = no
+				factor = 0.5
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	armored_car_at_upgrade = {
+		enable_equipments = {
+			armored_car_at_equipment
+		}
+		special_project_specialization = { specialization_land }
+
+		research_cost = 1
+		start_year = 1942
+		sub_tech_index = 1
+
+		categories = {
+			motorized_equipment
+			armor
+			cat_armored_cars
+		}
+
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = {
+			factor = 1
+
+			modifier = {
+				factor = 2
+				date > "1942.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1943.1.1"
+			}
+
+			modifier = {
+				factor = 2
+				date > "1944.1.1"
+			}
+			modifier = {
+				is_major = no
+				factor = 0.5
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	SWE_lynx_armored_car = {
+ 		
+		enable_equipments = {
+			
+		}
+
+		research_cost = 1
+		start_year = 1942
+		sub_tech_index = 1
+
+		categories = {
+			motorized_equipment
+			armor
+			cat_armored_cars
+		}
+		special_project_specialization = { specialization_land }
+
+		armored_car = {
+			max_organisation = 5
+			ap_attack = 0.1
+			hard_attack = 0.1
+			
+			forest = {
+		    	attack = 0.2
+				movement = 0.55
+			}
+			desert = {
+		    	attack = -0.2
+				movement = -0.55
+			}
+
+			snow = {
+				attack = 0.2
+				movement = 0.35
+			}
+		}
+
+		armored_car_recon = {
+			max_organisation = 3
+			ap_attack = 0.1
+			hard_attack = 0.1
+			
+			forest = {
+		    	attack = 0.05
+				movement = 0.05
+			}
+			desert = {
+		    	attack = -0.15
+				movement = -0.15
+			}
+
+			snow = {
+				attack = 0.05
+				movement = 0.08
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	mechanised_infantry = {
+		enable_subunits = {
+			mechanized
+		}
+
+		enable_equipments = {
+			mechanized_equipment_1
+		}
+
+		enable_equipment_modules = {
+			tank_half_track_suspension
+		}
+
+		mot_fire_support = {
+			breakthrough = 0.1
+			soft_attack = 0.05
+		}
+
+		motorized = {
+			hardness = 1.0
+		}
+		mot_artillery_brigade = {
+			hardness = 1.0
+		}
+		mot_anti_tank_brigade = {
+			hardness = 1.0
+		}
+		mot_anti_air_brigade = {
+			hardness = 1.0
+		}
+		mot_rocket_artillery_brigade = {
+			hardness = 1.0
+		}
+
+		
+
+		
+
+		research_cost = 2
+		start_year = 1940
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+			cat_mechanized_equipment
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1940.1.1 } 
+			base = 2
+
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+
+			modifier = {
+				factor = 3
+				tag = USA
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1941.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1942.1.1
+			}
+
+			modifier = {
+				factor = 1.5
+				date > 1943.1.1
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	militia_tech = {
+ 		
+		enable_subunits = {
+			militia
+		}
+	
+allow = { always = no }
+	}
+
+	amphibious_mechanized_infantry = {
+		enable_equipments = {
+			amphibious_mechanized_equipment_1
+		}
+
+		allow_branch = {
+			has_dlc = "Man the Guns"
+		}
+
+		enable_subunits = {
+			amphibious_mechanized
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1941
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+			cat_mechanized_equipment
+			tp_tech
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1941.1.1 } 
+			factor = 1
+			modifier = {
+				tag = USA
+				factor = 5
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	amphibious_mechanized_infantry_2 = {
+		enable_equipments = {
+			amphibious_mechanized_equipment_2
+		}
+
+		research_cost = 2
+		start_year = 1943
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+			cat_mechanized_equipment
+			tp_tech
+		}
+
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1943.1.1 } 
+			factor = 2
+		}
+	
+
+allow = { always = no }
+	}
+
+	mechanised_infantry2 = {
+		enable_equipments = {
+			mechanized_equipment_2
+		}
+
+		mot_fire_support = {
+			breakthrough = 0.1
+			soft_attack = 0.05
+		}
+
+		
+
+		research_cost = 2
+		start_year = 1942
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+			cat_mechanized_equipment
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1942.1.1 } 
+			factor = 1
+			modifier = {
+				factor = 5
+				original_tag = GER				
+			}
+		}
+	
+
+allow = { always = no }
+	}
+
+	mechanised_infantry3 = {
+		enable_equipments = {
+			mechanized_equipment_3
+		}
+
+		mechanized = {
+			soft_attack = 0.15
+			hard_attack = 0.15
+		}
+
+		mot_fire_support = {
+			breakthrough = 0.1
+			soft_attack = 0.05
+		}
+
+		research_cost = 3
+		start_year = 1944
+		
+
+		categories = {
+			motorized_equipment
+			mio_cat_tech_all_motorized_mechanized
+			infantry_tech
+			cat_mechanized_equipment
+		}
+		special_project_specialization = { specialization_land }
+
+		ai_will_do = { modifier = { factor = 0 date < 1944.1.1 } 
+			factor = 1
+		}
+	
+
+allow = { always = no }
+	}
+
+	######### FROM JAPANESE FOCUS ##########
+	bicycle_infantry = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			bicycle_battalion
+		}
+	
+allow = { always = no }
+	}
+
+	JAP_silver_wheels = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		bicycle_battalion = {
+			forest = {
+				movement = 0.1
+				attack = 0.1
+			}
+			jungle = {
+				movement = 0.1
+				attack = 0.1
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	JAP_lighter_tanks = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		categories = {
+			armor
+		}
+
+		category_all_armor = {
+			jungle = {
+				defence = 0.1
+				attack = 0.1
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM TURKISH FOCUS ##########
+	camelry = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			camelry
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM INDIAN FOCUS ##########
+	elephantry = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			elephantry
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM SOVIET FOCUS ########## (And Finnish)
+	penal_infantry = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			penal_battalion
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM ITALIAN FOCUS ##########
+	blackshirt_assault_battalion_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			blackshirt_assault_battalion
+		}
+	
+allow = { always = no }
+	}
+
+	mountain_warfare_militias_tech = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		militia = {
+			hills = {
+				attack = 0.05
+				movement = 0.1
+			}
+			mountain = {
+				attack = 0.05
+				movement = 0.1
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	### Improved Irregular Infantry Organization
+
+	ETH_improved_irregular_infantry_tech = {
+		research_cost = 1
+		
+		
+		irregular_infantry = {
+			max_organisation = 10
+		}
+	
+allow = { always = no }
+	}
+
+
+	######### FROM FINNISH FOCUS ##########
+	molotov_cocktails_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_all_infantry = {
+			hard_attack = 0.25
+			ap_attack = 1
+		}
+	
+allow = { always = no }
+	}
+
+	winter_logistics_support_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			winter_logistics_support
+		}
+	
+allow = { always = no }
+	}
+
+	long_range_patrol_support_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			long_range_patrol_support
+		}
+	
+allow = { always = no }
+	}
+
+	sami_pathfinders_tech = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_recon = {
+			recon = 1
+
+			snow = {
+				movement = 0.1
+			}
+			forest = {
+				movement = 0.05
+			}
+			hills = {
+				movement = 0.05
+			}
+			mountain = {
+				movement = 0.05
+			}
+			marsh = {
+				movement = 0.05
+			}
+			plains = {
+				movement = 0.05
+			}
+			river = {
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	lotta_svard_tech = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_support_battalions = { 
+			max_strength = 5
+			max_organisation = 10
+		}
+	
+allow = { always = no }
+	}
+
+	SWE_sami_support_tech = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_recon = {
+			recon = 1
+
+			snow = {
+				movement = 0.1
+			}
+			forest = {
+				movement = 0.1
+			}
+			hills = {
+				movement = 0.05
+			}
+			mountain = {
+				movement = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM TOA SHARED FOCUS ##########
+	TOA_jungle_pioneers_support_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			jungle_pioneers_support
+		}
+	
+allow = { always = no }
+	}
+
+	ToA_river_boats_tech = {
+ 
+		
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_all_infantry = {
+			river = {
+				movement = 0.1
+				attack = 0.1
+				defence = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	######### FROM GERMAN FOCUS ##########
+	sturmtruppe_battalion_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			sturmtruppe_battalion
+		}
+	
+allow = { always = no }
+	}
+
+	GER_heavy_armored_car = {
+ 		
+		enable_equipments = {
+			
+		}
+
+		research_cost = 1
+		start_year = 1936
+		sub_tech_index = 1
+
+		categories = {
+			motorized_equipment
+			armor
+			cat_armored_cars
+		}
+
+		armored_car_recon = {
+			max_strength = 3
+			max_organisation = 2
+			armor_value = 0.5
+			
+			
+			
+			recon = 1
+			defense = 0.1
+			forest = {
+		    	
+				movement = 0.05
+			}
+			desert = {
+		    	
+				movement = 0.1
+			}
+			plains = {
+				movement = 0.1
+			}
+		}
+	
+allow = { always = no }
+	}
+
+
+	##### FROM BELGIAN FOCUS #####
+	BEL_chasseurs_ardennais = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_mountaineers = {
+			forest = {
+				movement = 0.1
+				attack = 0.2
+				defence = 0.2
+			}
+			mountain = {
+				movement = -0.1
+				attack = -0.2
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	BEL_chasseurs_ardennais_ncns = {
+ 
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_rangers = {
+			hills = {
+				movement = 0.10
+				attack = 0.15
+				defence = 0.15
+			}
+			mountain = {
+				movement = 0.05
+				attack = 0.05
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	##### FROM INDIAN FOCUS #####
+	uranium_tipped_bullets = {
+		
+
+		research_cost = 1
+		start_year = 1947
+
+		category_all_infantry = {
+			hard_attack = 0.25
+			ap_attack = 1
+		}
+
+		category_cavalry = {
+			hard_attack = 0.1
+			ap_attack = 0.4
+		}
+
+		category_artillery = {
+			hard_attack = 1
+		}
+
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+		category_tank_destroyers = {
+			hard_attack = 0.15
+			ap_attack = 0.2
+		}
+
+		anti_tank = {
+			hard_attack = 0.1
+			ap_attack = 0.2
+		}
+		
+		
+		
+		
+		mot_anti_tank_brigade = {
+			hard_attack = 0.1
+			ap_attack = 0.2
+		}
+
+		anti_air = {
+			air_attack = 0.1
+		}
+		
+		
+		
+		mot_anti_air_brigade = {
+			air_attack = 0.1
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	
+allow = { always = no }
+	}
+
+	##### FROM PHILIPPINE FOCUS #####
+	PHI_battalion_combat_teams = {
+		
+
+		research_cost = 1
+
+
+		category_all_infantry = {
+			hard_attack = 0.15
+			soft_attack = 0.15
+			ap_attack = 0.15
+		}
+
+		category_cavalry = {
+			hard_attack = 0.10
+			soft_attack = 0.10
+			ap_attack = 0.10
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	
+allow = { always = no }
+	}
+
+	revolutionary_mass_assault = {
+		conscription = 0.02
+		infantry = {
+			combat_width = -0.2
+		}
+
+	
+allow = { always = no }
+	}
+
+	##### FROM CZECH FOCUS #####
+	#Pfot
+	MUN_CZE_establish_air_defense_zones = {
+ 
+
+		
+
+		research_cost = -1
+		start_year = 1936
+
+		static_anti_air_hit_chance_factor = 0.1
+
+		ai_will_do = {
+			factor = 0
+		}
+	
+allow = { always = no }
+	}
+	
+	MUN_merge_the_financial_and_state_guard_tech = {
+ 
+
+		
+
+		research_cost = -1
+		start_year = 1936
+
+		military_police = {
+			max_strength = 5 
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	
+allow = { always = no }
+	}
+
+	
+	MUN_anti_tank_development_tech = {
+ 
+
+		research_cost = 1
+
+		
+
+		anti_tank = {
+			ap_attack = 0.05
+		}
+
+		anti_tank_brigade = {
+			ap_attack = 0.05
+		}
+
+		artillery = {
+			ap_attack = 0.05
+		}
+
+		artillery_brigade = {
+			ap_attack = 0.05
+		}
+	
+allow = { always = no }
+	}
+
+	MUN_horska_artillery = {
+ 
+
+		research_cost = 1
+
+		
+
+		artillery_brigade = {
+			mountain = {
+				attack = 0.10 
+				movement = 0.10
+			}
+			hills = {
+				attack = 0.10 
+				movement = 0.10 
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	MUN_recon_in_force = {
+ 
+
+		research_cost = 1
+
+		
+
+		category_recon = {
+			max_strength = 5
+			recon = 0.10
+		}
+	
+allow = { always = no }
+	}
+
+	MUN_improved_supply_dumps = {
+ 
+
+		research_cost = 1
+
+		
+
+		logistics_company = {
+			supply_consumption_factor = -0.1
+		}
+	
+allow = { always = no }
+	}
+
+	MUN_intergrate_fortification_engineers = {
+ 
+		research_cost = 1
+
+		
+
+		engineer = {
+			entrenchment = 0.1
+			fort = {
+				defence = 0.10
+			}
+		}
+	
+allow = { always = no }
+	}
+
+	MUN_camo_netting = {
+		research_cost = 1
+
+		
+
+		category_light_infantry = {
+			forest = {
+				defence = 0.10
+			}
+		}
+	
+allow = { always = no }
+	}
+	#End Pfot
+
+	#### FROM AUSTRALIAN FOCUS  ####
+
+	northern_territory_recon_support_tech = {
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		enable_subunits = {
+			northern_territory_recon_support
+		}
+	
+allow = { always = no }
+	}
+
+	##### FROM ROMANIAN FOCUS ####
+
+	TtbE_river_fleet_tech = {
+ 
+		
+
+		
+
+		research_cost = 1
+		start_year = 1936
+
+		category_all_infantry = {
+			river = {
+				movement = 0.05
+				attack = 0.05
+				defence = 0.1
+			}
+		}
+	
+allow = { always = no }
+	}
+
+
+	s1910_infantry_equipment_4 = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+
+	s1910_support_weapons_5 = { start_year = 1936 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } } 
+}

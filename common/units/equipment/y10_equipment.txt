@@ -1,0 +1,279 @@
+equipments = {
+  y10e_field = {
+    year = 1900 archetype = artillery_equipment priority = 30 active = no is_buildable = yes soft_attack = 8.0 hard_attack = 0.2 defense = 4.0 breakthrough = 1.0 ap_attack = 1 reliability = 0.6 build_cost_ic = 2.2 resources = { steel = 2 }
+  }
+  wf_aa1 = {
+    year = 1910 archetype = anti_air_equipment priority = 20 active = no is_buildable = yes air_attack = 3.0 soft_attack = 0.6 hard_attack = 1 ap_attack = 2 defense = 0.6 breakthrough = 0.0 reliability = 0.55 build_cost_ic = 1.8 resources = { steel = 2 }
+  }
+  y10e_kit = {
+    year = 1905 archetype = support_equipment priority = 1 active = no is_buildable = yes reliability = 0.65 build_cost_ic = 2.6 resources = { steel = 1 }
+  }
+  y10e_lorry = {
+    year = 1900 archetype = motorized_equipment priority = 1 active = no is_buildable = yes maximum_speed = 5 reliability = 0.45 hardness = 0.01 build_cost_ic = 2.55 fuel_consumption = 0.2 resources = { rubber = 1 steel = 1 }
+  }
+  y10e_track_family = {
+    year = 1910 is_archetype = yes is_buildable = no picture = archetype_light_tank_equipment type = armor group_by = archetype interface_category = interface_category_armor
+  }
+  wf_proto = {
+    year = 1915 archetype = y10e_track_family priority = 60 active = no is_buildable = yes build_cost_ic = 10.5 reliability = 0.35 maximum_speed = 3 soft_attack = 5.25 hard_attack = 2 ap_attack = 6 air_attack = 0.0 defense = 2.25 breakthrough = 9.75 hardness = 0.48 armor_value = 7 fuel_consumption = 1.8 lend_lease_cost = 12 resources = { steel = 4 tungsten = 1 }
+  }
+  y10e_fighter = {
+    year = 1916 archetype = small_plane_airframe priority = 2 active = no is_buildable = yes    maximum_speed = 150 air_agility = 16.0 air_range = 220.0 air_defence = 2.0 weight = 2 reliability = 0.58 manpower = 18 build_cost_ic = 4.0 resources = { aluminium = 1 } allow_mission_type = { air_superiority interception } air_attack = 3.0 air_superiority = 0.35 fuel_consumption = 0.08
+  }
+  y10e_bomber = {
+    year = 1916 archetype = medium_plane_airframe priority = 2 active = no is_buildable = yes    maximum_speed = 130 air_agility = 6.0 air_range = 440.0 air_defence = 3.0 weight = 3 reliability = 0.58 manpower = 18 build_cost_ic = 4.0 resources = { aluminium = 1 } allow_mission_type = { strategic_bomber } air_bombing = 3.0 fuel_consumption = 0.18
+  }
+  y10e_obs = {
+    year = 1913 archetype = medium_plane_scout_plane_airframe priority = 2 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 175.0 maximum_speed = 105 air_agility = 9.0 air_defence = 1.0 surface_detection = 8.0 sub_detection = 0 build_cost_ic = 6.0 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 }
+  }
+  y10e_pred = {
+    year = 1900 archetype = ship_hull_heavy priority = 100 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bb_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 190.0 surface_visibility = 30.0 fuel_consumption = 45.0 naval_range = 1650.0 manpower = 850.0 reliability = 0.61 surface_detection = 10.0 sub_visibility = 0.0 naval_speed = 11.7 build_cost_ic = 2070.0 resources = { steel = 2 } hg_attack = 0.0 lg_attack = 5.0
+  }
+  y10e_bc = {
+    year = 1910 archetype = ship_hull_heavy priority = 100 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bc_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 240.0 surface_visibility = 27.0 fuel_consumption = 42.0 naval_range = 2400.0 manpower = 800.0 reliability = 0.63 surface_detection = 12.0 sub_visibility = 0.0 naval_speed = 19.5 build_cost_ic = 3210.0 resources = { steel = 2 } hg_attack = 4.0 lg_attack = 6.0
+  }
+  y10e_cl = {
+    year = 1900 archetype = ship_hull_cruiser priority = 100 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_medium_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { cruiser_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_light_medium_battery_1 fixed_ship_engine_slot = cruiser_ship_engine_1  } max_strength = 86.0 surface_visibility = 15.0 fuel_consumption = 16.0 naval_range = 2100.0 manpower = 380.0 reliability = 0.68 surface_detection = 15.0 sub_visibility = 0.0 naval_speed = 18.7 build_cost_ic = 990.0 resources = { steel = 1 } type = screen_ship
+  }
+  y10e_dd = {
+    year = 1900 archetype = ship_hull_light priority = 100 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { light_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo }  }  } default_modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1  } max_strength = 19.0 surface_visibility = 10.0 fuel_consumption = 6.0 naval_range = 750.0 manpower = 95.0 reliability = 0.56 surface_detection = 9.0 sub_visibility = 0.0 naval_speed = 18.7 build_cost_ic = 210.0 resources = { steel = 1 }
+  }
+  y10e_sub = {
+    year = 1900 archetype = ship_hull_submarine priority = 100 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  }  fixed_ship_engine_slot = { required = yes allowed_module_categories = { sub_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo_sub }  }  } default_modules = { fixed_ship_engine_slot = sub_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_sub_1  } max_strength = 9.0 surface_visibility = 3.0 fuel_consumption = 3.0 naval_range = 600.0 manpower = 32.0 reliability = 0.42 surface_detection = 5.0 sub_visibility = 32.0 naval_speed = 6.2 build_cost_ic = 168.0 resources = { steel = 1 }
+  }
+  wf_car1 = {
+    year = 1900
+    	
+    		archetype = armored_car_equipment
+    		priority = 5
+    		visual_level = 0
+    		
+    		
+    
+    		
+    		maximum_speed = 4.95
+    		reliability 	= 0.8
+    		
+    
+    		
+    		defense = 1.1
+    		breakthrough = 6.6
+    		armor_value = 1.65
+    
+    		
+    		soft_attack = 3.3
+    		hard_attack 	= 2
+    		ap_attack 		= 6
+    		air_attack 		= 0
+    
+    		build_cost_ic = 1.65 
+    		fuel_consumption 	= 0.8
+  }
+  wf_crawler_family = {
+    year = 1910 is_archetype = yes is_buildable = no picture = archetype_light_tank_equipment type = armor group_by = archetype interface_category = interface_category_armor
+  }
+  wf_crawler = {
+    year = 1910 archetype = wf_crawler_family priority = 60 active = no is_buildable = yes build_cost_ic = 5.0 reliability = 0.48 maximum_speed = 3 soft_attack = 1.0 hard_attack = 0 ap_attack = 0 air_attack = 0.0 defense = 3.0 breakthrough = 2.0 hardness = 0.05 armor_value = 0 fuel_consumption = 1.8 lend_lease_cost = 12 resources = { steel = 4 tungsten = 1 }
+  }
+  wf_blimp1 = {
+    year = 1900 archetype = medium_plane_scout_plane_airframe priority = 2 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 230 maximum_speed = 55 air_agility = 6.3 air_defence = 0.7 surface_detection = 5.6 sub_detection = 0 build_cost_ic = 4.2 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 }
+  }
+  wf_sea1 = {
+    year = 1913 archetype = medium_plane_scout_plane_airframe priority = 2 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 175.0 maximum_speed = 105 air_agility = 9.0 air_defence = 1.0 surface_detection = 12 sub_detection = 0 build_cost_ic = 6.0 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 }
+  }
+  wf_deckplane = {
+    year = 1919 archetype = cv_small_plane_airframe carrier_capable = yes priority = 2 active = no is_buildable = yes    maximum_speed = 150 air_agility = 16.0 air_range = 220.0 air_defence = 2.0 weight = 2 reliability = 0.58 manpower = 18 build_cost_ic = 4.0 resources = { aluminium = 1 } allow_mission_type = { air_superiority interception } air_attack = 3.0 air_superiority = 0.35 fuel_consumption = 0.08
+  }
+  wf_cv1 = {
+    year = 1913 archetype = ship_hull_cruiser priority = 110 active = no is_buildable = yes module_slots = { fixed_ship_engine_slot = { required = yes allowed_module_categories = { cruiser_ship_engine }  } front_1_custom_slot = { required = yes allowed_module_categories = { ship_seaplane_tender }  }  } default_modules = { fixed_ship_engine_slot = cruiser_ship_engine_1 front_1_custom_slot = ship_seaplane_tender_1 }  naval_speed = 14 max_strength = 135 naval_range = 1600 reliability = 0.55 build_cost_ic = 1800 manpower = 1200 surface_visibility = 23 surface_detection = 15 fuel_consumption = 15 resources = { steel = 2 }
+  }
+  wf_cv2 = {
+    year = 1919 archetype = ship_hull_carrier priority = 110 active = no is_buildable = yes module_slots = { fixed_ship_engine_slot = { required = yes allowed_module_categories = { carrier_ship_engine }  } front_1_custom_slot = { required = yes allowed_module_categories = { ship_deck_space }  }  } default_modules = { fixed_ship_engine_slot = carrier_ship_engine_1 front_1_custom_slot = ship_deck_space }  naval_speed = 14 max_strength = 135 naval_range = 1600 reliability = 0.55 build_cost_ic = 1800 manpower = 1200 surface_visibility = 23 surface_detection = 15 fuel_consumption = 15 resources = { steel = 2 }
+  }
+  y10e_field2 = {
+    year = 1910 archetype = artillery_equipment priority = 31 active = no is_buildable = yes  soft_attack = 11.0 hard_attack = 0.4 defense = 5.0 breakthrough = 2.0 ap_attack = 1 reliability = 0.67 build_cost_ic = 2.6 resources = { steel = 2 } parent = y10e_field
+  }
+  y10e_aa = {
+    year = 1916 archetype = anti_air_equipment priority = 21 active = no is_buildable = yes air_attack = 5.0 soft_attack = 1.0 hard_attack = 1 ap_attack = 2 defense = 1.0 breakthrough = 0.0 reliability = 0.55 build_cost_ic = 3.0 resources = { steel = 2 } parent = wf_aa1
+  }
+  y10e_column = {
+    year = 1910 archetype = motorized_equipment priority = 2 active = no is_buildable = yes  maximum_speed = 6 reliability = 0.55 hardness = 0.01 build_cost_ic = 3.0 fuel_consumption = 0.2 resources = { rubber = 1 steel = 1 } parent = y10e_lorry
+  }
+  y10e_track = {
+    year = 1916 archetype = y10e_track_family priority = 61 active = no is_buildable = yes build_cost_ic = 14.0 reliability = 0.35 maximum_speed = 3 soft_attack = 7.0 hard_attack = 2 ap_attack = 6 air_attack = 0.0 defense = 3.0 breakthrough = 13.0 hardness = 0.48 armor_value = 7 fuel_consumption = 1.8 lend_lease_cost = 12 resources = { steel = 4 tungsten = 1 } parent = wf_proto
+  }
+  wf_fighter2 = {
+    year = 1919 archetype = small_plane_airframe priority = 3 active = no is_buildable = yes    maximum_speed = 150 air_agility = 17.44 air_range = 239.8 air_defence = 2.18 weight = 2 reliability = 0.58 manpower = 18 build_cost_ic = 4.36 resources = { aluminium = 1 } allow_mission_type = { air_superiority interception } air_attack = 3.27 air_superiority = 0.35 fuel_consumption = 0.08 parent = y10e_fighter
+  }
+  wf_bomber2 = {
+    year = 1919 archetype = medium_plane_airframe priority = 3 active = no is_buildable = yes    maximum_speed = 130 air_agility = 6.54 air_range = 479.6 air_defence = 3.27 weight = 3 reliability = 0.58 manpower = 18 build_cost_ic = 4.36 resources = { aluminium = 1 } allow_mission_type = { strategic_bomber } air_bombing = 3.27 fuel_consumption = 0.18 parent = y10e_bomber
+  }
+  wf_scout2 = {
+    year = 1916 archetype = medium_plane_scout_plane_airframe priority = 3 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 190.75 maximum_speed = 105 air_agility = 9.81 air_defence = 1.09 surface_detection = 8.72 sub_detection = 0 build_cost_ic = 6.54 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = y10e_obs
+  }
+  y10e_dread = {
+    year = 1910 archetype = ship_hull_heavy priority = 101 active = no is_buildable = yes  module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bb_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 285.0 surface_visibility = 30.0 fuel_consumption = 47.0 naval_range = 2450.0 manpower = 870.0 reliability = 0.69 surface_detection = 12.0 sub_visibility = 0.0 naval_speed = 15.6 build_cost_ic = 3570.0 resources = { steel = 2 } hg_attack = 7.0 lg_attack = 7.0 parent = y10e_pred
+  }
+  wf_bc2 = {
+    year = 1913 archetype = ship_hull_heavy priority = 101 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bc_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 256.8 surface_visibility = 27.0 fuel_consumption = 42.0 naval_range = 2568.0 manpower = 800.0 reliability = 0.63 surface_detection = 12.84 sub_visibility = 0.0 naval_speed = 20.87 build_cost_ic = 3434.7 resources = { steel = 2 } hg_attack = 4.28 lg_attack = 6.42 parent = y10e_bc
+  }
+  wf_cruiser2 = {
+    year = 1910 archetype = ship_hull_cruiser priority = 101 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_medium_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { cruiser_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_light_medium_battery_1 fixed_ship_engine_slot = cruiser_ship_engine_1  } max_strength = 92.02 surface_visibility = 15.0 fuel_consumption = 16.0 naval_range = 2247.0 manpower = 380.0 reliability = 0.68 surface_detection = 16.05 sub_visibility = 0.0 naval_speed = 20.01 build_cost_ic = 1059.3 resources = { steel = 1 } type = screen_ship parent = y10e_cl
+  }
+  wf_dd2 = {
+    year = 1910 archetype = ship_hull_light priority = 101 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { light_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo }  }  } default_modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1  } max_strength = 20.33 surface_visibility = 10.0 fuel_consumption = 6.0 naval_range = 802.5 manpower = 95.0 reliability = 0.56 surface_detection = 9.63 sub_visibility = 0.0 naval_speed = 20.01 build_cost_ic = 224.7 resources = { steel = 1 } parent = y10e_dd
+  }
+  wf_sub2 = {
+    year = 1910 archetype = ship_hull_submarine priority = 101 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  }  fixed_ship_engine_slot = { required = yes allowed_module_categories = { sub_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo_sub }  }  } default_modules = { fixed_ship_engine_slot = sub_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_sub_1  } max_strength = 9.63 surface_visibility = 3.0 fuel_consumption = 3.0 naval_range = 642.0 manpower = 32.0 reliability = 0.42 surface_detection = 5.35 sub_visibility = 32.0 naval_speed = 6.63 build_cost_ic = 179.76 resources = { steel = 1 } parent = y10e_sub
+  }
+  wf_car2 = {
+    year = 1910
+    	
+    		archetype = armored_car_equipment
+    		priority = 6
+    		visual_level = 0
+    		
+    		
+    
+    		
+    		maximum_speed = 6.3
+    		reliability 	= 0.8
+    		
+    
+    		
+    		defense = 1.4
+    		breakthrough = 8.4
+    		armor_value = 2.1
+    
+    		
+    		soft_attack = 4.2
+    		hard_attack 	= 2
+    		ap_attack 		= 6
+    		air_attack 		= 0
+    
+    		build_cost_ic = 2.1 
+    		fuel_consumption 	= 0.8 parent = wf_car1
+  }
+  wf_crawler2 = {
+    year = 1913 archetype = wf_crawler_family priority = 61 active = no is_buildable = yes build_cost_ic = 5.75 reliability = 0.48 maximum_speed = 3 soft_attack = 1.15 hard_attack = 0 ap_attack = 0 air_attack = 0.0 defense = 3.45 breakthrough = 2.3 hardness = 0.05 armor_value = 0 fuel_consumption = 1.8 lend_lease_cost = 12 resources = { steel = 4 tungsten = 1 } parent = wf_crawler
+  }
+  wf_blimp2 = {
+    year = 1910 archetype = medium_plane_scout_plane_airframe priority = 3 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 260 maximum_speed = 61 air_agility = 7.02 air_defence = 0.78 surface_detection = 6.24 sub_detection = 0 build_cost_ic = 4.68 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_blimp1
+  }
+  wf_sea2 = {
+    year = 1916 archetype = medium_plane_scout_plane_airframe priority = 3 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 190.75 maximum_speed = 105 air_agility = 9.81 air_defence = 1.09 surface_detection = 14 sub_detection = 0 build_cost_ic = 6.54 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_sea1
+  }
+  y10e_heavy = {
+    year = 1916 archetype = artillery_equipment priority = 32 active = no is_buildable = yes  soft_attack = 16.0 hard_attack = 0.6 defense = 7.0 breakthrough = 3.0 ap_attack = 2 reliability = 0.72 build_cost_ic = 3.0 resources = { steel = 2 } parent = y10e_field2
+  }
+  wf_truck3 = {
+    year = 1913 archetype = motorized_equipment priority = 3 active = no is_buildable = yes  maximum_speed = 7 reliability = 0.61 hardness = 0.01 build_cost_ic = 3.12 fuel_consumption = 0.2 resources = { rubber = 1 steel = 1 }  parent = y10e_column
+  }
+  wf_track3 = {
+    year = 1919 archetype = y10e_track_family priority = 62 active = no is_buildable = yes build_cost_ic = 16.24 reliability = 0.35 maximum_speed = 3 soft_attack = 8.12 hard_attack = 2 ap_attack = 6 air_attack = 0.0 defense = 3.48 breakthrough = 15.08 hardness = 0.48 armor_value = 7 fuel_consumption = 1.8 lend_lease_cost = 12 resources = { steel = 4 tungsten = 1 }  parent = y10e_track
+  }
+  wf_scout3 = {
+    year = 1919 archetype = medium_plane_scout_plane_airframe priority = 4 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 206.5 maximum_speed = 105 air_agility = 10.62 air_defence = 1.18 surface_detection = 9.44 sub_detection = 0 build_cost_ic = 7.08 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_scout2
+  }
+  y10e_super = {
+    year = 1913 archetype = ship_hull_heavy priority = 102 active = no is_buildable = yes  module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bb_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 330.0 surface_visibility = 30.0 fuel_consumption = 48.0 naval_range = 2800.0 manpower = 880.0 reliability = 0.72 surface_detection = 13.0 sub_visibility = 0.0 naval_speed = 16.4 build_cost_ic = 4272.0 resources = { steel = 2 } hg_attack = 12.0 lg_attack = 8.0 parent = y10e_dread
+  }
+  wf_bc3 = {
+    year = 1919 archetype = ship_hull_heavy priority = 102 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bc_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 273.6 surface_visibility = 27.0 fuel_consumption = 42.0 naval_range = 2736.0 manpower = 800.0 reliability = 0.63 surface_detection = 13.68 sub_visibility = 0.0 naval_speed = 22.23 build_cost_ic = 3659.4 resources = { steel = 2 } hg_attack = 4.56 lg_attack = 6.84 parent = wf_bc2
+  }
+  wf_cruiser3 = {
+    year = 1916 archetype = ship_hull_cruiser priority = 102 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_medium_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { cruiser_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_light_medium_battery_1 fixed_ship_engine_slot = cruiser_ship_engine_1  } max_strength = 98.04 surface_visibility = 15.0 fuel_consumption = 16.0 naval_range = 2394.0 manpower = 380.0 reliability = 0.68 surface_detection = 17.1 sub_visibility = 0.0 naval_speed = 21.32 build_cost_ic = 1128.6 resources = { steel = 1 } type = screen_ship parent = wf_cruiser2
+  }
+  wf_dd3 = {
+    year = 1916 archetype = ship_hull_light priority = 102 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { light_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo }  }  } default_modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1  } max_strength = 21.66 surface_visibility = 10.0 fuel_consumption = 6.0 naval_range = 855.0 manpower = 95.0 reliability = 0.56 surface_detection = 10.26 sub_visibility = 0.0 naval_speed = 21.32 build_cost_ic = 239.4 resources = { steel = 1 } parent = wf_dd2
+  }
+  wf_sub3 = {
+    year = 1916 archetype = ship_hull_submarine priority = 102 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  }  fixed_ship_engine_slot = { required = yes allowed_module_categories = { sub_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo_sub }  }  } default_modules = { fixed_ship_engine_slot = sub_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_sub_1  } max_strength = 10.26 surface_visibility = 3.0 fuel_consumption = 3.0 naval_range = 684.0 manpower = 32.0 reliability = 0.42 surface_detection = 5.7 sub_visibility = 32.0 naval_speed = 7.07 build_cost_ic = 191.52 resources = { steel = 1 } parent = wf_sub2
+  }
+  wf_car3 = {
+    year = 1916
+    	
+    		archetype = armored_car_equipment
+    		priority = 7
+    		visual_level = 0
+    		
+    		
+    
+    		
+    		maximum_speed = 7.65
+    		reliability 	= 0.8
+    		
+    
+    		
+    		defense = 1.7
+    		breakthrough = 10.2
+    		armor_value = 2.55
+    
+    		
+    		soft_attack = 5.1
+    		hard_attack 	= 2
+    		ap_attack 		= 6
+    		air_attack 		= 0
+    
+    		build_cost_ic = 2.55 
+    		fuel_consumption 	= 0.8 parent = wf_car2
+  }
+  wf_blimp3 = {
+    year = 1913 archetype = medium_plane_scout_plane_airframe priority = 4 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 290 maximum_speed = 67 air_agility = 7.74 air_defence = 0.86 surface_detection = 6.88 sub_detection = 0 build_cost_ic = 5.16 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_blimp2
+  }
+  wf_sea3 = {
+    year = 1919 archetype = medium_plane_scout_plane_airframe priority = 4 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 206.5 maximum_speed = 105 air_agility = 10.62 air_defence = 1.18 surface_detection = 16 sub_detection = 0 build_cost_ic = 7.08 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_sea2
+  }
+  wf_art4 = {
+    year = 1919 archetype = artillery_equipment priority = 33 active = no is_buildable = yes  soft_attack = 17.92 hard_attack = 0.6 defense = 7.84 breakthrough = 3.36 ap_attack = 2 reliability = 0.72 build_cost_ic = 3.36 resources = { steel = 2 }  parent = y10e_heavy
+  }
+  wf_truck4 = {
+    year = 1916 archetype = motorized_equipment priority = 4 active = no is_buildable = yes  maximum_speed = 8 reliability = 0.67 hardness = 0.01 build_cost_ic = 3.21 fuel_consumption = 0.2 resources = { rubber = 1 steel = 1 }   parent = wf_truck3
+  }
+  wf_bb4 = {
+    year = 1919 archetype = ship_hull_heavy priority = 103 active = no is_buildable = yes  module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_heavy_battery }  } fixed_ship_armor_slot = { required = yes allowed_module_categories = { ship_heavy_armor }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { heavy_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_heavy_battery_1 fixed_ship_armor_slot = ship_armor_bb_1 fixed_ship_engine_slot = heavy_ship_engine_1  } max_strength = 356.4 surface_visibility = 30.0 fuel_consumption = 48.0 naval_range = 3024.0 manpower = 880.0 reliability = 0.72 surface_detection = 14.04 sub_visibility = 0.0 naval_speed = 17.71 build_cost_ic = 4613.76 resources = { steel = 2 } hg_attack = 12.96 lg_attack = 8.64  parent = y10e_super
+  }
+  wf_cruiser4 = {
+    year = 1919 archetype = ship_hull_cruiser priority = 103 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_medium_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { cruiser_ship_engine }  }  } default_modules = { fixed_ship_battery_slot = ship_light_medium_battery_1 fixed_ship_engine_slot = cruiser_ship_engine_1  } max_strength = 104.06 surface_visibility = 15.0 fuel_consumption = 16.0 naval_range = 2541.0 manpower = 380.0 reliability = 0.68 surface_detection = 18.15 sub_visibility = 0.0 naval_speed = 22.63 build_cost_ic = 1197.9 resources = { steel = 1 } type = screen_ship parent = wf_cruiser3
+  }
+  wf_dd4 = {
+    year = 1919 archetype = ship_hull_light priority = 103 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_anti_air ship_fire_control_system ship_secondaries ship_sonar ship_depth_charge ship_mine_layer ship_mine_warfare ship_cruiser_armor ship_medium_battery }  }  fixed_ship_battery_slot = { required = yes allowed_module_categories = { ship_light_battery }  } fixed_ship_engine_slot = { required = yes allowed_module_categories = { light_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo }  }  } default_modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1  } max_strength = 22.99 surface_visibility = 10.0 fuel_consumption = 6.0 naval_range = 907.5 manpower = 95.0 reliability = 0.56 surface_detection = 10.89 sub_visibility = 0.0 naval_speed = 22.63 build_cost_ic = 254.1 resources = { steel = 1 } parent = wf_dd3
+  }
+  wf_sub4 = {
+    year = 1919 archetype = ship_hull_submarine priority = 103 active = no is_buildable = yes module_slots = { front_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  } mid_1_custom_slot = { required = no allowed_module_categories = { ship_mine_layer ship_torpedo_sub }  }  fixed_ship_engine_slot = { required = yes allowed_module_categories = { sub_ship_engine }  } fixed_ship_torpedo_slot = { required = yes allowed_module_categories = { ship_torpedo_sub }  }  } default_modules = { fixed_ship_engine_slot = sub_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_sub_1  } max_strength = 10.89 surface_visibility = 3.0 fuel_consumption = 3.0 naval_range = 726.0 manpower = 32.0 reliability = 0.42 surface_detection = 6.05 sub_visibility = 32.0 naval_speed = 7.5 build_cost_ic = 203.28 resources = { steel = 1 } parent = wf_sub3
+  }
+  wf_car4 = {
+    year = 1919
+    	
+    		archetype = armored_car_equipment
+    		priority = 8
+    		visual_level = 0
+    		
+    		
+    
+    		
+    		maximum_speed = 9.0
+    		reliability 	= 0.8
+    		
+    
+    		
+    		defense = 2.0
+    		breakthrough = 12.0
+    		armor_value = 3.0
+    
+    		
+    		soft_attack = 6.0
+    		hard_attack 	= 2
+    		ap_attack 		= 6
+    		air_attack 		= 0
+    
+    		build_cost_ic = 3.0 
+    		fuel_consumption 	= 0.8 parent = wf_car3
+  }
+  wf_blimp4 = {
+    year = 1916 archetype = medium_plane_scout_plane_airframe priority = 5 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 320 maximum_speed = 73 air_agility = 8.46 air_defence = 0.94 surface_detection = 7.52 sub_detection = 0 build_cost_ic = 5.64 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_blimp3
+  }
+  wf_blimp5 = {
+    year = 1919 archetype = medium_plane_scout_plane_airframe priority = 6 active = no is_buildable = yes allow_mission_type = { recon naval_patrol } air_range = 350 maximum_speed = 79 air_agility = 9.18 air_defence = 1.02 surface_detection = 8.16 sub_detection = 0 build_cost_ic = 6.12 manpower = 12 reliability = 0.48 fuel_consumption = 0.09 resources = { aluminium = 1 } parent = wf_blimp4
+  }
+}

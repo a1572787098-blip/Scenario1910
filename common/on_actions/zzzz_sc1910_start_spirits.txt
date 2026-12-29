@@ -1,0 +1,64 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            if = {
+                limit = {
+                    has_start_date > 1909.12.31
+                    has_start_date < 1910.1.2
+                    NOT = { has_global_flag = sc1910_opening_spirits_cleared }
+                }
+                set_global_flag = sc1910_opening_spirits_cleared
+                every_country = {
+                    limit = { NOT = { tag = CHI } }
+                    sc1910_clear_opening_ideas_0 = yes
+                    sc1910_clear_opening_ideas_1 = yes
+                    sc1910_clear_opening_ideas_2 = yes
+                    sc1910_clear_opening_ideas_3 = yes
+                    sc1910_clear_opening_ideas_4 = yes
+                    sc1910_clear_opening_ideas_5 = yes
+                    sc1910_clear_opening_ideas_6 = yes
+                    sc1910_clear_opening_ideas_7 = yes
+                    sc1910_clear_opening_ideas_8 = yes
+                    sc1910_clear_opening_ideas_9 = yes
+                    sc1910_clear_opening_ideas_10 = yes
+                    sc1910_clear_opening_ideas_11 = yes
+                    sc1910_clear_opening_ideas_12 = yes
+                    sc1910_clear_opening_ideas_13 = yes
+                    sc1910_clear_opening_ideas_14 = yes
+                    sc1910_clear_opening_ideas_15 = yes
+                    sc1910_clear_opening_ideas_16 = yes
+                    sc1910_clear_opening_ideas_17 = yes
+                    sc1910_clear_opening_ideas_18 = yes
+                    sc1910_clear_opening_ideas_19 = yes
+                    sc1910_clear_opening_ideas_20 = yes
+                    sc1910_clear_opening_ideas_21 = yes
+                    sc1910_clear_opening_ideas_22 = yes
+                    sc1910_clear_opening_ideas_23 = yes
+                    sc1910_clear_opening_ideas_24 = yes
+                    sc1910_clear_opening_ideas_25 = yes
+                    sc1910_clear_opening_ideas_26 = yes
+                    sc1910_clear_opening_ideas_27 = yes
+                    sc1910_clear_opening_ideas_28 = yes
+                    sc1910_clear_opening_ideas_29 = yes
+                    sc1910_clear_opening_ideas_30 = yes
+                    sc1910_clear_opening_ideas_31 = yes
+                    sc1910_clear_opening_ideas_32 = yes
+                    sc1910_clear_opening_ideas_33 = yes
+                    sc1910_clear_opening_ideas_34 = yes
+                    sc1910_clear_opening_ideas_35 = yes
+                    sc1910_clear_opening_ideas_36 = yes
+                    sc1910_clear_opening_ideas_37 = yes
+                    sc1910_clear_opening_ideas_38 = yes
+                    sc1910_clear_opening_ideas_39 = yes
+                    sc1910_clear_opening_dynamic_0 = yes
+                    sc1910_clear_opening_dynamic_1 = yes
+                    sc1910_clear_opening_dynamic_2 = yes
+                    sc1910_clear_opening_dynamic_3 = yes
+                    sc1910_clear_opening_dynamic_4 = yes
+                    sc1910_clear_opening_dynamic_5 = yes
+                    sc1910_clear_opening_dynamic_6 = yes
+                }
+            }
+        }
+    }
+}

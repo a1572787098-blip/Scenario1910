@@ -1,0 +1,172 @@
+bookmarks = {
+ bookmark = {
+  name = "SC1910_NAME"
+  desc = "SC1910_DESC"
+  date = 1910.1.1.12
+  picture = "GFX_select_date_SC1910"
+  default_country = "GER"
+  filters = { new_content continent }
+  "GER" = {
+   history = "SC1910_GER" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "AUS" = {
+   history = "SC1910_AUS" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "SOV" = {
+   history = "SC1910_SOV" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "ENG" = {
+   history = "SC1910_ENG" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "FRA" = {
+   history = "SC1910_FRA" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "TUR" = {
+   history = "SC1910_TUR" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "ITA" = {
+   history = "SC1910_ITA" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "CHI" = {
+   history = "SC1910_CHI" ideology = neutrality
+   version = base_game
+   ideas = { q19_preview_industry q19_preview_rail q19_preview_army q19_preview_dynasty q19_preview_shadow q19_preview_debt }
+   focuses = { q19_f133 qlx_f01 q19_f157 }
+  }
+  "---" = { history = "SC1910_OTHER" }
+  "SER" = {
+   minor = yes
+   history = "SC1910_SER" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "MNT" = {
+   minor = yes
+   history = "SC1910_MNT" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "BUL" = {
+   minor = yes
+   history = "SC1910_BUL" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "GRE" = {
+   minor = yes
+   history = "SC1910_GRE" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "ROM" = {
+   minor = yes
+   history = "SC1910_ROM" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "CRT" = {
+   minor = yes
+   history = "SC1910_CRT" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "POR" = {
+   minor = yes
+   history = "SC1910_POR" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "SPR" = {
+   minor = yes
+   history = "SC1910_SPR" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "DEN" = {
+   minor = yes
+   history = "SC1910_DEN" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "SWE" = {
+   minor = yes
+   history = "SC1910_SWE" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "NOR" = {
+   minor = yes
+   history = "SC1910_NOR" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "LUX" = {
+   minor = yes
+   history = "SC1910_LUX" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "SWI" = {
+   minor = yes
+   history = "SC1910_SWI" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "BEL" = {
+   minor = yes
+   history = "SC1910_BEL" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "HOL" = {
+   minor = yes
+   history = "SC1910_HOL" ideology = democratic
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  "JAP" = {
+   minor = yes
+   history = "SC1910_JPN" ideology = neutrality
+   version = base_game
+   ideas = { civilian_economy volunteer_only export_focus }
+   focuses = { political_effort industrial_effort army_effort }
+  }
+  effect = { randomize_weather = 22345 }
+ }
+}

@@ -1,0 +1,129 @@
+# Scenario1910 空军主学说（3 个，互斥）
+# 轨道：fighter_aircraft / strike_aircraft / medium_aircraft / heavy_aircraft
+
+aerial_reconnaissance = {
+    folder = air
+    name = S1910_GD_AERIAL_RECONNAISSANCE
+    description = S1910_GD_AERIAL_RECONNAISSANCE_DESC
+    icon = GFX_doctrine_operational_destruction_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        fighter_aircraft
+        strike_aircraft
+        medium_aircraft
+        heavy_aircraft
+    }
+
+    # 激活效果：空中优势侦测 +15%、截击侦测 +10%、陆军空中优势加成 +10%
+    air_superiority_detect_factor = 0.15
+    air_interception_detect_factor = 0.10
+    army_bonus_air_superiority_factor = 0.10
+
+    milestones = {
+        {
+            category_fighter = { air_agility = 0.1 }
+            air_intercept_efficiency = 0.10
+        }
+        {
+            army_bonus_air_superiority_factor = 0.10
+            air_nav_efficiency = 0.15
+        }
+        {
+            category_tac_bomber = { air_bombing = 0.10 }
+            air_mission_xp_gain_factor = 0.10
+        }
+        {
+            air_strategic_bomber_defence_factor = 0.10
+        }
+    }
+}
+
+battle_for_the_skies = {
+    folder = air
+    name = S1910_GD_BATTLE_FOR_THE_SKIES
+    description = S1910_GD_BATTLE_FOR_THE_SKIES_DESC
+    icon = GFX_doctrine_air_skirmish_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        fighter_aircraft
+        strike_aircraft
+        medium_aircraft
+        heavy_aircraft
+    }
+
+    # 激活效果：空中优势效率 +10%、截击侦测 +15%、王牌生成 +10%
+    air_superiority_efficiency = 0.10
+    air_interception_detect_factor = 0.15
+    air_ace_generation_chance_factor = 0.10
+
+    milestones = {
+        {
+            category_fighter = { air_agility = 0.1 }
+            air_mission_xp_gain_factor = 0.10
+        }
+        {
+            air_ace_generation_chance_factor = 0.10
+            army_bonus_air_superiority_factor = 0.10
+        }
+        {
+            category_heavy_fighter = { air_agility = 0.1 }
+            air_interception_detect_factor = 0.10
+        }
+        {
+            air_strategic_bomber_defence_factor = 0.15
+            air_superiority_efficiency = 0.10
+        }
+    }
+}
+
+long_range_air_strike = {
+    folder = air
+    name = S1910_GD_LONG_RANGE_AIR_STRIKE
+    description = S1910_GD_LONG_RANGE_AIR_STRIKE_DESC
+    icon = GFX_doctrine_strategic_destruction_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        fighter_aircraft
+        strike_aircraft
+        medium_aircraft
+        heavy_aircraft
+    }
+
+    # 激活效果：战略轰炸 +20%、护航效率 +20%
+    air_strategic_bomber_bombing_factor = 0.20
+    air_escort_efficiency = 0.20
+
+    milestones = {
+        {
+            category_fighter = { air_agility = 0.1 }
+            air_intercept_efficiency = 0.15
+        }
+        {
+            army_bonus_air_superiority_factor = 0.10
+            air_cas_efficiency = 0.15
+        }
+        {
+            category_heavy_fighter = { air_agility = 0.1 }
+            air_strategic_bomber_defence_factor = 0.15
+        }
+        {
+            air_strategic_bomber_bombing_factor = 0.15
+            air_mission_xp_gain_factor = 0.05
+        }
+    }
+}

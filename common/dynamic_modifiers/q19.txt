@@ -1,0 +1,71 @@
+q19_industry = {
+    icon = GFX_idea_generic_agrarian_society
+    enable = { always = yes }
+    industrial_capacity_factory = q19_industry0
+    production_speed_buildings_factor = q19_industry1
+    production_factory_max_efficiency_factor = q19_industry2
+    production_factory_efficiency_gain_factor = q19_industry3
+    research_speed_factor = q19_industry4
+}
+q19_rail = {
+    icon = GFX_idea_generic_build_infrastructure
+    enable = { always = yes }
+    supply_consumption_factor = q19_rail0
+    production_speed_rail_way_factor = q19_rail1
+    production_speed_infrastructure_factor = q19_rail2
+}
+q19_army = {
+    icon = GFX_idea_chi_army_corruption
+    enable = { always = yes }
+    army_org_factor = q19_army0
+    army_attack_factor = q19_army1
+    army_defence_factor = q19_army2
+    land_doctrine_cost_factor = q19_army3
+    training_time_factor = q19_army4
+    planning_speed = q19_army5
+}
+q19_dynasty = {
+    icon = GFX_idea_por_unstable_republic
+    enable = { always = yes }
+    stability_factor = q19_dynasty0
+    political_power_factor = q19_dynasty1
+    war_support_factor = q19_dynasty2
+}
+q19_shadow = {
+    icon = GFX_idea_asia_generic_warlord1
+    enable = { always = yes }
+    political_power_factor = q19_shadow0
+    army_chief_cost_factor = q19_shadow1
+    experience_gain_army_factor = q19_shadow2
+}
+q19_debt = {
+    icon = GFX_idea_gre_debt_to_the_ifc
+    enable = { always = yes }
+    consumer_goods_factor = q19_debt0
+}
+q19_new_rail = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    supply_consumption_factor = q19_rail0
+    production_speed_rail_way_factor = q19_rail1
+    production_speed_infrastructure_factor = q19_rail2
+}
+q19_new_industry = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    industrial_capacity_factory = q19_industry0
+    production_speed_buildings_factor = q19_industry1
+    production_factory_max_efficiency_factor = q19_industry2
+    production_factory_efficiency_gain_factor = q19_industry3
+    research_speed_factor = q19_industry4
+}
+q19_new_army = {
+    icon = GFX_idea_unknown
+    enable = { always = yes }
+    army_org_factor = q19_army0
+    army_attack_factor = q19_army1
+    army_defence_factor = q19_army2
+    land_doctrine_cost_factor = q19_army3
+    training_time_factor = q19_army4
+    planning_speed = q19_army5
+}

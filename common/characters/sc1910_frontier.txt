@@ -1,0 +1,11 @@
+characters = {
+ TIB_sc1910_thubten_gyatso = {
+  name = TIB_sc1910_thubten_gyatso
+        portraits = { civilian = { large = GFX_SC1910_portrait_TIB } }
+  country_leader = { ideology = despotism expire = "1933.12.17" id = -1 }
+ }
+ MON_sc1910_bogd_khan = {
+  name = MON_sc1910_bogd_khan
+  country_leader = { ideology = despotism expire = "1924.5.20" id = -1 }
+ }
+}

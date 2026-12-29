@@ -1,0 +1,5 @@
+characters = {
+ JBS_sc1910_leader = { name = y10_rashid country_leader = { ideology = despotism expire = "1935.12.31" id = -1 } }
+ UAE_sc1910_leader = { name = y10_council country_leader = { ideology = despotism expire = "1935.12.31" id = -1 } }
+ SKK_sc1910_leader = { name = y10_sikkim country_leader = { ideology = despotism expire = "1935.12.31" id = -1 } }
+}

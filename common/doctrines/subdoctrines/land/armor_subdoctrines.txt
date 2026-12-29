@@ -1,0 +1,179 @@
+# Scenario1910 陆军装甲轨道子学说（5 个，互斥）
+# 解锁与装甲科技挂钩：需已研究 gwtank（大战坦克），否则不可选。
+
+armored_vanguard = {
+    track = armor
+    name = S1910_SD_ARMORED_VANGUARD
+    description = S1910_SD_ARMORED_VANGUARD_DESC
+    icon = GFX_doctrine_armored_spearhead_medium
+    xp_cost = 100
+    xp_type = army
+    available = {
+        has_start_date < 1936.1.1
+        has_tech = gwtank
+    }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_all_armor = { breakthrough = 0.10 }
+    enable_tactic = tactic_breakthrough
+
+    rewards = {
+        point_of_main_effort = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        breakthrough_exploitation = {
+            category_all_armor = { breakthrough = 0.10 }
+        }
+        local_reserves = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        strongpoint_bypass = {
+            category_all_armor = { breakthrough = 0.10 }
+        }
+        vanguard_mastery = {
+            category_all_armor = { breakthrough = 0.10 max_organisation = 3 }
+        }
+    }
+}
+
+infantry_accompanying_tanks = {
+    track = armor
+    name = S1910_SD_INFANTRY_ACCOMPANYING_TANKS
+    description = S1910_SD_INFANTRY_ACCOMPANYING_TANKS_DESC
+    icon = GFX_doctrine_armored_infantry_support_medium
+    xp_cost = 100
+    xp_type = army
+    available = {
+        has_start_date < 1936.1.1
+        has_tech = gwtank
+    }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_all_armor = { soft_attack = 0.10 }
+
+    rewards = {
+        assault_overrun = {
+            category_all_armor = { soft_attack = 0.05 }
+        }
+        armored_cohorts = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        infantry_support = {
+            category_all_armor = { soft_attack = 0.05 }
+        }
+        combined_arms = {
+            category_all_armor = { breakthrough = 0.05 }
+        }
+        accompaniment_mastery = {
+            category_all_armor = { soft_attack = 0.05 max_organisation = 3 }
+        }
+    }
+}
+
+breakthrough_exploitation = {
+    track = armor
+    name = S1910_SD_BREAKTHROUGH_EXPLOITATION
+    description = S1910_SD_BREAKTHROUGH_EXPLOITATION_DESC
+    icon = GFX_doctrine_streamlined_deployment_medium
+    xp_cost = 100
+    xp_type = army
+    available = {
+        has_start_date < 1936.1.1
+        has_tech = gwtank
+    }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_all_armor = { breakthrough = 0.05 }
+    army_speed_factor = 0.05
+
+    rewards = {
+        exploitation_columns = {
+            category_all_armor = { breakthrough = 0.05 }
+        }
+        deep_advance = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        pursuit_operations = {
+            category_all_armor = { soft_attack = 0.05 }
+        }
+        widening_the_breach = {
+            category_all_armor = { breakthrough = 0.05 }
+        }
+        exploitation_mastery = {
+            category_all_armor = { breakthrough = 0.05 max_organisation = 3 }
+        }
+    }
+}
+
+mobile_armored_reserve = {
+    track = armor
+    name = S1910_SD_MOBILE_ARMORED_RESERVE
+    description = S1910_SD_MOBILE_ARMORED_RESERVE_DESC
+    icon = GFX_doctrine_mobile_defense_medium
+    xp_cost = 100
+    xp_type = army
+    available = {
+        has_start_date < 1936.1.1
+        has_tech = gwtank
+    }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_all_armor = { defense = 0.10 }
+
+    rewards = {
+        mobile_counterattack = {
+            category_all_armor = { defense = 0.05 }
+        }
+        reserve_concentration = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        counter_penetration = {
+            category_all_armor = { breakthrough = 0.05 }
+        }
+        rapid_riposte = {
+            category_all_armor = { defense = 0.05 }
+        }
+        reserve_mastery = {
+            category_all_armor = { defense = 0.05 max_organisation = 3 }
+        }
+    }
+}
+
+dawn_of_armored_war = {
+    track = armor
+    name = S1910_SD_DAWN_OF_ARMORED_WAR
+    description = S1910_SD_DAWN_OF_ARMORED_WAR_DESC
+    icon = GFX_doctrine_armored_cavalry_medium
+    xp_cost = 100
+    xp_type = army
+    available = {
+        has_start_date < 1936.1.1
+        has_tech = gwtank
+    }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_all_armor = { max_organisation = 3 soft_attack = 0.05 }
+
+    rewards = {
+        experimental_tanks = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        mechanical_reliability = {
+            category_all_armor = { max_organisation = 3 }
+        }
+        armor_doctrine_foundations = {
+            category_all_armor = { breakthrough = 0.05 }
+        }
+        integrated_armor = {
+            category_all_armor = { soft_attack = 0.05 }
+        }
+        dawn_mastery = {
+            category_all_armor = { breakthrough = 0.05 max_organisation = 3 }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+on_actions = {
+ on_startup = {
+  effect = {
+   if = {
+    limit = { has_start_date < 1936.1.1 }
+    # Direct colonial administration. Do not annex unrelated countries or add Belgian cores.
+    BEL = {
+     if = { limit = { 295 = { is_owned_by = COG } } transfer_state = 295 }
+     if = { limit = { 538 = { is_owned_by = COG } } transfer_state = 538 }
+     if = { limit = { 718 = { is_owned_by = COG } } transfer_state = 718 }
+     if = { limit = { 888 = { is_owned_by = COG } } transfer_state = 888 }
+     if = { limit = { 889 = { is_owned_by = COG } } transfer_state = 889 }
+     if = { limit = { 890 = { is_owned_by = COG } } transfer_state = 890 }
+    }
+    # Provisional Tibet-Assam frontier, keeping the base map and population.
+    434 = {
+     remove_core_of = RAJ
+     remove_core_of = ENG
+     add_core_of = TIB
+     add_core_of = CHI
+     add_claim_by = ENG
+     set_state_flag = sc1910_tibet_assam_frontier
+    }
+    # Taiwan stays under Japanese administration with a Qing core.
+    524 = { remove_core_of = JAP add_core_of = CHI add_claim_by = JAP }
+    # Rail concessions only. No territory, military access or resources are transferred.
+    761 = { set_state_name = SC1910_RAIL_761 set_state_flag = sc1910_cer_russian_rights }
+    714 = { set_state_name = SC1910_RAIL_714 set_state_flag = sc1910_cer_russian_rights }
+    328 = { set_state_name = SC1910_RAIL_328 set_state_flag = sc1910_cer_russian_rights set_state_flag = sc1910_smr_japanese_rights }
+    717 = { set_state_name = SC1910_RAIL_717 set_state_flag = sc1910_cer_russian_rights }
+    715 = { set_state_name = SC1910_RAIL_715 set_state_flag = sc1910_smr_japanese_rights }
+    716 = { set_state_name = SC1910_RAIL_716 set_state_flag = sc1910_smr_japanese_rights }
+    1096 = { set_state_name = SC1910_RAIL_1096 set_state_flag = sc1910_smr_japanese_rights }
+   }
+  }
+ }
+}

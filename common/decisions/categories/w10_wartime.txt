@@ -1,0 +1,20 @@
+w10_industry_actions = {
+    icon = generic_propaganda
+    allowed = { has_start_date < 1936.1.1 }
+    visible = { has_war = yes }
+}
+w10_mobilization = {
+    icon = generic_propaganda
+    allowed = { has_start_date < 1936.1.1 }
+    visible = { has_war = yes }
+}
+w10_orders = {
+    icon = generic_propaganda
+    allowed = { has_start_date < 1936.1.1 }
+    visible = { has_war = yes }
+}
+w10_homefront = {
+    icon = generic_propaganda
+    allowed = { has_start_date < 1936.1.1 }
+    visible = { has_war = yes }
+}

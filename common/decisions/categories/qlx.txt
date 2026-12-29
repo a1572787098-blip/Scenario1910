@@ -1,0 +1,1 @@
+qlx_business = { icon = generic_political_actions allowed = { tag = CHI } visible = { has_country_flag = q19_active has_country_flag = qlx_reform } }

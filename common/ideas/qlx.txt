@@ -1,0 +1,25 @@
+ideas = {
+ country = {
+    qlx_i7 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = 0.03 }  } 
+    qlx_i14 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = 0.02 }  } 
+    qlx_i16 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { consumer_goods_factor = -0.03 }  } 
+    qlx_i17 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = 0.05 }  } 
+    qlx_i19 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_factor = 0.05 consumer_goods_factor = -0.03 }  } 
+    qlx_i22 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.02 }  } 
+    qlx_i23 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.02 }  } 
+    qlx_i24 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { production_speed_rail_way_factor = 0.05 }  } 
+    qlx_i25 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { consumer_goods_factor = -0.03 }  } 
+    qlx_i26 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = 0.03 }  } 
+    qlx_i27 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { research_speed_factor = 0.02 }  } 
+    qlx_i29 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.02 production_speed_buildings_factor = 0.02 }  } 
+    qlx_i35 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = 0.03 }  } 
+    qlx_i42 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { max_planning_factor = 0.03 planning_speed = 0.03 }  } 
+    qlx_i43 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { army_core_defence_factor = 0.03 }  } 
+    qlx_i44 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 }  } 
+    qlx_i45 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.03 }  } 
+    qlx_i48 = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { research_speed_factor = 0.02 }  } 
+    qlx_ihome = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { max_dig_in = 2 army_core_defence_factor = 0.07 army_core_attack_factor = 0.02 production_speed_bunker_factor = 0.15 conscription = 0.001 }  } 
+    qlx_iquality = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.02 army_attack_factor = 0.03 army_defence_factor = 0.05 }  } 
+    qlx_iaid = { picture = unknown allowed = { always = no } removal_cost = -1 modifier = { consumer_goods_factor = -0.02 }  } 
+ }
+}

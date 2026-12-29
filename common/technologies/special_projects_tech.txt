@@ -1,0 +1,94 @@
+
+### HIDDEN TECH AS PART OF SPECIAL PROJECTS FEATURE ###
+
+technologies = {
+
+#############################
+	### LAND PROJECTS ###
+#############################
+
+	advanced_modern_tank_turret_tech = {
+		
+
+		start_year = 1936
+
+		enable_equipment_modules = {
+			advanced_modern_tank_turret 
+		}
+	
+allow = { always = no }
+	}
+
+	land_multi_charge_large_caliber_gun_tech = {
+		
+
+		start_year = 1936
+		enable_building = {
+			building = mega_gun_emplacement
+			level = 1
+		}
+	
+allow = { always = no }
+	}
+
+	commercial_nuclear_reactor_tech = {
+		
+
+		start_year = 1936
+		enable_building = {
+			building = commercial_nuclear_reactor
+			level = 1
+		}
+	
+allow = { always = no }
+	}
+
+	stronghold_network_tech = {
+		
+
+		start_year = 1936
+		enable_building = {
+			building = stronghold_network
+			level = 1
+		}
+	
+allow = { always = no }
+	}
+	
+	#############################
+		### Nuclear Projects ###
+	#############################
+
+	isotope_separation_centrifugal = {
+		
+		start_year = 1943
+		research_cost = 5
+		categories = {
+			nuclear
+		}
+		sp_nuclear_bomb_speed_factor = 0.05
+		sp_thermo_nuclear_bomb_speed_factor = 0.05
+		nuclear_production_factor = 0.5
+	
+allow = { always = no }
+	}
+
+	thermonuclear_bombs = {
+	
+		start_year = 1950
+		research_cost = 5
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		
+		thermonuclear_production = 1
+
+		categories = {
+			nuclear
+		}
+	
+allow = { always = no }
+	}	
+}

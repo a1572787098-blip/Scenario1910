@@ -1,0 +1,1 @@
+JBS = "countries/Y10 Shammar.txt"

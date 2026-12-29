@@ -1,0 +1,23 @@
+*.mod
+!descriptor.mod
+*.zip
+*.7z
+*.log
+*.dmp
+*.hoi4
+*.tmp
+*.bak
+.env*
+__pycache__/
+.venv/
+.idea/
+.vscode/
+/output/
+/logs/
+/crashes/
+/save games/
+/dlc/
+/game/
+/node_modules/
+Thumbs.db
+.DS_Store

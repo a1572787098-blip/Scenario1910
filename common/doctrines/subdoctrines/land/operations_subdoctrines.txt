@@ -1,0 +1,202 @@
+# Scenario1910 陆军作战轨道子学说（6 个，互斥）
+
+rear_and_flanks = {
+    track = operations
+    name = S1910_SD_REAR_AND_FLANKS
+    description = S1910_SD_REAR_AND_FLANKS_DESC
+    icon = GFX_doctrine_infiltration_assault_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    enable_tactic = tactic_backhand_blow
+    category_army = { breakthrough = 0.05 }
+
+    rewards = {
+        infiltration_assault = {
+            land_night_attack = 0.10
+        }
+        night_attacks = {
+            land_night_attack = 0.15
+        }
+        self_sustaining_units = {
+            supply_consumption_factor = -0.05
+        }
+        deep_infiltration = {
+            category_army = { breakthrough = 0.05 }
+        }
+        flanking_mastery = {
+            org_loss_when_moving = -0.10
+        }
+    }
+}
+
+general_staff_war = {
+    track = operations
+    name = S1910_SD_GENERAL_STAFF_WAR
+    description = S1910_SD_GENERAL_STAFF_WAR_DESC
+    icon = GFX_doctrine_grand_battleplan_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    max_planning = 0.10
+    enable_tactic = tactic_planned_attack
+
+    rewards = {
+        staff_planning = {
+            max_planning = 0.05
+        }
+        diversionary_attacks = {
+            category_army = { breakthrough = 0.05 }
+        }
+        combined_arms_integration = {
+            coordination_bonus = 0.05
+        }
+        forward_command = {
+            max_command_power = 20
+        }
+        general_staff_mastery = {
+            max_planning = 0.05
+            category_army = { soft_attack = 0.05 }
+        }
+    }
+}
+
+defense_in_depth = {
+    track = operations
+    name = S1910_SD_DEFENSE_IN_DEPTH
+    description = S1910_SD_DEFENSE_IN_DEPTH_DESC
+    icon = GFX_doctrine_deep_battle_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_army = { defense = 0.05 }
+    enable_tactic = tactic_elastic_defense
+
+    rewards = {
+        forward_defense = {
+            category_army = { defense = 0.05 }
+        }
+        second_line = {
+            category_army = { defense = 0.05 }
+        }
+        counterattack_reserves = {
+            category_army = { breakthrough = 0.05 }
+        }
+        elastic_defense = {
+            category_army = { default_morale = 0.05 }
+        }
+        depth_mastery = {
+            category_army = { defense = 0.05 breakthrough = 0.05 }
+        }
+    }
+}
+
+encirclement_annihilation = {
+    track = operations
+    name = S1910_SD_ENCIRCLEMENT_ANNIHILATION
+    description = S1910_SD_ENCIRCLEMENT_ANNIHILATION_DESC
+    icon = GFX_doctrine_shock_and_awe_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_army = { breakthrough = 0.05 }
+    army_speed_factor = 0.05
+
+    rewards = {
+        pincer_movement = {
+            category_army = { breakthrough = 0.05 }
+        }
+        encirclement_ops = {
+            org_loss_when_moving = -0.10
+        }
+        annihilation_battles = {
+            category_army = { soft_attack = 0.05 }
+        }
+        pursuit = {
+            army_speed_factor = 0.05
+        }
+        encirclement_mastery = {
+            category_army = { breakthrough = 0.05 soft_attack = 0.05 }
+        }
+    }
+}
+
+homeland_resistance = {
+    track = operations
+    name = S1910_SD_HOMELAND_RESISTANCE
+    description = S1910_SD_HOMELAND_RESISTANCE_DESC
+    icon = GFX_doctrine_guerilla_warfare_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    category_army = { defense = 0.10 }
+    out_of_supply_factor = -0.10
+
+    rewards = {
+        scorched_earth = {
+            out_of_supply_factor = -0.10
+        }
+        popular_resistance = {
+            category_army = { defense = 0.05 }
+        }
+        deep_resistance = {
+            category_army = { breakthrough = 0.05 }
+        }
+        last_stand = {
+            category_army = { default_morale = 0.05 }
+        }
+        homeland_mastery = {
+            category_army = { defense = 0.05 }
+            out_of_supply_factor = -0.05
+        }
+    }
+}
+
+overseas_projection = {
+    track = operations
+    name = S1910_SD_OVERSEAS_PROJECTION
+    description = S1910_SD_OVERSEAS_PROJECTION_DESC
+    icon = GFX_doctrine_expeditionary_warfare_medium
+    xp_cost = 100
+    xp_type = army
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    ai_will_do = { base = 1 }
+
+    army_speed_factor = 0.05
+    invasion_preparation = 0.15
+    naval_invasion_planning_bonus_speed = 0.20
+
+    rewards = {
+        beachhead_security = {
+            category_army = { defense = 0.05 }
+        }
+        landing_operations = {
+            category_army = { soft_attack = 0.05 }
+        }
+        naval_gunfire = {
+            category_army = { breakthrough = 0.05 }
+        }
+        resupply = {
+            supply_consumption_factor = -0.05
+        }
+        projection_mastery = {
+            category_army = { max_organisation = 5 }
+        }
+    }
+}

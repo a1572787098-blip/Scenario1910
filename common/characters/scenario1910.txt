@@ -1,0 +1,422 @@
+characters = {
+ GER_sc1910_leader = {
+  name = GER_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_GER } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ AUS_sc1910_leader = {
+  name = AUS_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_AUS } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SOV_sc1910_leader = {
+  name = SOV_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SOV } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ ENG_sc1910_leader = {
+  name = ENG_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ FRA_sc1910_leader = {
+  name = FRA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_FRA } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ TUR_sc1910_leader = {
+  name = TUR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ ITA_sc1910_leader = {
+  name = ITA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ITA } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SER_sc1910_leader = {
+  name = SER_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SER } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ MNT_sc1910_leader = {
+  name = MNT_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_MNT } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ BUL_sc1910_leader = {
+  name = BUL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BUL } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ GRE_sc1910_leader = {
+  name = GRE_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_GRE } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ ROM_sc1910_leader = {
+  name = ROM_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ROM } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ CRT_sc1910_leader = {
+  name = CRT_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_CRT } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ POR_sc1910_leader = {
+  name = POR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_POR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SPR_sc1910_leader = {
+  name = SPR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SPR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ DEN_sc1910_leader = {
+  name = DEN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_DEN } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ SWE_sc1910_leader = {
+  name = SWE_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SWE } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ NOR_sc1910_leader = {
+  name = NOR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_NOR } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ LUX_sc1910_leader = {
+  name = LUX_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_LUX } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ SWI_sc1910_leader = {
+  name = SWI_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SWI } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ BEL_sc1910_leader = {
+  name = BEL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BEL } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ HOL_sc1910_leader = {
+  name = HOL_sc1910_leader
+  gender = female
+  portraits = { civilian = { large = GFX_SC1910_portrait_HOL } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ CHI_sc1910_leader = {
+  name = CHI_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_CHI } }
+ }
+ JAP_sc1910_leader = {
+  name = JAP_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_JAP } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ USA_sc1910_leader = {
+  name = USA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_USA } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ KOR_sc1910_leader = {
+  name = KOR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_KOR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ MOR_sc1910_leader = {
+  name = MOR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_MOR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ NEP_sc1910_leader = {
+  name = NEP_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_NEP } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ BHR_sc1910_leader = {
+  name = BHR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BHR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ BRN_sc1910_leader = {
+  name = BRN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BRN } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ QAT_sc1910_leader = {
+  name = QAT_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_QAT } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SAR_sc1910_leader = {
+  name = SAR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SAR } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SUD_sc1910_leader = {
+  name = SUD_sc1910_leader
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ MAL_sc1910_leader = {
+  name = MAL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_MAL } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ KUW_sc1910_leader = {
+  name = KUW_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_KUW } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ ARG_sc1910_leader = {
+  name = ARG_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ARG } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ BRA_sc1910_leader = {
+  name = BRA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BRA } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ CHL_sc1910_leader = {
+  name = CHL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_CHL } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ PRU_sc1910_leader = {
+  name = PRU_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_PRU } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ BOL_sc1910_leader = {
+  name = BOL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BOL } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ PAR_sc1910_leader = {
+  name = PAR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_PAR } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ URG_sc1910_leader = {
+  name = URG_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_URG } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ COL_sc1910_leader = {
+  name = COL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_COL } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ ECU_sc1910_leader = {
+  name = ECU_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ECU } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ VEN_sc1910_leader = {
+  name = VEN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_VEN } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ PAN_sc1910_leader = {
+  name = PAN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_PAN } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ COS_sc1910_leader = {
+  name = COS_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_COS } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ NIC_sc1910_leader = {
+  name = NIC_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_NIC } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ HON_sc1910_leader = {
+  name = HON_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_HON } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ ELS_sc1910_leader = {
+  name = ELS_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ELS } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ GUA_sc1910_leader = {
+  name = GUA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_GUA } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ MEX_sc1910_leader = {
+  name = MEX_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_MEX } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ CUB_sc1910_leader = {
+  name = CUB_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_CUB } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ DOM_sc1910_leader = {
+  name = DOM_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_DOM } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ HAI_sc1910_leader = {
+  name = HAI_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_HAI } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ LIB_sc1910_leader = {
+  name = LIB_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_LIB } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ ETH_sc1910_leader = {
+  name = ETH_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ETH } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ EGY_sc1910_leader = {
+  name = EGY_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_EGY } }
+ }
+ TUN_sc1910_leader = {
+  name = TUN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUN } }
+ }
+ AFG_sc1910_leader = {
+  name = AFG_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_AFG } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ PER_sc1910_leader = {
+  name = PER_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_PER } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ BHU_sc1910_leader = {
+  name = BHU_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BHU } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SIA_sc1910_leader = {
+  name = SIA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SIA } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ OMA_sc1910_leader = {
+  name = OMA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_OMA } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ SAU_sc1910_leader = {
+  name = SAU_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_SAU } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ YEM_sc1910_leader = {
+  name = YEM_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_YEM } }
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ TIB_sc1910_leader = {
+  name = TIB_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TIB } }
+ }
+ VIN_sc1910_leader = {
+  name = VIN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_VIN } }
+ }
+ CAM_sc1910_leader = {
+  name = CAM_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_CAM } }
+ }
+ LAO_sc1910_leader = {
+  name = LAO_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_LAO } }
+ }
+ AFA_sc1910_leader = {
+  name = AFA_sc1910_leader
+  country_leader = { ideology = despotism expire = "1935.12.31" id = -1 }
+ }
+ CAN_sc1910_leader = {
+  name = CAN_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ AST_sc1910_leader = {
+  name = AST_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ NZL_sc1910_leader = {
+  name = NZL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+  country_leader = { ideology = liberalism expire = "1935.12.31" id = -1 }
+ }
+ NFL_sc1910_leader = {
+  name = NFL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+  country_leader = { ideology = conservatism expire = "1935.12.31" id = -1 }
+ }
+ RAJ_sc1910_leader = {
+  name = RAJ_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+ }
+ SAF_sc1910_leader = {
+  name = SAF_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+ }
+ BRM_sc1910_leader = {
+  name = BRM_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_ENG } }
+ }
+ INS_sc1910_leader = {
+  name = INS_sc1910_leader
+  gender = female
+  portraits = { civilian = { large = GFX_SC1910_portrait_HOL } }
+ }
+ COG_sc1910_leader = {
+  name = COG_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_BEL } }
+ }
+ IRQ_sc1910_leader = {
+  name = IRQ_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ SYR_sc1910_leader = {
+  name = SYR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ LEB_sc1910_leader = {
+  name = LEB_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ JOR_sc1910_leader = {
+  name = JOR_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ PAL_sc1910_leader = {
+  name = PAL_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ LBA_sc1910_leader = {
+  name = LBA_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_TUR } }
+ }
+ PHI_sc1910_leader = {
+  name = PHI_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_USA } }
+ }
+ ICE_sc1910_leader = {
+  name = ICE_sc1910_leader
+  portraits = { civilian = { large = GFX_SC1910_portrait_DEN } }
+ }
+}

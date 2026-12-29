@@ -1,0 +1,5 @@
+on_actions = { on_monthly = { effect = {
+  if = { limit = { tag = CHI NOT = { date < 1911.11.1 } has_idea = p10_CHI_sa_post } remove_ideas = p10_CHI_sa_post }
+  if = { limit = { tag = GER NOT = { date < 1914.10.1 } has_idea = p10_GER_moltke_post } remove_ideas = p10_GER_moltke_post }
+  if = { limit = { tag = ENG NOT = { date < 1912.7.1 } has_idea = p10_ENG_haldane_post } remove_ideas = p10_ENG_haldane_post }
+} } }

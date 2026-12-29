@@ -1,0 +1,221 @@
+# Scenario1910 陆军主学说（5 个，互斥）
+# 轨道：infantry / combat_support / armor / operations（每主学说 4 个里程碑）
+
+offensive_doctrine = {
+    folder = land
+    name = S1910_GD_OFFENSIVE_DOCTRINE
+    description = S1910_GD_OFFENSIVE_DOCTRINE_DESC
+    icon = GFX_doctrine_human_infantry_offensive_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        infantry
+        combat_support
+        armor
+        operations
+    }
+
+    # 激活效果：计划速度 +20%、陆军速度 +10%、战术「突袭冲击」；最大壕沟 -10%
+    planning_speed = 0.20
+    army_speed_factor = 0.10
+    enable_tactic = tactic_unexpected_thrust
+    max_dig_in_factor = -0.10
+
+    milestones = {
+        {
+            org_loss_when_moving = -0.15
+            land_reinforce_rate = 0.02
+            enable_tactic = tactic_delay
+        }
+        {
+            planning_speed = 0.1
+            org_loss_at_low_org_factor = -0.1
+            enable_tactic = tactic_overwhelming_fire
+        }
+        {
+            category_army = { breakthrough = 0.15 }
+            enable_tactic = tactic_blitz
+        }
+        {
+            planning_speed = 0.2
+            enable_tactic = tactic_backhand_blow
+        }
+    }
+}
+
+trench_warfare = {
+    folder = land
+    name = S1910_GD_TRENCH_WARFARE
+    description = S1910_GD_TRENCH_WARFARE_DESC
+    icon = GFX_doctrine_great_war_infantry_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 2 }
+
+    tracks = {
+        infantry
+        combat_support
+        armor
+        operations
+    }
+
+    # 激活效果：防御 +10%、最大壕沟 +15%、壕沟速度 +30%、补给宽限 +48h、战术「弹性防御」；突破 -10%、计划速度 -10%
+    category_army = { defense = 0.10 breakthrough = -0.10 }
+    max_dig_in_factor = 0.15
+    dig_in_speed_factor = 0.30
+    no_supply_grace = 48
+    enable_tactic = tactic_elastic_defense
+    planning_speed = -0.10
+
+    milestones = {
+        {
+            dig_in_speed_factor = 0.10
+            max_dig_in_factor = 0.05
+            category_light_infantry = { defense = 0.10 }
+        }
+        {
+            category_regimental_support_battalions = { defense = 0.10 entrenchment = 0.20 }
+            enable_tactic = tactic_overwhelming_fire
+        }
+        {
+            land_reinforce_rate = 0.02
+        }
+        {
+            coordination_bonus = 0.1
+            max_command_power = 30
+        }
+    }
+}
+
+artillery_dominance = {
+    folder = land
+    name = S1910_GD_ARTILLERY_DOMINANCE
+    description = S1910_GD_ARTILLERY_DOMINANCE_DESC
+    icon = GFX_doctrine_superior_firepower_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        infantry
+        combat_support
+        armor
+        operations
+    }
+
+    # 激活效果：线列炮兵软攻 +10%、支援炮兵软攻 +5%、战术「压倒性火力」
+    enable_tactic = tactic_overwhelming_fire
+    category_line_artillery = { soft_attack = 0.10 }
+    category_support_artillery = { soft_attack = 0.05 }
+
+    milestones = {
+        {
+            enable_tactic = tactic_elastic_defense
+            supply_consumption_factor = -0.1
+        }
+        {
+            category_support_battalions = { max_organisation = 10 }
+            planning_decay_rate_factor = -0.1
+            enable_tactic = tactic_barrage
+        }
+        {
+            category_army = { default_morale = 0.1 }
+        }
+        {
+            planning_decay_rate_factor = -0.1
+            category_army = { default_morale = 0.2 }
+        }
+    }
+}
+
+stormtrooper_warfare = {
+    folder = land
+    name = S1910_GD_STORMTROOPER_WARFARE
+    description = S1910_GD_STORMTROOPER_WARFARE_DESC
+    icon = GFX_doctrine_infiltration_assault_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        infantry
+        combat_support
+        armor
+        operations
+    }
+
+    # 激活效果：突破 +15%、软攻 +5%、恢复 +0.05、战术「渗透突击」；防御 -5%
+    category_army = { breakthrough = 0.15 soft_attack = 0.05 default_morale = 0.05 defense = -0.05 }
+    enable_tactic = tactic_infantry_charge
+
+    milestones = {
+        {
+            category_all_infantry = { breakthrough = 0.10 }
+            org_loss_when_moving = -0.15
+        }
+        {
+            enable_tactic = tactic_barrage
+            category_regimental_support_battalions = { soft_attack = 0.05 }
+        }
+        {
+            category_army = { breakthrough = 0.10 }
+        }
+        {
+            planning_speed = 0.20
+            land_night_attack = 0.25
+        }
+    }
+}
+
+maneuver_warfare = {
+    folder = land
+    name = S1910_GD_MANEUVER_WARFARE
+    description = S1910_GD_MANEUVER_WARFARE_DESC
+    icon = GFX_doctrine_mobile_warfare_medium
+    available = { has_start_date < 1936.1.1 }
+    visible = { has_start_date < 1936.1.1 }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+
+    tracks = {
+        infantry
+        combat_support
+        armor
+        operations
+    }
+
+    # 激活效果：陆军速度 +10%、突破 +10%、计划速度 +20%、战术「突袭冲击」；防御 -5%、最大壕沟 -10%
+    army_speed_factor = 0.10
+    category_army = { breakthrough = 0.10 defense = -0.05 }
+    planning_speed = 0.20
+    enable_tactic = tactic_unexpected_thrust
+    max_dig_in_factor = -0.10
+
+    milestones = {
+        {
+            org_loss_when_moving = -0.15
+            category_all_infantry = { maximum_speed = 0.05 }
+        }
+        {
+            planning_speed = 0.1
+        }
+        {
+            category_army = { breakthrough = 0.15 }
+        }
+        {
+            planning_speed = 0.2
+            category_army = { default_morale = 0.1 }
+        }
+    }
+}

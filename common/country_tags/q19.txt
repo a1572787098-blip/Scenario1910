@@ -1,0 +1,2 @@
+QRP = "countries/QRP.txt"
+QBY = "countries/QBY.txt"

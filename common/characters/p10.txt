@@ -1,0 +1,62 @@
+characters = {
+ p10_CHI_duan = {
+  name = p10_CHI_duan
+  portraits = { army = { large = GFX_p10_CHI_duan_large small = GFX_p10_CHI_duan_small } }
+  corps_commander = {
+   traits = { career_officer }
+   skill = 3 attack_skill = 3 defense_skill = 3
+   planning_skill = 2 logistics_skill = 2 legacy_id = -1
+  }
+  advisor = {
+   slot = high_command idea_token = p10_CHI_duan_post ledger = army
+   allowed = { original_tag = CHI }
+   available = { NOT = { date < 1911.11.1 } }
+   visible = { NOT = { date < 1911.11.1 } }
+   cost = 100 traits = { p10_CHI_duan_trait }
+   ai_will_do = { factor = 1 }
+  }
+ }
+ p10_CHI_sa = {
+  name = p10_CHI_sa
+  portraits = { army = { large = GFX_p10_CHI_sa_large small = GFX_p10_CHI_sa_small } navy = { small = GFX_p10_CHI_sa_small } }
+  navy_leader = {
+   traits = { navy_career_officer }
+   skill = 3 attack_skill = 2 defense_skill = 3
+   maneuvering_skill = 2 coordination_skill = 3 legacy_id = -1
+  }
+  advisor = {
+   slot = navy_chief idea_token = p10_CHI_sa_post ledger = navy
+   allowed = { original_tag = CHI }
+   available = {  date < 1911.11.1 }
+   visible = {  date < 1911.11.1 }
+   cost = 100 traits = { p10_CHI_sa_trait }
+   ai_will_do = { factor = 1 }
+  }
+ }
+ p10_GER_moltke = {
+  name = p10_GER_moltke
+  portraits = { army = { large = GFX_p10_GER_moltke_large small = GFX_p10_GER_moltke_small } }
+
+  advisor = {
+   slot = army_chief idea_token = p10_GER_moltke_post ledger = army
+   allowed = { original_tag = GER }
+   available = {  date < 1914.10.1 }
+   visible = {  date < 1914.10.1 }
+   cost = 100 traits = { p10_GER_moltke_trait }
+   ai_will_do = { factor = 1 }
+  }
+ }
+ p10_ENG_haldane = {
+  name = p10_ENG_haldane
+  portraits = { civilian = { large = GFX_p10_ENG_haldane_large small = GFX_p10_ENG_haldane_small } }
+
+  advisor = {
+   slot = political_advisor idea_token = p10_ENG_haldane_post 
+   allowed = { original_tag = ENG }
+   available = {  date < 1912.7.1 }
+   visible = {  date < 1912.7.1 }
+   cost = 100 traits = { p10_ENG_haldane_trait }
+   ai_will_do = { factor = 1 }
+  }
+ }
+}

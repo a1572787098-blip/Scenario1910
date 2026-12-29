@@ -1,0 +1,89 @@
+on_actions = {
+    on_war = {
+        effect = {
+            if = {
+                limit = { has_start_date < 1936.1.1 NOT = { has_country_flag = w10_fighting } }
+                w10_begin = yes
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            if = {
+                limit = { has_start_date < 1936.1.1 OR = { has_war = yes has_country_flag = w10_fighting check_variable = { w10_fatigue > 0 } } }
+                w10_tick = yes
+            }
+        }
+    }
+    on_peace = {
+        effect = {
+            if = {
+                limit = { has_country_flag = w10_fighting has_war = no }
+                add_to_variable = { w10_fatigue = -15 }
+                w10_end = yes
+                w10_refresh = yes
+            }
+            FROM = {
+                if = {
+                    limit = { has_country_flag = w10_fighting has_war = no }
+                    w10_end = yes
+                    w10_refresh = yes
+                }
+            }
+        }
+    }
+    on_capitulation = {
+        effect = {
+            FROM = {
+                if = {
+                    limit = {
+                        has_country_flag = w10_fighting
+                        NOT = { is_in_array = { w10_defeated = ROOT } }
+                    }
+                    add_to_array = { w10_defeated = ROOT }
+                    if = {
+                        limit = { ROOT = { is_major = yes } }
+                        add_to_variable = { w10_fatigue = -15 }
+                    }
+                    else = { add_to_variable = { w10_fatigue = -5 } }
+                    w10_refresh = yes
+                }
+            }
+        }
+    }
+    on_state_control_changed = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = w10_fighting
+                    has_war_with = FROM
+                    NOT = { is_in_array = { w10_places = FROM.FROM } }
+                }
+                add_to_array = { w10_places = FROM.FROM }
+                set_country_flag = { flag = w10_recent days = 90 }
+                if = {
+                    limit = { check_variable = { w10_home = FROM.FROM } }
+                    add_to_variable = { w10_fatigue = -10 }
+                }
+                else_if = {
+                    limit = { FROM = { has_country_flag = w10_fighting check_variable = { w10_home = FROM.FROM } } }
+                    add_to_variable = { w10_fatigue = -8 }
+                }
+                else_if = {
+                    limit = { FROM.FROM = { is_core_of = ROOT is_owned_by = ROOT } }
+                    add_to_variable = { w10_fatigue = -2 }
+                }
+                else_if = {
+                    limit = { FROM.FROM = { OR = { industrial_complex > 4 arms_factory > 4 dockyard > 4 } } }
+                    add_to_variable = { w10_fatigue = -3 }
+                }
+                else_if = {
+                    limit = { check_variable = { w10_gains < 5 } }
+                    add_to_variable = { w10_gains = 1 }
+                    add_to_variable = { w10_fatigue = -1 }
+                }
+                w10_refresh = yes
+            }
+        }
+    }
+}

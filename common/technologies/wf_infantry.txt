@@ -1,0 +1,197 @@
+technologies = {
+  ww1_infantry_1 = {
+    enable_equipments = { y10e_rifle1 } 
+    start_year = 1910
+    research_cost = 0.909091
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_infantry_improved research_cost_coeff = 1 }
+  }
+  ww1_infantry_improved = {
+    category_light_infantry = { soft_attack = 0.025 reliability_factor = 0.01 } 
+    start_year = 1913
+    research_cost = 0.727273
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_infantry_2 research_cost_coeff = 1 }
+  }
+  ww1_infantry_2 = {
+    enable_equipments = { y10e_rifle3 } 
+    start_year = 1916
+    research_cost = 1.181818
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_infantry_3 research_cost_coeff = 1 }
+  }
+  ww1_infantry_3 = {
+    enable_equipments = { infantry_equipment_4 } 
+    start_year = 1919
+    research_cost = 1.363636
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 16 } }
+  }
+  ww1_support_weapons_2 = {
+    category_light_infantry = { defense = 0.015 breakthrough = 0.01 } 
+    start_year = 1910
+    research_cost = 0.909091
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_infantry_20 research_cost_coeff = 1 }
+  }
+  ww1_support_weapons_3 = {
+    category_light_infantry = { soft_attack = 0.015 breakthrough = 0.01 } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 12 } } 
+    path = { leads_to_tech = ww1_support_weapons_4 research_cost_coeff = 1 }
+  }
+  ww1_support_weapons_4 = {
+    category_light_infantry = { soft_attack = 0.015 breakthrough = 0.01 } 
+    start_year = 1919
+    research_cost = 0.909091
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 16 } }
+  }
+  ww1_truck = {
+    enable_equipments = { y10e_lorry } 
+    start_year = 1900
+    research_cost = 1.090909
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { infantry_weapons motorized_equipment } 
+    folder = { name = infantry_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_motorized research_cost_coeff = 1 }
+  }
+  ww1_motorized = {
+    enable_equipments = { y10e_column } enable_subunits = { motorized } 
+    start_year = 1910
+    research_cost = 1.090909
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { infantry_weapons motorized_equipment } 
+    folder = { name = infantry_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_infantry_21 research_cost_coeff = 1 }
+  }
+  ww1_mountain_1 = {
+    enable_subunits = { mountaineers } 
+    start_year = 1900
+    research_cost = 0.909091
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_mountain_2 research_cost_coeff = 1 }
+  }
+  ww1_mountain_2 = {
+    mountaineers = { max_organisation = 0.5 } 
+    start_year = 1910
+    research_cost = 1.090909
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_infantry_16 research_cost_coeff = 1 }
+  }
+  ww1_marine_1 = {
+    enable_subunits = { marine } 
+    start_year = 1900
+    research_cost = 0.909091
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 0 } } 
+    path = { leads_to_tech = ww1_marine_2 research_cost_coeff = 1 }
+  }
+  ww1_marine_2 = {
+    marine = { max_organisation = 0.5 } 
+    start_year = 1910
+    research_cost = 1.090909
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_infantry_18 research_cost_coeff = 1 }
+  }
+  ww1_infantry_16 = {
+    mountaineers = { defense = 0.015 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_infantry_17 research_cost_coeff = 1 }
+  }
+  ww1_infantry_17 = {
+    mountaineers = { breakthrough = 0.015 } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 12 } }
+  }
+  ww1_infantry_18 = {
+    marine = { defense = 0.015 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_infantry_19 research_cost_coeff = 1 }
+  }
+  ww1_infantry_19 = {
+    marine = { breakthrough = 0.015 } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 12 } }
+  }
+  ww1_infantry_20 = {
+    category_light_infantry = { max_organisation = 1.2 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { infantry_weapons } 
+    folder = { name = infantry_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_support_weapons_3 research_cost_coeff = 1 }
+  }
+  ww1_infantry_21 = {
+    enable_equipments = { wf_truck3 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { infantry_weapons motorized_equipment } 
+    folder = { name = infantry_folder position = { x = 0 y = 8 } } 
+    path = { leads_to_tech = ww1_infantry_22 research_cost_coeff = 1 }
+  }
+  ww1_infantry_22 = {
+    enable_equipments = { wf_truck4 } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 1.25 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { infantry_weapons motorized_equipment } 
+    folder = { name = infantry_folder position = { x = 0 y = 12 } }
+  }
+}

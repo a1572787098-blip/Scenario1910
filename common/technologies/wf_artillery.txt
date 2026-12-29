@@ -1,0 +1,119 @@
+technologies = {
+  ww1_artillery_1 = {
+    enable_equipments = { wf_aa1 } 
+    start_year = 1910
+    research_cost = 0.754545
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 0 y = 2 } } 
+    path = { leads_to_tech = ww1_artillery_7 research_cost_coeff = 1 }
+  }
+  ww1_artillery_2 = {
+    enable_equipments = { y10e_field } enable_subunits = { field_guns } 
+    start_year = 1900
+    research_cost = 0.636364
+    allow = { date > 1899.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1900.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 3 y = 0 } } 
+    path = { leads_to_tech = ww1_artillery_1 research_cost_coeff = 1 } path = { leads_to_tech = ww1_artillery_3 research_cost_coeff = 1 } path = { leads_to_tech = ww1_artillery_9 research_cost_coeff = 1 }
+  }
+  ww1_artillery_3 = {
+    enable_equipments = { y10e_field2 } 
+    start_year = 1910
+    research_cost = 0.754545
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 3 y = 2 } } 
+    path = { leads_to_tech = ww1_artillery_4 research_cost_coeff = 1 }
+  }
+  ww1_artillery_4 = {
+    field_guns = { soft_attack = 0.05 }  artillery = { soft_attack = 0.05 }  artillery_brigade = { soft_attack = 0.05 }  mot_artillery_brigade = { soft_attack = 0.05 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 3 y = 4 } } 
+    path = { leads_to_tech = ww1_artillery_5 research_cost_coeff = 1 }
+  }
+  ww1_artillery_5 = {
+    enable_equipments = { y10e_heavy } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 3 y = 6 } } 
+    path = { leads_to_tech = ww1_artillery_6 research_cost_coeff = 1 }
+  }
+  ww1_artillery_6 = {
+    enable_equipments = { wf_art4 } 
+    start_year = 1919
+    research_cost = 0.972727
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 3 y = 8 } }
+  }
+  ww1_artillery_7 = {
+    anti_air = { air_attack = 0.04 }  anti_air_brigade = { air_attack = 0.04 }  mot_anti_air_brigade = { air_attack = 0.04 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 0 y = 4 } } 
+    path = { leads_to_tech = ww1_artillery_8 research_cost_coeff = 1 }
+  }
+  ww1_artillery_8 = {
+    enable_equipments = { y10e_aa } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 0 y = 6 } }
+  }
+  ww1_artillery_9 = {
+    field_guns = { ap_attack = 0.05 }  artillery = { ap_attack = 0.05 }  artillery_brigade = { ap_attack = 0.05 }  mot_artillery_brigade = { ap_attack = 0.05 } 
+    start_year = 1910
+    research_cost = 0.754545
+    allow = { date > 1909.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1910.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 6 y = 2 } } 
+    path = { leads_to_tech = ww1_artillery_10 research_cost_coeff = 1 }
+  }
+  ww1_artillery_10 = {
+    field_guns = { ap_attack = 0.05 }  artillery = { ap_attack = 0.05 }  artillery_brigade = { ap_attack = 0.05 }  mot_artillery_brigade = { ap_attack = 0.05 } 
+    start_year = 1913
+    research_cost = 0.845455
+    allow = { date > 1912.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1913.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 6 y = 4 } } 
+    path = { leads_to_tech = ww1_artillery_11 research_cost_coeff = 1 }
+  }
+  ww1_artillery_11 = {
+    field_guns = { ap_attack = 0.05 }  artillery = { ap_attack = 0.05 }  artillery_brigade = { ap_attack = 0.05 }  mot_artillery_brigade = { ap_attack = 0.05 } 
+    start_year = 1916
+    research_cost = 0.909091
+    allow = { date > 1915.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1916.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 6 y = 6 } } 
+    path = { leads_to_tech = ww1_artillery_12 research_cost_coeff = 1 }
+  }
+  ww1_artillery_12 = {
+    field_guns = { ap_attack = 0.05 }  artillery = { ap_attack = 0.05 }  artillery_brigade = { ap_attack = 0.05 }  mot_artillery_brigade = { ap_attack = 0.05 } 
+    start_year = 1919
+    research_cost = 0.972727
+    allow = { date > 1918.12.31 }
+    ai_will_do = { factor = 0.9 modifier = { factor = 0 date < 1919.1.1 } }
+    categories = { artillery } 
+    folder = { name = artillery_folder position = { x = 6 y = 8 } }
+  }
+}

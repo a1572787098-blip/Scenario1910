@@ -1,0 +1,929 @@
+q19_refresh = {
+    clamp_variable = { var = q19_crisis min = 0 max = 100 }
+    clamp_variable = { var = q19_power min = 0 max = 100 }
+    clamp_variable = { var = q19_pressure min = 0 max = 100 }
+    clamp_variable = { var = q19_threat min = 0 max = 100 }
+    if = {
+        limit = {
+            check_variable = { q19_crisis > 99 }
+        }
+        set_variable = { q19_dynasty0 = -0.4 } set_variable = { q19_dynasty1 = -0.5 } set_variable = { q19_dynasty2 = -0.3 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_crisis > 79 }
+        }
+        set_variable = { q19_dynasty0 = -0.35 } set_variable = { q19_dynasty1 = -0.4 } set_variable = { q19_dynasty2 = -0.25 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_crisis > 59 }
+        }
+        set_variable = { q19_dynasty0 = -0.25 } set_variable = { q19_dynasty1 = -0.3 } set_variable = { q19_dynasty2 = -0.2 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_crisis > 39 }
+        }
+        set_variable = { q19_dynasty0 = -0.2 } set_variable = { q19_dynasty1 = -0.25 } set_variable = { q19_dynasty2 = -0.15 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_crisis > 19 }
+        }
+        set_variable = { q19_dynasty0 = -0.15 } set_variable = { q19_dynasty1 = -0.2 } set_variable = { q19_dynasty2 = -0.1 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_crisis > -1 }
+        }
+        set_variable = { q19_dynasty0 = -0.05 } set_variable = { q19_dynasty1 = -0.05 } set_variable = { q19_dynasty2 = 0 }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_threat > 79 }
+        }
+        set_variable = { q19_shadow0 = -0.2 } set_variable = { q19_shadow1 = 1 } set_variable = { q19_shadow2 = -0.25 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_threat > 59 }
+        }
+        set_variable = { q19_shadow0 = -0.15 } set_variable = { q19_shadow1 = 0.75 } set_variable = { q19_shadow2 = -0.2 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_threat > 19 }
+        }
+        set_variable = { q19_shadow0 = -0.1 } set_variable = { q19_shadow1 = 0.5 } set_variable = { q19_shadow2 = -0.15 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_threat > -1 }
+        }
+        set_variable = { q19_shadow0 = -0.05 } set_variable = { q19_shadow1 = 0.25 } set_variable = { q19_shadow2 = -0.1 }
+    }
+}
+q19_safe = {
+    set_country_flag = q19_safe clr_country_flag = q19_rebels remove_dynamic_modifier = { modifier = q19_shadow }
+}
+q19_victory = {
+    set_rule = { can_join_factions = yes } set_country_flag = q19_won clr_country_flag = q19_war clr_country_flag = q19_pause remove_dynamic_modifier = { modifier = q19_dynasty }
+}
+q19_rising = {
+    set_country_flag = q19_war set_rule = { can_join_factions = no } if = {
+        limit = {
+            check_variable = { q19_power > -1 }
+        }
+        if = {
+            limit = {
+                1036 = { is_owned_and_controlled_by = CHI }
+            }
+            1036 = { add_core_of = QRP } QRP = { transfer_state = 1036 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_power > 19 }
+        }
+        if = {
+            limit = {
+                620 = { is_owned_and_controlled_by = CHI }
+            }
+            620 = { add_core_of = QRP } QRP = { transfer_state = 620 }
+        }
+        if = {
+            limit = {
+                602 = { is_owned_and_controlled_by = CHI }
+            }
+            602 = { add_core_of = QRP } QRP = { transfer_state = 602 }
+        }
+        if = {
+            limit = {
+                600 = { is_owned_and_controlled_by = CHI }
+            }
+            600 = { add_core_of = QRP } QRP = { transfer_state = 600 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_power > 39 }
+        }
+        if = {
+            limit = {
+                750 = { is_owned_and_controlled_by = CHI }
+            }
+            750 = { add_core_of = QRP } QRP = { transfer_state = 750 }
+        }
+        if = {
+            limit = {
+                1035 = { is_owned_and_controlled_by = CHI }
+            }
+            1035 = { add_core_of = QRP } QRP = { transfer_state = 1035 }
+        }
+        if = {
+            limit = {
+                598 = { is_owned_and_controlled_by = CHI }
+            }
+            598 = { add_core_of = QRP } QRP = { transfer_state = 598 }
+        }
+        if = {
+            limit = {
+                1034 = { is_owned_and_controlled_by = CHI }
+            }
+            1034 = { add_core_of = QRP } QRP = { transfer_state = 1034 }
+        }
+        if = {
+            limit = {
+                596 = { is_owned_and_controlled_by = CHI }
+            }
+            596 = { add_core_of = QRP } QRP = { transfer_state = 596 }
+        }
+        if = {
+            limit = {
+                613 = { is_owned_and_controlled_by = CHI }
+            }
+            613 = { add_core_of = QRP } QRP = { transfer_state = 613 }
+        }
+        if = {
+            limit = {
+                749 = { is_owned_and_controlled_by = CHI }
+            }
+            749 = { add_core_of = QRP } QRP = { transfer_state = 749 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_power > 59 }
+        }
+        if = {
+            limit = {
+                595 = { is_owned_and_controlled_by = CHI }
+            }
+            595 = { add_core_of = QRP } QRP = { transfer_state = 595 }
+        }
+        if = {
+            limit = {
+                592 = { is_owned_and_controlled_by = CHI }
+            }
+            592 = { add_core_of = QRP } QRP = { transfer_state = 592 }
+        }
+        if = {
+            limit = {
+                593 = { is_owned_and_controlled_by = CHI }
+            }
+            593 = { add_core_of = QRP } QRP = { transfer_state = 593 }
+        }
+        if = {
+            limit = {
+                594 = { is_owned_and_controlled_by = CHI }
+            }
+            594 = { add_core_of = QRP } QRP = { transfer_state = 594 }
+        }
+        if = {
+            limit = {
+                599 = { is_owned_and_controlled_by = CHI }
+            }
+            599 = { add_core_of = QRP } QRP = { transfer_state = 599 }
+        }
+        if = {
+            limit = {
+                1033 = { is_owned_and_controlled_by = CHI }
+            }
+            1033 = { add_core_of = QRP } QRP = { transfer_state = 1033 }
+        }
+        if = {
+            limit = {
+                591 = { is_owned_and_controlled_by = CHI }
+            }
+            591 = { add_core_of = QRP } QRP = { transfer_state = 591 }
+        }
+        if = {
+            limit = {
+                603 = { is_owned_and_controlled_by = CHI }
+            }
+            603 = { add_core_of = QRP } QRP = { transfer_state = 603 }
+        }
+        if = {
+            limit = {
+                748 = { is_owned_and_controlled_by = CHI }
+            }
+            748 = { add_core_of = QRP } QRP = { transfer_state = 748 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_power > 79 }
+        }
+        if = {
+            limit = {
+                325 = { is_owned_and_controlled_by = CHI }
+            }
+            325 = { add_core_of = QRP } QRP = { transfer_state = 325 }
+        }
+        if = {
+            limit = {
+                747 = { is_owned_and_controlled_by = CHI }
+            }
+            747 = { add_core_of = QRP } QRP = { transfer_state = 747 }
+        }
+        if = {
+            limit = {
+                1037 = { is_owned_and_controlled_by = CHI }
+            }
+            1037 = { add_core_of = QRP } QRP = { transfer_state = 1037 }
+        }
+        if = {
+            limit = {
+                605 = { is_owned_and_controlled_by = CHI }
+            }
+            605 = { add_core_of = QRP } QRP = { transfer_state = 605 }
+        }
+        if = {
+            limit = {
+                1041 = { is_owned_and_controlled_by = CHI }
+            }
+            1041 = { add_core_of = QRP } QRP = { transfer_state = 1041 }
+        }
+        if = {
+            limit = {
+                751 = { is_owned_and_controlled_by = CHI }
+            }
+            751 = { add_core_of = QRP } QRP = { transfer_state = 751 }
+        }
+        if = {
+            limit = {
+                744 = { is_owned_and_controlled_by = CHI }
+            }
+            744 = { add_core_of = QRP } QRP = { transfer_state = 744 }
+        }
+        if = {
+            limit = {
+                615 = { is_owned_and_controlled_by = CHI }
+            }
+            615 = { add_core_of = QRP } QRP = { transfer_state = 615 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_power > 99 }
+        }
+        if = {
+            limit = {
+                622 = { is_owned_and_controlled_by = CHI }
+            }
+            622 = { add_core_of = QRP } QRP = { transfer_state = 622 }
+        }
+        if = {
+            limit = {
+                1032 = { is_owned_and_controlled_by = CHI }
+            }
+            1032 = { add_core_of = QRP } QRP = { transfer_state = 1032 }
+        }
+        if = {
+            limit = {
+                1046 = { is_owned_and_controlled_by = CHI }
+            }
+            1046 = { add_core_of = QRP } QRP = { transfer_state = 1046 }
+        }
+        if = {
+            limit = {
+                616 = { is_owned_and_controlled_by = CHI }
+            }
+            616 = { add_core_of = QRP } QRP = { transfer_state = 616 }
+        }
+        if = {
+            limit = {
+                604 = { is_owned_and_controlled_by = CHI }
+            }
+            604 = { add_core_of = QRP } QRP = { transfer_state = 604 }
+        }
+        if = {
+            limit = {
+                715 = { is_owned_and_controlled_by = CHI }
+            }
+            715 = { add_core_of = QRP } QRP = { transfer_state = 715 }
+        }
+        if = {
+            limit = {
+                716 = { is_owned_and_controlled_by = CHI }
+            }
+            716 = { add_core_of = QRP } QRP = { transfer_state = 716 }
+        }
+        if = {
+            limit = {
+                717 = { is_owned_and_controlled_by = CHI }
+            }
+            717 = { add_core_of = QRP } QRP = { transfer_state = 717 }
+        }
+        if = {
+            limit = {
+                328 = { is_owned_and_controlled_by = CHI }
+            }
+            328 = { add_core_of = QRP } QRP = { transfer_state = 328 }
+        }
+        if = {
+            limit = {
+                714 = { is_owned_and_controlled_by = CHI }
+            }
+            714 = { add_core_of = QRP } QRP = { transfer_state = 714 }
+        }
+        if = {
+            limit = {
+                610 = { is_owned_and_controlled_by = CHI }
+            }
+            610 = { add_core_of = QRP } QRP = { transfer_state = 610 }
+        }
+        if = {
+            limit = {
+                609 = { is_owned_and_controlled_by = CHI }
+            }
+            609 = { add_core_of = QRP } QRP = { transfer_state = 609 }
+        }
+    }
+    QRP = { set_capital = { state = 1036 } set_research_slots = 2 set_politics = { ruling_party = democratic elections_allowed = no } recruit_character = q19_li promote_character = q19_li load_focus_tree = { tree = generic_focus keep_completed = no } set_rule = { can_join_factions = no can_create_factions = no }  }
+    if = {
+        limit = {
+            check_variable = { q19_power > 99 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.72 stockpile_ratio = 0.72 navy_ratio = 0 air_ratio = 0 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_power > 79 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.58 stockpile_ratio = 0.58 navy_ratio = 0 air_ratio = 0 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_power > 59 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.45 stockpile_ratio = 0.45 navy_ratio = 0 air_ratio = 0 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_power > 39 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.32 stockpile_ratio = 0.32 navy_ratio = 0 air_ratio = 0 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_power > 19 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.18 stockpile_ratio = 0.18 navy_ratio = 0 air_ratio = 0 }
+    }
+    else_if = {
+        limit = {
+            check_variable = { q19_power > -1 }
+        }
+        transfer_units_fraction = { target = QRP size = 0 army_ratio = 0.08 stockpile_ratio = 0.08 navy_ratio = 0 air_ratio = 0 }
+    }
+    if = {
+        limit = {
+            check_variable = { q19_pressure > 99 }
+        }
+        QRP = { add_timed_idea = { idea = q19_rush days = 180 } }
+    }
+    else = { add_timed_idea = { idea = q19_surprise days = 180 } }
+    QRP = { declare_war_on = { target = CHI type = annex_everything }  } country_event = { id = q19.2 }
+}
+q19_raise = {
+    if = { limit = { has_country_flag = qlx_reform  } set_country_flag = qlx_yuan_out  } 
+    if = {
+        limit = {
+            614 = { is_owned_and_controlled_by = CHI }
+        }
+        614 = { add_core_of = QBY } QBY = { transfer_state = 614 }
+    }
+    if = {
+        limit = {
+            1039 = { is_owned_and_controlled_by = CHI }
+        }
+        1039 = { add_core_of = QBY } QBY = { transfer_state = 1039 }
+    }
+    if = {
+        limit = {
+            597 = { is_owned_and_controlled_by = CHI }
+        }
+        597 = { add_core_of = QBY } QBY = { transfer_state = 597 }
+    }
+    if = {
+        limit = {
+            1038 = { is_owned_and_controlled_by = CHI }
+        }
+        1038 = { add_core_of = QBY } QBY = { transfer_state = 1038 }
+    }
+    if = {
+        limit = {
+            1095 = { is_owned_and_controlled_by = CHI }
+        }
+        1095 = { add_core_of = QBY } QBY = { transfer_state = 1095 }
+    }
+    if = {
+        limit = {
+            607 = { is_owned_and_controlled_by = CHI }
+        }
+        607 = { add_core_of = QBY } QBY = { transfer_state = 607 }
+    }
+    QBY = {
+        set_politics = { ruling_party = neutrality elections_allowed = no } q19_yuan = { set_nationality = QBY } promote_character = q19_yuan load_focus_tree = { tree = generic_focus keep_completed = no } set_rule = { can_join_factions = no can_create_factions = no } division_template = { name = "巡防营" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } } capital_scope = { create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+            create_unit = { division = "name = \"巡防营\" division_template = \"巡防营\" start_experience_factor = 0.05 start_equipment_factor = 0.45" owner = PREV }
+        }
+    }
+    transfer_units_fraction = { target = QBY size = 0 army_ratio = 0.15 stockpile_ratio = 0.15 navy_ratio = 0 air_ratio = 0 }
+}
+q19_rebel = {
+    if = {
+        limit = {
+            NOT = { country_exists = QBY  } OR = { 614 = { is_owned_and_controlled_by = CHI } 1039 = { is_owned_and_controlled_by = CHI } 597 = { is_owned_and_controlled_by = CHI } 1038 = { is_owned_and_controlled_by = CHI } 1095 = { is_owned_and_controlled_by = CHI } 607 = { is_owned_and_controlled_by = CHI } }
+        }
+        q19_raise = yes
+    }
+    if = {
+        limit = {
+            country_exists = QBY
+        }
+        if = {
+            limit = {
+                QBY = { is_subject_of = CHI }
+            }
+            end_puppet = QBY
+        }
+        clr_country_flag = q19_vassal set_country_flag = q19_rebels if = {
+            limit = {
+                NOT = { has_war_with = QBY }
+            }
+            QBY = { declare_war_on = { target = CHI type = annex_everything }  }
+        }
+        country_event = { id = q19.4 }
+    }
+}
+q19_support = {
+    if = {
+        limit = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  } NOT = { country_exists = QBY  } OR = { 614 = { is_owned_and_controlled_by = CHI } 1039 = { is_owned_and_controlled_by = CHI } 597 = { is_owned_and_controlled_by = CHI } 1038 = { is_owned_and_controlled_by = CHI } 1095 = { is_owned_and_controlled_by = CHI } 607 = { is_owned_and_controlled_by = CHI } }
+        }
+        q19_raise = yes puppet = QBY set_country_flag = q19_vassal QBY = { add_to_war = { targeted_alliance = CHI enemy = QRP hostility_reason = asked_to_join } }
+    }
+}
+q19_resume = {
+    clr_country_flag = q19_pause if = {
+        limit = {
+            country_exists = QRP NOT = { has_war_with = QRP }
+        }
+        QRP = { declare_war_on = { target = CHI type = annex_everything }  }
+    }
+}
+q19_no_north = {
+    q19_resume = yes if = {
+        limit = {
+            has_country_flag = q19_active NOT = { has_country_flag = q19_safe  } NOT = { has_country_flag = q19_rebels  }
+        }
+        q19_rebel = yes
+    }
+}
+q19_no_south = {
+    q19_resume = yes q19_support = yes
+}
+q19_settle = {
+    if = {
+        limit = {
+            has_country_flag = q19_vassal
+        }
+        annex_country = { target = QBY transfer_troops = yes } clr_country_flag = q19_vassal
+    }
+    annex_country = { target = QRP transfer_troops = yes } q19_end = yes set_cosmetic_tag = Q19_ROC set_politics = { ruling_party = democratic elections_allowed = no } recruit_character = q19_president promote_character = q19_president set_country_flag = q19_future_beiyang load_focus_tree = { tree = generic_focus keep_completed = no }
+}
+q19_win = {
+    if = {
+        limit = {
+            has_country_flag = q19_vassal
+        }
+        if = {
+            limit = {
+                country_exists = QBY
+            }
+            annex_country = { target = QBY transfer_troops = yes }
+        }
+        clr_country_flag = q19_vassal
+    }
+    q19_victory = yes
+}
+q19_recount = {
+    set_variable = { q19_dues = 0 } if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_ENG  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_FRA  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_GER  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_JAP  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_SOV  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_USA  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_ITA  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_AUS  }
+        }
+        add_to_variable = { q19_dues = 1 }
+    }
+    set_variable = { q19_debt0 = q19_dues } multiply_variable = { q19_debt0 = 0.05 } if = {
+        limit = {
+            NOT = { check_variable = { q19_dues > 0 }  } NOT = { has_country_flag = q19_paid  }
+        }
+        set_country_flag = q19_paid remove_dynamic_modifier = { modifier = q19_debt }
+    }
+}
+q19_pay_ENG = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_ENG  }
+        }
+        set_country_flag = q19_paid_ENG q19_recount = yes
+    }
+}
+q19_pay_FRA = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_FRA  }
+        }
+        set_country_flag = q19_paid_FRA q19_recount = yes
+    }
+}
+q19_pay_GER = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_GER  }
+        }
+        set_country_flag = q19_paid_GER q19_recount = yes
+    }
+}
+q19_pay_JAP = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_JAP  }
+        }
+        set_country_flag = q19_paid_JAP q19_recount = yes
+    }
+}
+q19_pay_SOV = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_SOV  }
+        }
+        set_country_flag = q19_paid_SOV q19_recount = yes
+    }
+}
+q19_pay_USA = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_USA  }
+        }
+        set_country_flag = q19_paid_USA q19_recount = yes
+    }
+}
+q19_pay_ITA = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_ITA  }
+        }
+        set_country_flag = q19_paid_ITA q19_recount = yes
+    }
+}
+q19_pay_AUS = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = q19_paid_AUS  }
+        }
+        set_country_flag = q19_paid_AUS q19_recount = yes
+    }
+}
+q19_start = {
+    set_party_name = { ideology = neutrality name = qlx_old long_name = qlx_old } set_party_name = { ideology = democratic name = qlx_rep long_name = qlx_rep } 
+    set_country_flag = q19_active set_politics = { ruling_party = neutrality elections_allowed = no } set_capital = { state = 608 } set_research_slots = 2 promote_character = q19_regent
+    load_focus_tree = { tree = q19_tree keep_completed = no }
+    division_template = { name = "巡防营" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+    country_event = { id = q19.1 }
+}
+q19_end = {
+    if = { limit = { NOT = { has_country_flag = qlx_reform } } if = { limit = { has_character = qlx_liang } retire_character = qlx_liang } if = { limit = { has_character = qlx_zhang } retire_character = qlx_zhang } if = { limit = { has_character = qlx_tangh } retire_character = qlx_tangh } if = { limit = { has_character = qlx_xu } retire_character = qlx_xu } if = { limit = { has_character = qlx_tangs } retire_character = qlx_tangs } if = { limit = { has_character = qlx_zhan } retire_character = qlx_zhan } if = { limit = { has_character = q19_yuan } retire_character = q19_yuan } }
+    if = { limit = { has_country_flag = qlx_reform  } if = { limit = { has_idea = qlx_i7 } remove_ideas = qlx_i7 } if = { limit = { has_idea = qlx_i14 } remove_ideas = qlx_i14 } if = { limit = { has_idea = qlx_i16 } remove_ideas = qlx_i16 } if = { limit = { has_idea = qlx_i17 } remove_ideas = qlx_i17 } if = { limit = { has_idea = qlx_i19 } remove_ideas = qlx_i19 } if = { limit = { has_idea = qlx_i22 } remove_ideas = qlx_i22 } if = { limit = { has_idea = qlx_i23 } remove_ideas = qlx_i23 } if = { limit = { has_idea = qlx_i24 } remove_ideas = qlx_i24 } if = { limit = { has_idea = qlx_i25 } remove_ideas = qlx_i25 } if = { limit = { has_idea = qlx_i26 } remove_ideas = qlx_i26 } if = { limit = { has_idea = qlx_i27 } remove_ideas = qlx_i27 } if = { limit = { has_idea = qlx_i29 } remove_ideas = qlx_i29 } if = { limit = { has_idea = qlx_i35 } remove_ideas = qlx_i35 } if = { limit = { has_idea = qlx_i42 } remove_ideas = qlx_i42 } if = { limit = { has_idea = qlx_i43 } remove_ideas = qlx_i43 } if = { limit = { has_idea = qlx_i44 } remove_ideas = qlx_i44 } if = { limit = { has_idea = qlx_i45 } remove_ideas = qlx_i45 } if = { limit = { has_idea = qlx_i48 } remove_ideas = qlx_i48 } if = { limit = { has_idea = qlx_ihome } remove_ideas = qlx_ihome } if = { limit = { has_idea = qlx_iquality } remove_ideas = qlx_iquality } if = { limit = { has_idea = qlx_iaid } remove_ideas = qlx_iaid } if = { limit = { has_character = qlx_xu } retire_character = qlx_xu } if = { limit = { has_character = qlx_zhang } retire_character = qlx_zhang } if = { limit = { has_character = qlx_liang } retire_character = qlx_liang } if = { limit = { has_character = qlx_tangh } retire_character = qlx_tangh } if = { limit = { has_character = qlx_tangs } retire_character = qlx_tangs } if = { limit = { has_character = qlx_zhan } retire_character = qlx_zhan } if = { limit = { has_character = q19_yuan } retire_character = q19_yuan } clr_country_flag = qlx_reform set_party_name = { ideology = neutrality name = qlx_old long_name = qlx_old }  } 
+    retire_character = q19_regent retire_character = q19_emperor set_rule = { can_join_factions = yes } if = {
+        limit = {
+            has_completed_focus = q19_f229
+        }
+        set_rule = { can_create_factions = no }
+    }
+    clr_country_flag = q19_active clr_country_flag = q19_war clr_country_flag = q19_pause
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_industry }
+        }
+        remove_dynamic_modifier = { modifier = q19_industry }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_rail }
+        }
+        remove_dynamic_modifier = { modifier = q19_rail }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_army }
+        }
+        remove_dynamic_modifier = { modifier = q19_army }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_dynasty }
+        }
+        remove_dynamic_modifier = { modifier = q19_dynasty }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_shadow }
+        }
+        remove_dynamic_modifier = { modifier = q19_shadow }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_debt }
+        }
+        remove_dynamic_modifier = { modifier = q19_debt }
+    }
+    if = {
+        limit = {
+            has_idea = q19_surprise
+        }
+        remove_ideas = q19_surprise
+    }
+    if = {
+        limit = {
+            has_idea = q19_rush
+        }
+        remove_ideas = q19_rush
+    }
+    if = {
+        limit = {
+            has_idea = q19_i135
+        }
+        remove_ideas = q19_i135
+    }
+    if = {
+        limit = {
+            has_idea = q19_i136
+        }
+        remove_ideas = q19_i136
+    }
+    if = {
+        limit = {
+            has_idea = q19_crown
+        }
+        remove_ideas = q19_crown
+    }
+    if = {
+        limit = {
+            has_idea = q19_i151
+        }
+        remove_ideas = q19_i151
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_new_rail }
+        }
+        remove_dynamic_modifier = { modifier = q19_new_rail }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_new_industry }
+        }
+        remove_dynamic_modifier = { modifier = q19_new_industry }
+    }
+    if = {
+        limit = {
+            has_dynamic_modifier = { modifier = q19_new_army }
+        }
+        remove_dynamic_modifier = { modifier = q19_new_army }
+    }
+    if = {
+        limit = {
+            has_idea = q19_i190
+        }
+        remove_ideas = q19_i190
+    }
+    if = {
+        limit = {
+            has_idea = q19_i185
+        }
+        remove_ideas = q19_i185
+    }
+    if = {
+        limit = {
+            has_idea = q19_i186
+        }
+        remove_ideas = q19_i186
+    }
+    if = {
+        limit = {
+            has_idea = q19_i188
+        }
+        remove_ideas = q19_i188
+    }
+    if = {
+        limit = {
+            has_idea = q19_i189
+        }
+        remove_ideas = q19_i189
+    }
+    if = {
+        limit = {
+            has_idea = q19_i191
+        }
+        remove_ideas = q19_i191
+    }
+    if = {
+        limit = {
+            has_idea = q19_i192
+        }
+        remove_ideas = q19_i192
+    }
+    if = {
+        limit = {
+            has_idea = q19_i193
+        }
+        remove_ideas = q19_i193
+    }
+    if = {
+        limit = {
+            has_idea = q19_i194
+        }
+        remove_ideas = q19_i194
+    }
+    if = {
+        limit = {
+            has_idea = q19_i195
+        }
+        remove_ideas = q19_i195
+    }
+    if = {
+        limit = {
+            has_idea = q19_i196
+        }
+        remove_ideas = q19_i196
+    }
+    if = {
+        limit = {
+            has_idea = q19_i197
+        }
+        remove_ideas = q19_i197
+    }
+    if = {
+        limit = {
+            has_idea = q19_i198
+        }
+        remove_ideas = q19_i198
+    }
+    if = {
+        limit = {
+            has_idea = q19_i200
+        }
+        remove_ideas = q19_i200
+    }
+    if = {
+        limit = {
+            has_idea = q19_i207
+        }
+        remove_ideas = q19_i207
+    }
+    if = {
+        limit = {
+            has_idea = q19_i208
+        }
+        remove_ideas = q19_i208
+    }
+    if = {
+        limit = {
+            has_idea = q19_i211
+        }
+        remove_ideas = q19_i211
+    }
+    if = {
+        limit = {
+            has_idea = q19_i214
+        }
+        remove_ideas = q19_i214
+    }
+    if = {
+        limit = {
+            has_idea = q19_i216
+        }
+        remove_ideas = q19_i216
+    }
+    if = {
+        limit = {
+            has_idea = q19_i217
+        }
+        remove_ideas = q19_i217
+    }
+    if = {
+        limit = {
+            has_idea = q19_i223
+        }
+        remove_ideas = q19_i223
+    }
+    if = {
+        limit = {
+            has_idea = q19_i225
+        }
+        remove_ideas = q19_i225
+    }
+    if = {
+        limit = {
+            has_idea = q19_i228
+        }
+        remove_ideas = q19_i228
+    }
+    if = {
+        limit = {
+            has_idea = q19_i240
+        }
+        remove_ideas = q19_i240
+    }
+    if = {
+        limit = {
+            has_idea = q19_rebirth
+        }
+        remove_ideas = q19_rebirth
+    }
+    if = {
+        limit = {
+            has_idea = q19_mission_ENG
+        }
+        remove_ideas = q19_mission_ENG
+    }
+    if = {
+        limit = {
+            has_idea = q19_mission_FRA
+        }
+        remove_ideas = q19_mission_FRA
+    }
+    if = {
+        limit = {
+            has_idea = q19_mission_GER
+        }
+        remove_ideas = q19_mission_GER
+    }
+    if = {
+        limit = {
+            has_idea = q19_mission_JAP
+        }
+        remove_ideas = q19_mission_JAP
+    }
+    if = {
+        limit = {
+            has_idea = q19_mission_SOV
+        }
+        remove_ideas = q19_mission_SOV
+    }
+    if = {
+        limit = {
+            has_idea = q19_labor
+        }
+        remove_ideas = q19_labor
+    }
+}

@@ -1,0 +1,18 @@
+JBS = {
+ male = { names = { "Saud" "Abdullah" "Muhammad" "Ali" } }
+ female = { names = { "Saud" "Abdullah" "Muhammad" "Ali" } }
+ surnames = { "al-Rashid" "al-Shammari" "al-Sabhan" }
+ callsigns = { "A" "B" "C" }
+}
+CRT = {
+ male = { names = { "Georgios" "Nikolaos" "Andreas" } }
+ female = { names = { "Georgios" "Nikolaos" "Andreas" } }
+ surnames = { "Kallergis" "Manousakis" "Daskalakis" }
+ callsigns = { "A" "B" "C" }
+}
+NFL = {
+ male = { names = { "Henry" "James" "Robert" } }
+ female = { names = { "Henry" "James" "Robert" } }
+ surnames = { "Brown" "Bennett" "Morris" }
+ callsigns = { "A" "B" "C" }
+}
