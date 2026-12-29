@@ -1,0 +1,14 @@
+spriteTypes = {
+ corneredTileSpriteType = {
+  name = "GFX_SC1910_dates_bg"
+  size = { x = 839 y = 512 }
+  textureFile = "gfx/interface/select_date_bg.dds"
+  borderSize = { x = 54 y = 48 }
+  tilingCenter = no
+  effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+ }
+ spriteType = {
+  name = "GFX_select_date_SC1910"
+  texturefile = "gfx/interface/scenario1910.dds"
+ }
+}

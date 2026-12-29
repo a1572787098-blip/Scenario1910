@@ -1,0 +1,13 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "PRU 第1正规步兵部队" location = 12997 division_template = "1910 正规步兵" start_experience_factor = 0.21 start_equipment_factor = 0.59 }
+ division = { name = "PRU 第2正规步兵部队" location = 2210 division_template = "1910 正规步兵" start_experience_factor = 0.21 start_equipment_factor = 0.59 }
+ division = { name = "PRU 第1地方守备部队" location = 5166 division_template = "1910 地方守备" start_experience_factor = 0.13 start_equipment_factor = 0.45 }
+ division = { name = "PRU 第2地方守备部队" location = 2156 division_template = "1910 地方守备" start_experience_factor = 0.13 start_equipment_factor = 0.45 }
+ fleet = { name = "PRU 第1舰队" naval_base = 12997 task_force = { name = "PRU 第1分舰队" location = 12997
+   ship = { name = "Almirante Grau" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = PRU } } }
+   ship = { name = "Coronel Bolognesi" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = PRU } } }
+   ship = { name = "PRU 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = PRU } } }
+ } }
+}

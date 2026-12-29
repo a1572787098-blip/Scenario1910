@@ -1,0 +1,11 @@
+
+spriteTypes = {
+SpriteType = {
+        name = "GFX_s1910_infantry_equipment_4_medium"
+        texturefile = "gfx/interface/technologies/infantry3.dds"
+    }
+SpriteType = {
+        name = "GFX_s1910_support_weapons_5_medium"
+        texturefile = "gfx/interface/technologies/support_weapons4.dds"
+    }
+}

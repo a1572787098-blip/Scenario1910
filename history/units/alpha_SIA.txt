@@ -1,0 +1,17 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "SIA 第1正规步兵部队" location = 7408 division_template = "1910 正规步兵" start_experience_factor = 0.23 start_equipment_factor = 0.65 }
+ division = { name = "SIA 第2正规步兵部队" location = 10221 division_template = "1910 正规步兵" start_experience_factor = 0.23 start_equipment_factor = 0.65 }
+ division = { name = "SIA 第3正规步兵部队" location = 12230 division_template = "1910 正规步兵" start_experience_factor = 0.23 start_equipment_factor = 0.65 }
+ division = { name = "SIA 第4正规步兵部队" location = 12360 division_template = "1910 正规步兵" start_experience_factor = 0.23 start_equipment_factor = 0.65 }
+ division = { name = "SIA 第1骑兵部队" location = 7531 division_template = "1910 骑兵" start_experience_factor = 0.25 start_equipment_factor = 0.61 }
+ division = { name = "SIA 第1地方守备部队" location = 7408 division_template = "1910 地方守备" start_experience_factor = 0.15 start_equipment_factor = 0.51 }
+ division = { name = "SIA 第2地方守备部队" location = 12224 division_template = "1910 地方守备" start_experience_factor = 0.15 start_equipment_factor = 0.51 }
+ fleet = { name = "SIA 第1舰队" naval_base = 7408 task_force = { name = "SIA 第1分舰队" location = 7408
+   ship = { name = "SIA 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = SIA } } }
+   ship = { name = "SIA 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SIA } } }
+   ship = { name = "SIA 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SIA } } }
+ } }
+}

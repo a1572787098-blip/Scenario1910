@@ -1,0 +1,26 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "CHL 第1正规步兵部队" location = 650 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.83 }
+ division = { name = "CHL 第2正规步兵部队" location = 12994 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.83 }
+ division = { name = "CHL 第3正规步兵部队" location = 5121 division_template = "1910 正规步兵" start_experience_factor = 0.31 start_equipment_factor = 0.83 }
+ division = { name = "CHL 第1骑兵部队" location = 5215 division_template = "1910 骑兵" start_experience_factor = 0.33 start_equipment_factor = 0.79 }
+ division = { name = "CHL 第1地方守备部队" location = 5228 division_template = "1910 地方守备" start_experience_factor = 0.23 start_equipment_factor = 0.69 }
+ fleet = { name = "CHL 第1舰队" naval_base = 8222 task_force = { name = "CHL 第1分舰队" location = 8222
+   ship = { name = "Capitán Prat" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 装甲巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 装甲巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 装甲巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+   ship = { name = "CHL 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = CHL } } }
+ } }
+}

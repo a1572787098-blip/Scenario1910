@@ -1,0 +1,191 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } infantry = { x = 2 y = 3 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 0 y = 3 } cavalry = { x = 1 y = 0 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+division_template = { name = "1910 殖民守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+units = {
+ division = { name = "GER 第1正规步兵部队" location = 9347 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第2正规步兵部队" location = 11388 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第3正规步兵部队" location = 6469 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第4正规步兵部队" location = 6521 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第5正规步兵部队" location = 11531 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第6正规步兵部队" location = 9517 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第7正规步兵部队" location = 495 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第8正规步兵部队" location = 3535 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第9正规步兵部队" location = 6332 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第10正规步兵部队" location = 6377 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第11正规步兵部队" location = 362 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第12正规步兵部队" location = 692 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第13正规步兵部队" location = 6282 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第14正规步兵部队" location = 11544 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第15正规步兵部队" location = 6488 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第16正规步兵部队" location = 3561 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第17正规步兵部队" location = 9570 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第18正规步兵部队" location = 6558 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第19正规步兵部队" location = 11467 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第20正规步兵部队" location = 9559 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第21正规步兵部队" location = 9263 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第22正规步兵部队" location = 6464 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第23正规步兵部队" location = 321 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第24正规步兵部队" location = 9515 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第25正规步兵部队" location = 6389 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第26正规步兵部队" location = 3288 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第27正规步兵部队" location = 6375 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第28正规步兵部队" location = 241 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第29正规步兵部队" location = 587 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第30正规步兵部队" location = 3522 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第31正规步兵部队" location = 9388 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第32正规步兵部队" location = 9575 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第33正规步兵部队" location = 11499 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第34正规步兵部队" location = 405 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第35正规步兵部队" location = 514 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第36正规步兵部队" location = 3473 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第37正规步兵部队" location = 6332 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第38正规步兵部队" location = 3326 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第39正规步兵部队" location = 362 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第40正规步兵部队" location = 708 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第41正规步兵部队" location = 11372 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第42正规步兵部队" location = 9557 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第43正规步兵部队" location = 564 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第44正规步兵部队" location = 538 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第45正规步兵部队" location = 552 division_template = "1910 正规步兵" start_experience_factor = 0.42 start_equipment_factor = 1.00 }
+ division = { name = "GER 第1骑兵部队" location = 17 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第2骑兵部队" location = 9511 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第3骑兵部队" location = 9503 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第4骑兵部队" location = 6389 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第5骑兵部队" location = 3295 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第6骑兵部队" location = 506 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第7骑兵部队" location = 11305 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第8骑兵部队" location = 11360 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第9骑兵部队" location = 13258 division_template = "1910 骑兵" start_experience_factor = 0.44 start_equipment_factor = 0.98 }
+ division = { name = "GER 第1地方守备部队" location = 571 division_template = "1910 地方守备" start_experience_factor = 0.34 start_equipment_factor = 0.85 }
+ division = { name = "GER 第2地方守备部队" location = 529 division_template = "1910 地方守备" start_experience_factor = 0.34 start_equipment_factor = 0.85 }
+ division = { name = "GER 第3地方守备部队" location = 9496 division_template = "1910 地方守备" start_experience_factor = 0.34 start_equipment_factor = 0.85 }
+ division = { name = "GER 第1殖民守备部队" location = 3530 division_template = "1910 殖民守备" start_experience_factor = 0.36 start_equipment_factor = 0.80 }
+ division = { name = "GER 第2殖民守备部队" location = 12237 division_template = "1910 殖民守备" start_experience_factor = 0.36 start_equipment_factor = 0.80 }
+ division = { name = "GER 第3殖民守备部队" location = 7251 division_template = "1910 殖民守备" start_experience_factor = 0.36 start_equipment_factor = 0.80 }
+ division = { name = "GER 第4殖民守备部队" location = 2489 division_template = "1910 殖民守备" start_experience_factor = 0.36 start_equipment_factor = 0.80 }
+ fleet = { name = "GER 第1舰队" naval_base = 6389 task_force = { name = "GER 第1分舰队" location = 6389
+   ship = { name = "Nassau" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = GER } } }
+   ship = { name = "Westfalen" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = GER } } }
+   ship = { name = "Deutschland" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Schlesien" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Elsass" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Lothringen" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 13" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 16" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 19" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Scharnhorst" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 13" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 16" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 19" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 22" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 25" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 28" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 31" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 34" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 37" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 40" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 43" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 46" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 49" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 52" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 55" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 58" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 61" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 64" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "U-1" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = GER } } }
+   ship = { name = "U-4" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = GER } } }
+ } }
+ fleet = { name = "GER 第2舰队" naval_base = 241 task_force = { name = "GER 第2分舰队" location = 241
+   ship = { name = "Hannover" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Schleswig-Holstein" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Hessen" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 11" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 14" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 17" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 20" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Gneisenau" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 11" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 14" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 20" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 23" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 26" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 29" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 32" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 35" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 38" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 41" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 44" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 47" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 50" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 53" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 56" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 59" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 62" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 65" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "U-2" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = GER } } }
+ } }
+ fleet = { name = "GER 第3舰队" naval_base = 6282 task_force = { name = "GER 第3分舰队" location = 6282
+   ship = { name = "Pommern" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Braunschweig" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "Preussen" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 12" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 15" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 前无畏舰 18" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 装甲巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 12" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 防护巡洋舰 15" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 21" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 24" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 27" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 30" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 33" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 36" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 39" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 42" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 45" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 48" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 51" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 54" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 57" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 60" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "GER 鱼雷艇 63" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = GER } } }
+   ship = { name = "U-3" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = GER } } }
+ } }
+}
+air_wings = {
+ 64 = { wf_blimp1 = { owner = "GER" amount = 5 } }
+}

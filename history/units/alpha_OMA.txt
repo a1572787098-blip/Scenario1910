@@ -1,0 +1,5 @@
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "OMA 第1地方守备部队" location = 10760 division_template = "1910 地方守备" start_experience_factor = 0.08 start_equipment_factor = 0.36 }
+ division = { name = "OMA 第2地方守备部队" location = 2103 division_template = "1910 地方守备" start_experience_factor = 0.08 start_equipment_factor = 0.36 }
+}

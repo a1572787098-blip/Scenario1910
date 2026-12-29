@@ -1,0 +1,9 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "VEN 第1正规步兵部队" location = 8113 division_template = "1910 正规步兵" start_experience_factor = 0.19 start_equipment_factor = 0.52 }
+ division = { name = "VEN 第1骑兵部队" location = 1944 division_template = "1910 骑兵" start_experience_factor = 0.21 start_equipment_factor = 0.48 }
+ division = { name = "VEN 第1地方守备部队" location = 8113 division_template = "1910 地方守备" start_experience_factor = 0.11 start_equipment_factor = 0.38 }
+ division = { name = "VEN 第2地方守备部队" location = 10879 division_template = "1910 地方守备" start_experience_factor = 0.11 start_equipment_factor = 0.38 }
+}

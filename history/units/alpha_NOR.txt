@@ -1,0 +1,21 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "NOR 第1正规步兵部队" location = 6115 division_template = "1910 正规步兵" start_experience_factor = 0.25 start_equipment_factor = 0.83 }
+ division = { name = "NOR 第2正规步兵部队" location = 122 division_template = "1910 正规步兵" start_experience_factor = 0.25 start_equipment_factor = 0.83 }
+ division = { name = "NOR 第1地方守备部队" location = 192 division_template = "1910 地方守备" start_experience_factor = 0.17 start_equipment_factor = 0.69 }
+ division = { name = "NOR 第2地方守备部队" location = 3022 division_template = "1910 地方守备" start_experience_factor = 0.17 start_equipment_factor = 0.69 }
+ fleet = { name = "NOR 第1舰队" naval_base = 6115 task_force = { name = "NOR 第1分舰队" location = 6115
+   ship = { name = "NOR 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = NOR } } }
+   ship = { name = "NOR 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = NOR } } }
+ } }
+}

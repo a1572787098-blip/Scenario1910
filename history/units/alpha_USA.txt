@@ -1,0 +1,110 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 0 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+division_template = { name = "1910 殖民守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+units = {
+ division = { name = "USA 第1正规步兵部队" location = 3878 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第2正规步兵部队" location = 6845 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第3正规步兵部队" location = 6732 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第4正规步兵部队" location = 9814 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第5正规步兵部队" location = 10337 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第6正规步兵部队" location = 10412 division_template = "1910 正规步兵" start_experience_factor = 0.35 start_equipment_factor = 0.98 }
+ division = { name = "USA 第1骑兵部队" location = 6710 division_template = "1910 骑兵" start_experience_factor = 0.37 start_equipment_factor = 0.95 }
+ division = { name = "USA 第2骑兵部队" location = 9450 division_template = "1910 骑兵" start_experience_factor = 0.37 start_equipment_factor = 0.95 }
+ division = { name = "USA 第3骑兵部队" location = 12384 division_template = "1910 骑兵" start_experience_factor = 0.37 start_equipment_factor = 0.95 }
+ division = { name = "USA 第1地方守备部队" location = 3957 division_template = "1910 地方守备" start_experience_factor = 0.27 start_equipment_factor = 0.75 }
+ division = { name = "USA 第2地方守备部队" location = 7552 division_template = "1910 地方守备" start_experience_factor = 0.27 start_equipment_factor = 0.75 }
+ division = { name = "USA 第3地方守备部队" location = 6882 division_template = "1910 地方守备" start_experience_factor = 0.27 start_equipment_factor = 0.75 }
+ division = { name = "USA 第1殖民守备部队" location = 10265 division_template = "1910 殖民守备" start_experience_factor = 0.29 start_equipment_factor = 0.80 }
+ division = { name = "USA 第2殖民守备部队" location = 4241 division_template = "1910 殖民守备" start_experience_factor = 0.29 start_equipment_factor = 0.80 }
+ division = { name = "USA 第3殖民守备部队" location = 7351 division_template = "1910 殖民守备" start_experience_factor = 0.29 start_equipment_factor = 0.80 }
+ division = { name = "USA 第4殖民守备部队" location = 7617 division_template = "1910 殖民守备" start_experience_factor = 0.29 start_equipment_factor = 0.80 }
+ fleet = { name = "USA 第1舰队" naval_base = 788 task_force = { name = "USA 第1分舰队" location = 788
+   ship = { name = "Connecticut" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Kansas" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Virginia" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "New Jersey" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 13" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 16" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 19" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 22" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 04" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 07" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+ } }
+ fleet = { name = "USA 第2舰队" naval_base = 3878 task_force = { name = "USA 第2分舰队" location = 3878
+   ship = { name = "Louisiana" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Minnesota" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Nebraska" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Rhode Island" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 14" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 17" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 20" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 23" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 11" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 02" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 05" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 08" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+ } }
+ fleet = { name = "USA 第3舰队" naval_base = 1562 task_force = { name = "USA 第3分舰队" location = 1562
+   ship = { name = "Vermont" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "New Hampshire" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "Georgia" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 12" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 15" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 18" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 21" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 前无畏舰 24" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 装甲巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 防护巡洋舰 12" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 驱逐舰 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 03" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 06" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+   ship = { name = "USA 潜艇 09" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = USA } } }
+ } }
+}
+air_wings = {
+ 362 = { wf_blimp1 = { owner = "USA" amount = 1 } }
+}

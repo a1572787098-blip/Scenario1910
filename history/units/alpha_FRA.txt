@@ -1,0 +1,224 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } infantry = { x = 2 y = 3 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 0 y = 3 } cavalry = { x = 1 y = 0 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+division_template = { name = "1910 殖民守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+units = {
+ division = { name = "FRA 第1正规步兵部队" location = 11548 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第2正规步兵部队" location = 3552 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第3正规步兵部队" location = 9434 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第4正规步兵部队" location = 11834 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第5正规步兵部队" location = 11506 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第6正规步兵部队" location = 9737 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第7正规步兵部队" location = 11516 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第8正规步兵部队" location = 6613 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第9正规步兵部队" location = 11465 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第10正规步兵部队" location = 6657 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第11正规步兵部队" location = 11420 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第12正规步兵部队" location = 512 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第13正规步兵部队" location = 13011 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第14正规步兵部队" location = 9909 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第15正规步兵部队" location = 6766 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第16正规步兵部队" location = 911 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第17正规步兵部队" location = 3652 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第18正规步兵部队" location = 620 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第19正规步兵部队" location = 3768 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第20正规步兵部队" location = 11483 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第21正规步兵部队" location = 6536 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第22正规步兵部队" location = 11563 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第23正规步兵部队" location = 3594 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第24正规步兵部队" location = 11834 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第25正规步兵部队" location = 6547 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第26正规步兵部队" location = 9898 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第27正规步兵部队" location = 9737 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第28正规步兵部队" location = 3838 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第29正规步兵部队" location = 9642 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第30正规步兵部队" location = 6613 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第31正规步兵部队" location = 503 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第32正规步兵部队" location = 6657 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第33正规步兵部队" location = 454 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第34正规步兵部队" location = 3671 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第35正规步兵部队" location = 9490 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第36正规步兵部队" location = 575 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第37正规步兵部队" location = 651 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第38正规步兵部队" location = 778 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第39正规步兵部队" location = 9495 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第40正规步兵部队" location = 6449 division_template = "1910 正规步兵" start_experience_factor = 0.38 start_equipment_factor = 0.98 }
+ division = { name = "FRA 第1骑兵部队" location = 943 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第2骑兵部队" location = 958 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第3骑兵部队" location = 911 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第4骑兵部队" location = 6949 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第5骑兵部队" location = 648 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第6骑兵部队" location = 620 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第7骑兵部队" location = 6777 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第8骑兵部队" location = 698 division_template = "1910 骑兵" start_experience_factor = 0.4 start_equipment_factor = 0.95 }
+ division = { name = "FRA 第1地方守备部队" location = 575 division_template = "1910 地方守备" start_experience_factor = 0.3 start_equipment_factor = 0.85 }
+ division = { name = "FRA 第2地方守备部队" location = 11593 division_template = "1910 地方守备" start_experience_factor = 0.3 start_equipment_factor = 0.85 }
+ division = { name = "FRA 第3地方守备部队" location = 3552 division_template = "1910 地方守备" start_experience_factor = 0.3 start_equipment_factor = 0.85 }
+ division = { name = "FRA 第1殖民守备部队" location = 7132 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第2殖民守备部队" location = 4401 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第3殖民守备部队" location = 4075 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第4殖民守备部队" location = 7376 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第5殖民守备部队" location = 10309 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第6殖民守备部队" location = 11969 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第7殖民守备部队" location = 12051 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第8殖民守备部队" location = 4948 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第9殖民守备部队" location = 5128 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第10殖民守备部队" location = 10803 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第11殖民守备部队" location = 8193 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第12殖民守备部队" location = 4379 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ division = { name = "FRA 第13殖民守备部队" location = 1464 division_template = "1910 殖民守备" start_experience_factor = 0.32 start_equipment_factor = 0.80 }
+ fleet = { name = "FRA 第1舰队" naval_base = 911 task_force = { name = "FRA 第1分舰队" location = 911
+   ship = { name = "République" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "Justice" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 07" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 10" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 13" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 16" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 13" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 16" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 19" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 22" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 25" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 28" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 31" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 34" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 19" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 22" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 25" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 28" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 31" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 34" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 04" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 07" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 10" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 13" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 16" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 19" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 22" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 25" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 28" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 31" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+ } }
+ fleet = { name = "FRA 第2舰队" naval_base = 3552 task_force = { name = "FRA 第2分舰队" location = 3552
+   ship = { name = "Patrie" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "Vérité" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 08" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 11" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 14" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 11" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 14" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 17" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 20" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 23" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 26" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 29" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 32" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 35" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 20" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 23" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 26" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 29" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 32" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 35" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 02" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 05" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 08" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 11" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 14" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 17" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 20" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 23" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 26" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 29" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 32" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+ } }
+ fleet = { name = "FRA 第3舰队" naval_base = 9434 task_force = { name = "FRA 第3分舰队" location = 9434
+   ship = { name = "Liberté" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "Démocratie" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 09" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 12" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 前无畏舰 15" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 12" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 装甲巡洋舰 15" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 防护巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 21" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 24" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 27" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 30" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 33" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 驱逐舰 36" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 21" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 24" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 27" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 30" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 鱼雷艇 33" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 03" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 06" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 09" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 12" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 15" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 18" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 21" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 24" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 27" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+   ship = { name = "FRA 潜艇 30" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = FRA } } }
+ } }
+}
+air_wings = {
+ 16 = { wf_blimp1 = { owner = "FRA" amount = 3 } }
+}

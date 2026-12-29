@@ -1,0 +1,10 @@
+spriteTypes = {
+ spriteType = { name = "GFX_p10_CHI_duan_large" texturefile = "gfx/leaders/P1910/duan_large.dds" }
+ spriteType = { name = "GFX_p10_CHI_duan_small" texturefile = "gfx/leaders/P1910/duan_small.dds" }
+ spriteType = { name = "GFX_p10_CHI_sa_large" texturefile = "gfx/leaders/P1910/sa_large.dds" }
+ spriteType = { name = "GFX_p10_CHI_sa_small" texturefile = "gfx/leaders/P1910/sa_small.dds" }
+ spriteType = { name = "GFX_p10_GER_moltke_large" texturefile = "gfx/leaders/P1910/moltke_large.dds" }
+ spriteType = { name = "GFX_p10_GER_moltke_small" texturefile = "gfx/leaders/P1910/moltke_small.dds" }
+ spriteType = { name = "GFX_p10_ENG_haldane_large" texturefile = "gfx/leaders/P1910/haldane_large.dds" }
+ spriteType = { name = "GFX_p10_ENG_haldane_small" texturefile = "gfx/leaders/P1910/haldane_small.dds" }
+}

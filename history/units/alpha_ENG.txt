@@ -1,0 +1,286 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } infantry = { x = 2 y = 3 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+division_template = { name = "1910 殖民守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+units = {
+ division = { name = "ENG 第1正规步兵部队" location = 6103 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第2正规步兵部队" location = 9315 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第3正规步兵部队" location = 6384 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第4正规步兵部队" location = 3501 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第5正规步兵部队" location = 9297 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第6正规步兵部队" location = 377 division_template = "1910 正规步兵" start_experience_factor = 0.43 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第1骑兵部队" location = 3273 division_template = "1910 骑兵" start_experience_factor = 0.45 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第2骑兵部队" location = 351 division_template = "1910 骑兵" start_experience_factor = 0.45 start_equipment_factor = 1.00 }
+ division = { name = "ENG 第1地方守备部队" location = 3369 division_template = "1910 地方守备" start_experience_factor = 0.35 start_equipment_factor = 0.85 }
+ division = { name = "ENG 第2地方守备部队" location = 9392 division_template = "1910 地方守备" start_experience_factor = 0.35 start_equipment_factor = 0.85 }
+ division = { name = "ENG 第3地方守备部队" location = 3379 division_template = "1910 地方守备" start_experience_factor = 0.35 start_equipment_factor = 0.85 }
+ division = { name = "ENG 第4地方守备部队" location = 11293 division_template = "1910 地方守备" start_experience_factor = 0.35 start_equipment_factor = 0.85 }
+ division = { name = "ENG 第5地方守备部队" location = 540 division_template = "1910 地方守备" start_experience_factor = 0.35 start_equipment_factor = 0.85 }
+ division = { name = "ENG 第1殖民守备部队" location = 1349 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第2殖民守备部队" location = 4245 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第3殖民守备部队" location = 3456 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第4殖民守备部队" location = 8011 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第5殖民守备部队" location = 2050 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第6殖民守备部队" location = 1468 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第7殖民守备部队" location = 10278 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第8殖民守备部队" location = 12589 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第9殖民守备部队" location = 1330 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第10殖民守备部队" location = 10862 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第11殖民守备部队" location = 10400 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第12殖民守备部队" location = 10201 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第13殖民守备部队" location = 8087 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第14殖民守备部队" location = 9975 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第15殖民守备部队" location = 1908 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第16殖民守备部队" location = 4950 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第17殖民守备部队" location = 4106 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第18殖民守备部队" location = 1377 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第19殖民守备部队" location = 10772 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第20殖民守备部队" location = 10729 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第21殖民守备部队" location = 12299 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ division = { name = "ENG 第22殖民守备部队" location = 2086 division_template = "1910 殖民守备" start_experience_factor = 0.37 start_equipment_factor = 0.88 }
+ fleet = { name = "ENG 第1舰队" naval_base = 9458 task_force = { name = "ENG 第1分舰队" location = 9458
+   ship = { name = "Dreadnought" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = ENG } } }
+   ship = { name = "Bellerophon" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = ENG } } }
+   ship = { name = "Temeraire" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = ENG } } }
+   ship = { name = "Superb" definition = battleship start_experience_factor = 0.25 equipment = { y10e_dread = { amount = 1 owner = ENG } } }
+   ship = { name = "Majestic" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Mars" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Ocean" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Formidable" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Dominion" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Lord Nelson" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 31" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 36" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Drake" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 11" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 16" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 21" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 06" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 11" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 16" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 21" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 26" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 31" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 21" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 26" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 31" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 36" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 41" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 46" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 51" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 56" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 61" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 66" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 71" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 76" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 16" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 06" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 11" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 16" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 21" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 26" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 31" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+ } }
+ fleet = { name = "ENG 第2舰队" naval_base = 6395 task_force = { name = "ENG 第2分舰队" location = 6395
+   ship = { name = "Magnificent" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Caesar" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Goliath" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Irresistible" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Commonwealth" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Agamemnon" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 32" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 37" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Good Hope" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 12" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 17" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 22" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 07" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 12" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 17" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 22" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 27" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 32" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 22" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 27" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 32" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 37" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 42" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 47" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 52" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 57" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 62" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 67" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 72" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 77" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 17" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 02" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 07" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 12" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 17" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 22" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 27" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 32" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+ } }
+ fleet = { name = "ENG 第3舰队" naval_base = 540 task_force = { name = "ENG 第3分舰队" location = 540
+   ship = { name = "Prince George" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Hannibal" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Albion" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Implacable" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Africa" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 28" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 33" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 38" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "King Alfred" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 13" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 18" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 23" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 08" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 13" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 18" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 23" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 28" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 23" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 28" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 33" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 38" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 43" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 48" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 53" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 58" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 63" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 68" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 73" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 78" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 13" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 18" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 03" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 08" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 13" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 18" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 23" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 28" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 33" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+ } }
+ fleet = { name = "ENG 第4舰队" naval_base = 12003 task_force = { name = "ENG 第4分舰队" location = 12003
+   ship = { name = "Victorious" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Illustrious" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Vengeance" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "King Edward VII" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Hibernia" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 29" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 34" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Leviathan" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 14" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 19" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 24" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 09" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 14" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 19" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 24" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 29" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 19" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 24" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 29" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 34" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 39" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 44" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 49" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 54" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 59" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 64" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 69" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 74" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 79" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 14" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 04" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 09" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 14" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 19" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 24" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 29" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 34" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+ } }
+ fleet = { name = "ENG 第5舰队" naval_base = 1349 task_force = { name = "ENG 第5分舰队" location = 1349
+   ship = { name = "Jupiter" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Canopus" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Glory" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "Britannia" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "New Zealand" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 30" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 前无畏舰 35" definition = battleship start_experience_factor = 0.25 equipment = { y10e_pred = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 15" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 20" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 装甲巡洋舰 25" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 10" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 15" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 20" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 25" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 防护巡洋舰 30" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 20" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 25" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 30" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 35" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 40" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 45" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 50" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 55" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 60" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 65" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 70" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 75" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 驱逐舰 80" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 鱼雷艇 15" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 05" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 10" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 15" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 20" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 25" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 30" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+   ship = { name = "ENG 潜艇 35" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = ENG } } }
+ } }
+}
+air_wings = {
+ 127 = { wf_blimp1 = { owner = "ENG" amount = 1 } }
+}

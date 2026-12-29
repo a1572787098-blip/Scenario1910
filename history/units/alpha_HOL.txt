@@ -1,0 +1,38 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+division_template = { name = "1910 殖民守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+units = {
+ division = { name = "HOL 第1正规步兵部队" location = 391 division_template = "1910 正规步兵" start_experience_factor = 0.29 start_equipment_factor = 0.85 }
+ division = { name = "HOL 第2正规步兵部队" location = 6241 division_template = "1910 正规步兵" start_experience_factor = 0.29 start_equipment_factor = 0.85 }
+ division = { name = "HOL 第3正规步兵部队" location = 3262 division_template = "1910 正规步兵" start_experience_factor = 0.29 start_equipment_factor = 0.85 }
+ division = { name = "HOL 第4正规步兵部队" location = 9498 division_template = "1910 正规步兵" start_experience_factor = 0.29 start_equipment_factor = 0.85 }
+ division = { name = "HOL 第1骑兵部队" location = 9335 division_template = "1910 骑兵" start_experience_factor = 0.31 start_equipment_factor = 0.81 }
+ division = { name = "HOL 第1地方守备部队" location = 6496 division_template = "1910 地方守备" start_experience_factor = 0.21 start_equipment_factor = 0.71 }
+ division = { name = "HOL 第1殖民守备部队" location = 7381 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ division = { name = "HOL 第2殖民守备部队" location = 13405 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ division = { name = "HOL 第3殖民守备部队" location = 4652 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ division = { name = "HOL 第4殖民守备部队" location = 10322 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ division = { name = "HOL 第5殖民守备部队" location = 7421 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ division = { name = "HOL 第6殖民守备部队" location = 12225 division_template = "1910 殖民守备" start_experience_factor = 0.23 start_equipment_factor = 0.72 }
+ fleet = { name = "HOL 第1舰队" naval_base = 9498 task_force = { name = "HOL 第1分舰队" location = 9498
+   ship = { name = "HOL 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 防护巡洋舰 02" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 防护巡洋舰 03" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 防护巡洋舰 04" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 防护巡洋舰 05" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = HOL } } }
+   ship = { name = "HOL 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = HOL } } }
+ } }
+}

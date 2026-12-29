@@ -1,0 +1,34 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } artillery_brigade = { x = 3 y = 0 } } }
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "SWE 第1正规步兵部队" location = 6050 division_template = "1910 正规步兵" start_experience_factor = 0.3 start_equipment_factor = 0.88 }
+ division = { name = "SWE 第2正规步兵部队" location = 9279 division_template = "1910 正规步兵" start_experience_factor = 0.3 start_equipment_factor = 0.88 }
+ division = { name = "SWE 第3正规步兵部队" location = 383 division_template = "1910 正规步兵" start_experience_factor = 0.3 start_equipment_factor = 0.88 }
+ division = { name = "SWE 第4正规步兵部队" location = 11091 division_template = "1910 正规步兵" start_experience_factor = 0.3 start_equipment_factor = 0.88 }
+ division = { name = "SWE 第5正规步兵部队" location = 9108 division_template = "1910 正规步兵" start_experience_factor = 0.3 start_equipment_factor = 0.88 }
+ division = { name = "SWE 第1骑兵部队" location = 9393 division_template = "1910 骑兵" start_experience_factor = 0.32 start_equipment_factor = 0.84 }
+ division = { name = "SWE 第1地方守备部队" location = 299 division_template = "1910 地方守备" start_experience_factor = 0.22 start_equipment_factor = 0.74 }
+ division = { name = "SWE 第2地方守备部队" location = 6132 division_template = "1910 地方守备" start_experience_factor = 0.22 start_equipment_factor = 0.74 }
+ fleet = { name = "SWE 第1舰队" naval_base = 6050 task_force = { name = "SWE 第1分舰队" location = 6050
+   ship = { name = "SWE 装甲巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 防护巡洋舰 01" definition = light_cruiser start_experience_factor = 0.25 equipment = { y10e_cl = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 驱逐舰 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 驱逐舰 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 驱逐舰 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 驱逐舰 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 01" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 02" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 03" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 04" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 05" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 06" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 07" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 08" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 09" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 10" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 11" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 鱼雷艇 12" definition = destroyer start_experience_factor = 0.25 equipment = { y10e_dd = { amount = 1 owner = SWE } } }
+   ship = { name = "SWE 潜艇 01" definition = submarine start_experience_factor = 0.25 equipment = { y10e_sub = { amount = 1 owner = SWE } } }
+ } }
+}

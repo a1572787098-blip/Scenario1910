@@ -1,0 +1,8 @@
+division_template = { name = "1910 正规步兵" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 0 y = 3 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
+units = {
+ division = { name = "COL 第1正规步兵部队" location = 10747 division_template = "1910 正规步兵" start_experience_factor = 0.18 start_equipment_factor = 0.56 }
+ division = { name = "COL 第2正规步兵部队" location = 12790 division_template = "1910 正规步兵" start_experience_factor = 0.18 start_equipment_factor = 0.56 }
+ division = { name = "COL 第1地方守备部队" location = 10747 division_template = "1910 地方守备" start_experience_factor = 0.1 start_equipment_factor = 0.42 }
+ division = { name = "COL 第2地方守备部队" location = 2023 division_template = "1910 地方守备" start_experience_factor = 0.1 start_equipment_factor = 0.42 }
+}

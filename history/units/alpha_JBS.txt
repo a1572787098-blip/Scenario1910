@@ -1,0 +1,6 @@
+division_template = { name = "1910 骑兵" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } } }
+division_template = { name = "1910 地方守备" regiments = { infantry = { x = 0 y = 0 } } }
+units = {
+ division = { name = "JBS 第1骑兵部队" location = 4968 division_template = "1910 骑兵" start_experience_factor = 0.26 start_equipment_factor = 0.49 }
+ division = { name = "JBS 第1地方守备部队" location = 4968 division_template = "1910 地方守备" start_experience_factor = 0.16 start_equipment_factor = 0.39 }
+}
