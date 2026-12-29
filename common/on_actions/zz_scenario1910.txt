@@ -14,6 +14,7 @@ on_actions = {
                     set_global_flag = y10_start_done
                     every_country = {
                         y10_setup_technology = yes
+                        sc1910_set_opening_politics = yes
                     }
                     log = "ALPHA_1910_OOB_DONE"
                     ENG = { set_autonomy = { target = UAE autonomous_state = autonomy_puppet freedom_level = 0.4 } }

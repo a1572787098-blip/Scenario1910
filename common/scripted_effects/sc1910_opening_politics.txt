@@ -1,0 +1,368 @@
+# Country scope. Called once by the 1910 new-game setup. See docs/opening-politics.md.
+sc1910_set_opening_politics = {
+    if = {
+        limit = { tag = GER }
+        set_stability = 0.68
+        set_war_support = 0.39
+    }
+    else_if = {
+        limit = { tag = AUS }
+        set_stability = 0.46
+        set_war_support = 0.33
+    }
+    else_if = {
+        limit = { tag = SOV }
+        set_stability = 0.44
+        set_war_support = 0.28
+    }
+    else_if = {
+        limit = { tag = ENG }
+        set_stability = 0.62
+        set_war_support = 0.22
+    }
+    else_if = {
+        limit = { tag = FRA }
+        set_stability = 0.58
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = ITA }
+        set_stability = 0.54
+        set_war_support = 0.28
+    }
+    else_if = {
+        limit = { tag = TUR }
+        set_stability = 0.35
+        set_war_support = 0.36
+    }
+    else_if = {
+        limit = { tag = SER }
+        set_stability = 0.52
+        set_war_support = 0.55
+    }
+    else_if = {
+        limit = { tag = MNT }
+        set_stability = 0.57
+        set_war_support = 0.49
+    }
+    else_if = {
+        limit = { tag = BUL }
+        set_stability = 0.56
+        set_war_support = 0.48
+    }
+    else_if = {
+        limit = { tag = GRE }
+        set_stability = 0.41
+        set_war_support = 0.39
+    }
+    else_if = {
+        limit = { tag = ROM }
+        set_stability = 0.52
+        set_war_support = 0.31
+    }
+    else_if = {
+        limit = { tag = CRT }
+        set_stability = 0.38
+        set_war_support = 0.44
+    }
+    else_if = {
+        limit = { tag = BEL }
+        set_stability = 0.67
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = HOL }
+        set_stability = 0.72
+        set_war_support = 0.15
+    }
+    else_if = {
+        limit = { tag = LUX }
+        set_stability = 0.76
+        set_war_support = 0.08
+    }
+    else_if = {
+        limit = { tag = SWI }
+        set_stability = 0.81
+        set_war_support = 0.23
+    }
+    else_if = {
+        limit = { tag = DEN }
+        set_stability = 0.70
+        set_war_support = 0.14
+    }
+    else_if = {
+        limit = { tag = SWE }
+        set_stability = 0.69
+        set_war_support = 0.20
+    }
+    else_if = {
+        limit = { tag = NOR }
+        set_stability = 0.72
+        set_war_support = 0.16
+    }
+    else_if = {
+        limit = { tag = SPR }
+        set_stability = 0.42
+        set_war_support = 0.21
+    }
+    else_if = {
+        limit = { tag = POR }
+        set_stability = 0.31
+        set_war_support = 0.16
+    }
+    else_if = {
+        limit = { tag = CHI }
+        set_stability = 0.48
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = JAP }
+        set_stability = 0.66
+        set_war_support = 0.45
+    }
+    else_if = {
+        limit = { tag = KOR }
+        set_stability = 0.29
+        set_war_support = 0.33
+    }
+    else_if = {
+        limit = { tag = TIB }
+        set_stability = 0.40
+        set_war_support = 0.35
+    }
+    else_if = {
+        limit = { tag = SKK }
+        set_stability = 0.54
+        set_war_support = 0.14
+    }
+    else_if = {
+        limit = { tag = NEP }
+        set_stability = 0.56
+        set_war_support = 0.25
+    }
+    else_if = {
+        limit = { tag = BHU }
+        set_stability = 0.57
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = SIA }
+        set_stability = 0.62
+        set_war_support = 0.24
+    }
+    else_if = {
+        limit = { tag = AFG }
+        set_stability = 0.51
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = PER }
+        set_stability = 0.30
+        set_war_support = 0.26
+    }
+    else_if = {
+        limit = { tag = MAL }
+        set_stability = 0.55
+        set_war_support = 0.13
+    }
+    else_if = {
+        limit = { tag = BRN }
+        set_stability = 0.52
+        set_war_support = 0.12
+    }
+    else_if = {
+        limit = { tag = SAR }
+        set_stability = 0.56
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = AST }
+        set_stability = 0.71
+        set_war_support = 0.24
+    }
+    else_if = {
+        limit = { tag = NZL }
+        set_stability = 0.74
+        set_war_support = 0.23
+    }
+    else_if = {
+        limit = { tag = SAU }
+        set_stability = 0.53
+        set_war_support = 0.52
+    }
+    else_if = {
+        limit = { tag = JBS }
+        set_stability = 0.38
+        set_war_support = 0.46
+    }
+    else_if = {
+        limit = { tag = KUW }
+        set_stability = 0.58
+        set_war_support = 0.24
+    }
+    else_if = {
+        limit = { tag = BHR }
+        set_stability = 0.55
+        set_war_support = 0.15
+    }
+    else_if = {
+        limit = { tag = QAT }
+        set_stability = 0.53
+        set_war_support = 0.21
+    }
+    else_if = {
+        limit = { tag = UAE }
+        set_stability = 0.50
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = OMA }
+        set_stability = 0.44
+        set_war_support = 0.26
+    }
+    else_if = {
+        limit = { tag = YEM }
+        set_stability = 0.39
+        set_war_support = 0.47
+    }
+    else_if = {
+        limit = { tag = MOR }
+        set_stability = 0.32
+        set_war_support = 0.35
+    }
+    else_if = {
+        limit = { tag = ETH }
+        set_stability = 0.49
+        set_war_support = 0.38
+    }
+    else_if = {
+        limit = { tag = AFA }
+        set_stability = 0.48
+        set_war_support = 0.29
+    }
+    else_if = {
+        limit = { tag = SUD }
+        set_stability = 0.51
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = LIB }
+        set_stability = 0.45
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = USA }
+        set_stability = 0.73
+        set_war_support = 0.12
+    }
+    else_if = {
+        limit = { tag = CAN }
+        set_stability = 0.68
+        set_war_support = 0.17
+    }
+    else_if = {
+        limit = { tag = NFL }
+        set_stability = 0.65
+        set_war_support = 0.16
+    }
+    else_if = {
+        limit = { tag = MEX }
+        set_stability = 0.32
+        set_war_support = 0.19
+    }
+    else_if = {
+        limit = { tag = CUB }
+        set_stability = 0.44
+        set_war_support = 0.14
+    }
+    else_if = {
+        limit = { tag = HAI }
+        set_stability = 0.34
+        set_war_support = 0.20
+    }
+    else_if = {
+        limit = { tag = DOM }
+        set_stability = 0.42
+        set_war_support = 0.18
+    }
+    else_if = {
+        limit = { tag = GUA }
+        set_stability = 0.45
+        set_war_support = 0.24
+    }
+    else_if = {
+        limit = { tag = HON }
+        set_stability = 0.32
+        set_war_support = 0.26
+    }
+    else_if = {
+        limit = { tag = ELS }
+        set_stability = 0.48
+        set_war_support = 0.22
+    }
+    else_if = {
+        limit = { tag = NIC }
+        set_stability = 0.23
+        set_war_support = 0.39
+    }
+    else_if = {
+        limit = { tag = COS }
+        set_stability = 0.65
+        set_war_support = 0.12
+    }
+    else_if = {
+        limit = { tag = PAN }
+        set_stability = 0.46
+        set_war_support = 0.13
+    }
+    else_if = {
+        limit = { tag = COL }
+        set_stability = 0.46
+        set_war_support = 0.20
+    }
+    else_if = {
+        limit = { tag = VEN }
+        set_stability = 0.43
+        set_war_support = 0.21
+    }
+    else_if = {
+        limit = { tag = ECU }
+        set_stability = 0.42
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = PRU }
+        set_stability = 0.49
+        set_war_support = 0.34
+    }
+    else_if = {
+        limit = { tag = BOL }
+        set_stability = 0.47
+        set_war_support = 0.29
+    }
+    else_if = {
+        limit = { tag = CHL }
+        set_stability = 0.60
+        set_war_support = 0.32
+    }
+    else_if = {
+        limit = { tag = ARG }
+        set_stability = 0.61
+        set_war_support = 0.30
+    }
+    else_if = {
+        limit = { tag = BRA }
+        set_stability = 0.51
+        set_war_support = 0.29
+    }
+    else_if = {
+        limit = { tag = PAR }
+        set_stability = 0.33
+        set_war_support = 0.26
+    }
+    else_if = {
+        limit = { tag = URG }
+        set_stability = 0.63
+        set_war_support = 0.17
+    }
+}
